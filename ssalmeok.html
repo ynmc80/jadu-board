@@ -620,6 +620,9 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
     });
   }
+  function kstToday() {
+    return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  }
   function iso(date) {
     var month = String(date.getMonth() + 1).padStart(2, '0');
     var day = String(date.getDate()).padStart(2, '0');
@@ -690,7 +693,7 @@
       summary[key] = Number(base[key]) || 0;
     });
     summary.entry_count = mapped.length;
-    summary.today_entries = 0;
+    summary.today_entries = mapped.filter(function (entry) { return entry.applied === kstToday(); }).length;
     summary.pending_count = mapped.filter(function (entry) { return entry.status === 'pending' && !entry.candidate; }).length;
 
     return {

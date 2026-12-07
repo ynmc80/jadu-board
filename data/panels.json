@@ -1,17 +1,17 @@
 {
   "ok": true,
   "mode": "static",
-  "updated": "2026-12-07T22:15:00+09:00",
+  "updated": "2026-12-07T22:50:52+09:00",
   "summary": {
     "total_earned": 0,
     "withdrawn": 0,
     "available_balance": 0,
     "today_earned": 0,
-    "today_entries": 0,
+    "today_entries": 9,
     "panel_count": 0,
-    "entry_count": 0,
+    "entry_count": 9,
     "routine_count": 2,
-    "pending_count": 0,
+    "pending_count": 9,
     "won_count": 0
   },
   "daily": [],
@@ -44,6 +44,7 @@
   "notes": [
     "설문 패널 8곳은 아직 가입 전이라 잔액 0원이에요. 가입하면 잔액과 할 일이 여기에 채워집니다.",
     "수익 기록이 아직 없어 일별 막대는 0원으로 표시돼요.",
-    "경품 응모 후보는 오른쪽 '공모전·이벤트' 탭의 경품 항목에서 가져와 보여줍니다."
+    "경품 응모 후보는 오른쪽 '공모전·이벤트' 탭의 경품 항목에서 가져와 보여줍니다.",
+    "2026-12-07 밤 경품·퀴즈 9건 응모와 도서 서평단 2건 접수를 반영했어요. 이 화면의 '오늘 응모'는 경품·퀴즈 기준으로 셉니다."
   ]
 }
