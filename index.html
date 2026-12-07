@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0E1524" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#080D16" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex,nofollow">
 <meta name="format-detection" content="telephone=no">
-<title>통합 현황판 · 공모전 &amp; 쌀먹</title>
+<title>통합 현황판 · 공모전 &amp; 쌀먹 수익</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -20,29 +20,29 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
   :root{
-    --chrome:#0E1524;
-    --chrome-2:#141E33;
-    --chrome-ink:#F2F6FF;
-    --chrome-muted:#95A4BF;
-    --chrome-line:rgba(255,255,255,.12);
-    --seg-bg:rgba(255,255,255,.07);
-    --seg-on:#FFFFFF;
-    --seg-on-ink:#101A2C;
-    --glow:rgba(59,130,246,.32);
-    --edge:#0A101C;
+    --chrome:#FFFFFF;
+    --chrome-2:#FFFFFF;
+    --chrome-ink:#0F1B2D;
+    --chrome-muted:#54637A;
+    --chrome-line:#E1E5EC;
+    --seg-bg:#EEF1F5;
+    --seg-on:#16294A;
+    --seg-on-ink:#FFFFFF;
+    --glow:rgba(11,122,92,.08);
+    --edge:#F5F6F8;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --chrome:#080D16;
-      --chrome-2:#0E1726;
-      --chrome-ink:#E8EFFB;
-      --chrome-muted:#8290A8;
-      --chrome-line:rgba(255,255,255,.1);
-      --seg-bg:rgba(255,255,255,.06);
-      --seg-on:#EAF1FF;
+      --chrome:#0E1626;
+      --chrome-2:#0E1626;
+      --chrome-ink:#F1F4F9;
+      --chrome-muted:#9AA9BF;
+      --chrome-line:#26334A;
+      --seg-bg:#182132;
+      --seg-on:#8FB0E6;
       --seg-on-ink:#0B1220;
-      --glow:rgba(59,130,246,.26);
-      --edge:#05080F;
+      --glow:rgba(76,208,165,.1);
+      --edge:#0B1220;
     }
   }
   *,*::before,*::after{box-sizing:border-box}
@@ -51,7 +51,7 @@
   body{
     background:var(--edge);
     color:var(--chrome-ink);
-    font-family:"Pretendard","Apple SD Gothic Neo",system-ui,-apple-system,sans-serif;
+    font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,-apple-system,"Malgun Gothic",sans-serif;
     font-size:14px;
     line-height:1.4;
     letter-spacing:-.01em;
@@ -71,12 +71,11 @@
     position:relative;
     z-index:2;
     flex:0 0 auto;
-    padding:calc(10px + env(safe-area-inset-top)) 14px 10px;
+    padding:calc(8px + env(safe-area-inset-top)) 12px 8px;
     background:
-      radial-gradient(120% 180% at 0% -30%, var(--glow), transparent 58%),
+      radial-gradient(120% 180% at 0% -40%, var(--glow), transparent 60%),
       linear-gradient(180deg, var(--chrome-2), var(--chrome));
     border-bottom:1px solid var(--chrome-line);
-    box-shadow:0 10px 24px -18px rgba(0,0,0,.85);
   }
   .top{
     display:flex;
@@ -94,27 +93,26 @@
     min-width:0;
   }
   .mark{
-    width:22px;height:22px;flex:none;
+    width:24px;height:24px;flex:none;
     display:grid;place-items:center;
     border-radius:7px;
-    background:linear-gradient(145deg,#3B82F6,#1D4ED8);
-    box-shadow:0 4px 10px -4px rgba(37,99,235,.9);
-    font-size:11px;
+    background:#E2F3EC;
+    font-size:12px;
     line-height:1;
   }
   .title b{
-    font-size:13.5px;
-    font-weight:750;
-    letter-spacing:-.02em;
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:-.03em;
     white-space:nowrap;
   }
   .date{
     flex:none;
-    font-size:10.5px;
-    font-weight:650;
+    font-size:12.5px;
+    font-weight:700;
     color:var(--chrome-muted);
     font-variant-numeric:tabular-nums;
-    letter-spacing:.02em;
+    letter-spacing:.01em;
   }
   .switch{
     display:grid;
@@ -123,7 +121,7 @@
     max-width:900px;
     margin:0 auto;
     padding:4px;
-    border-radius:14px;
+    border-radius:13px;
     background:var(--seg-bg);
     border:1px solid var(--chrome-line);
   }
@@ -133,28 +131,28 @@
     align-items:center;
     justify-content:center;
     gap:7px;
-    min-height:40px;
+    min-height:42px;
     padding:0 10px;
     border:0;
-    border-radius:11px;
+    border-radius:10px;
     background:transparent;
     color:var(--chrome-muted);
     font:inherit;
-    font-size:12.5px;
-    font-weight:700;
+    font-size:14.5px;
+    font-weight:750;
     letter-spacing:-.015em;
     white-space:nowrap;
     cursor:pointer;
     transition:background .16s ease,color .16s ease,transform .1s ease,box-shadow .16s ease;
   }
-  .seg .em{font-size:14px;line-height:1}
+  .seg .em{font-size:16px;line-height:1}
   .seg:active{transform:scale(.985)}
   .seg[aria-selected="true"]{
     background:var(--seg-on);
     color:var(--seg-on-ink);
-    box-shadow:0 6px 16px -10px rgba(0,0,0,.9);
+    box-shadow:0 6px 14px -8px rgba(15,27,45,.55);
   }
-  .seg:focus-visible{outline:2px solid #7FB0FF;outline-offset:2px}
+  .seg:focus-visible{outline:2px solid #0B7A5C;outline-offset:2px}
 
   /* ---------- 화면 ---------- */
   main{
@@ -170,10 +168,10 @@
     height:100%;
     border:0;
     display:block;
-    background:#F6F8FB;
+    background:#F5F6F8;
   }
   @media (prefers-color-scheme: dark){
-    iframe{background:#0A101C}
+    iframe{background:#0B1220}
   }
   [hidden]{display:none !important}
 
@@ -192,26 +190,19 @@
 <body>
 <div class="shell">
   <header>
-    <div class="top">
-      <div class="title">
-        <span class="mark" aria-hidden="true">🗂</span>
-        <b>통합 현황판</b>
-      </div>
-      <span class="date" id="todayLine">오늘</span>
-    </div>
     <div class="switch" role="tablist" aria-label="현황판 선택">
       <button class="seg" type="button" role="tab" id="tab-contest" data-view="contest" aria-selected="true" aria-controls="view-contest">
         <span class="em" aria-hidden="true">🏆</span>공모전·이벤트
       </button>
       <button class="seg" type="button" role="tab" id="tab-ssalmeok" data-view="ssalmeok" aria-selected="false" aria-controls="view-ssalmeok">
-        <span class="em" aria-hidden="true">💰</span>쌀먹 대시보드
+        <span class="em" aria-hidden="true">💰</span>쌀먹 수익
       </button>
     </div>
   </header>
 
   <main>
     <iframe id="view-contest" src="contest.html" title="공모전·이벤트 현황판"></iframe>
-    <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 대시보드" hidden></iframe>
+    <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 수익 장부" hidden></iframe>
   </main>
 </div>
 
@@ -227,7 +218,7 @@
   };
   var titles = {
     contest: '통합 현황판 · 공모전·이벤트',
-    ssalmeok: '통합 현황판 · 쌀먹 대시보드'
+    ssalmeok: '통합 현황판 · 쌀먹 수익'
   };
 
   function todayText() {
@@ -264,7 +255,8 @@
     return views[saved] ? saved : 'contest';
   }
 
-  document.getElementById('todayLine').textContent = todayText();
+  var todayLine = document.getElementById('todayLine');
+  if (todayLine) todayLine.textContent = todayText();
 
   buttons.forEach(function (button) {
     button.addEventListener('click', function () {
