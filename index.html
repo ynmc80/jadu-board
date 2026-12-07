@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0E1524" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080D16" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex,nofollow">
+<meta name="format-detection" content="telephone=no">
+<title>통합 현황판 · 공모전 &amp; 쌀먹</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --chrome:#0E1524;
+    --chrome-2:#141E33;
+    --chrome-ink:#F2F6FF;
+    --chrome-muted:#95A4BF;
+    --chrome-line:rgba(255,255,255,.12);
+    --seg-bg:rgba(255,255,255,.07);
+    --seg-on:#FFFFFF;
+    --seg-on-ink:#101A2C;
+    --glow:rgba(59,130,246,.32);
+    --edge:#0A101C;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --chrome:#080D16;
+      --chrome-2:#0E1726;
+      --chrome-ink:#E8EFFB;
+      --chrome-muted:#8290A8;
+      --chrome-line:rgba(255,255,255,.1);
+      --seg-bg:rgba(255,255,255,.06);
+      --seg-on:#EAF1FF;
+      --seg-on-ink:#0B1220;
+      --glow:rgba(59,130,246,.26);
+      --edge:#05080F;
+    }
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--edge);
+    color:var(--chrome-ink);
+    font-family:"Pretendard","Apple SD Gothic Neo",system-ui,-apple-system,sans-serif;
+    font-size:14px;
+    line-height:1.4;
+    letter-spacing:-.01em;
+    overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .shell{
+    height:100vh;
+    height:100dvh;
+    display:flex;
+    flex-direction:column;
+  }
+
+  /* ---------- 상단 스위처 ---------- */
+  header{
+    position:relative;
+    z-index:2;
+    flex:0 0 auto;
+    padding:calc(10px + env(safe-area-inset-top)) 14px 10px;
+    background:
+      radial-gradient(120% 180% at 0% -30%, var(--glow), transparent 58%),
+      linear-gradient(180deg, var(--chrome-2), var(--chrome));
+    border-bottom:1px solid var(--chrome-line);
+    box-shadow:0 10px 24px -18px rgba(0,0,0,.85);
+  }
+  .top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    max-width:900px;
+    margin:0 auto 9px;
+    padding:0 2px;
+  }
+  .title{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    min-width:0;
+  }
+  .mark{
+    width:22px;height:22px;flex:none;
+    display:grid;place-items:center;
+    border-radius:7px;
+    background:linear-gradient(145deg,#3B82F6,#1D4ED8);
+    box-shadow:0 4px 10px -4px rgba(37,99,235,.9);
+    font-size:11px;
+    line-height:1;
+  }
+  .title b{
+    font-size:13.5px;
+    font-weight:750;
+    letter-spacing:-.02em;
+    white-space:nowrap;
+  }
+  .date{
+    flex:none;
+    font-size:10.5px;
+    font-weight:650;
+    color:var(--chrome-muted);
+    font-variant-numeric:tabular-nums;
+    letter-spacing:.02em;
+  }
+  .switch{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    max-width:900px;
+    margin:0 auto;
+    padding:4px;
+    border-radius:14px;
+    background:var(--seg-bg);
+    border:1px solid var(--chrome-line);
+  }
+  .seg{
+    appearance:none;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    min-height:40px;
+    padding:0 10px;
+    border:0;
+    border-radius:11px;
+    background:transparent;
+    color:var(--chrome-muted);
+    font:inherit;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:-.015em;
+    white-space:nowrap;
+    cursor:pointer;
+    transition:background .16s ease,color .16s ease,transform .1s ease,box-shadow .16s ease;
+  }
+  .seg .em{font-size:14px;line-height:1}
+  .seg:active{transform:scale(.985)}
+  .seg[aria-selected="true"]{
+    background:var(--seg-on);
+    color:var(--seg-on-ink);
+    box-shadow:0 6px 16px -10px rgba(0,0,0,.9);
+  }
+  .seg:focus-visible{outline:2px solid #7FB0FF;outline-offset:2px}
+
+  /* ---------- 화면 ---------- */
+  main{
+    position:relative;
+    flex:1 1 auto;
+    min-height:0;
+    background:var(--edge);
+  }
+  iframe{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    border:0;
+    display:block;
+    background:#F6F8FB;
+  }
+  @media (prefers-color-scheme: dark){
+    iframe{background:#0A101C}
+  }
+  [hidden]{display:none !important}
+
+  @media (max-width:359px){
+    header{padding-left:10px;padding-right:10px}
+    .seg{font-size:11.5px;gap:5px}
+    .seg .em{font-size:13px}
+  }
+  @media (min-width:760px){
+    header{padding-left:24px;padding-right:24px}
+    .seg{min-height:42px;font-size:13px}
+    .title b{font-size:14.5px}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="top">
+      <div class="title">
+        <span class="mark" aria-hidden="true">🗂</span>
+        <b>통합 현황판</b>
+      </div>
+      <span class="date" id="todayLine">오늘</span>
+    </div>
+    <div class="switch" role="tablist" aria-label="현황판 선택">
+      <button class="seg" type="button" role="tab" id="tab-contest" data-view="contest" aria-selected="true" aria-controls="view-contest">
+        <span class="em" aria-hidden="true">🏆</span>공모전·이벤트
+      </button>
+      <button class="seg" type="button" role="tab" id="tab-ssalmeok" data-view="ssalmeok" aria-selected="false" aria-controls="view-ssalmeok">
+        <span class="em" aria-hidden="true">💰</span>쌀먹 대시보드
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <iframe id="view-contest" src="contest.html" title="공모전·이벤트 현황판"></iframe>
+    <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 대시보드" hidden></iframe>
+  </main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var WEEKDAYS = '일월화수목금토';
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.seg'));
+  var views = {
+    contest: document.getElementById('view-contest'),
+    ssalmeok: document.getElementById('view-ssalmeok')
+  };
+  var titles = {
+    contest: '통합 현황판 · 공모전·이벤트',
+    ssalmeok: '통합 현황판 · 쌀먹 대시보드'
+  };
+
+  function todayText() {
+    var now = new Date();
+    var month = String(now.getMonth() + 1).padStart(2, '0');
+    var day = String(now.getDate()).padStart(2, '0');
+    return month + '.' + day + ' (' + WEEKDAYS[now.getDay()] + ')';
+  }
+
+  function show(name, remember) {
+    if (!views[name]) name = 'contest';
+    Object.keys(views).forEach(function (key) {
+      views[key].hidden = key !== name;
+    });
+    buttons.forEach(function (button) {
+      var on = button.getAttribute('data-view') === name;
+      button.setAttribute('aria-selected', on ? 'true' : 'false');
+      button.tabIndex = on ? 0 : -1;
+    });
+    document.title = titles[name];
+    if (remember) {
+      try { localStorage.setItem('jadu-board.view', name); } catch (error) {}
+      if (location.hash !== '#' + name) {
+        try { history.replaceState(null, '', '#' + name); } catch (error) { location.hash = name; }
+      }
+    }
+  }
+
+  function initial() {
+    var fromHash = (location.hash || '').replace('#', '');
+    if (views[fromHash]) return fromHash;
+    var saved = '';
+    try { saved = localStorage.getItem('jadu-board.view') || ''; } catch (error) { saved = ''; }
+    return views[saved] ? saved : 'contest';
+  }
+
+  document.getElementById('todayLine').textContent = todayText();
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      show(button.getAttribute('data-view'), true);
+    });
+    button.addEventListener('keydown', function (event) {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      var index = buttons.indexOf(button);
+      var next = buttons[(index + (event.key === 'ArrowRight' ? 1 : buttons.length - 1)) % buttons.length];
+      next.focus();
+      show(next.getAttribute('data-view'), true);
+    });
+  });
+
+  window.addEventListener('hashchange', function () {
+    var name = (location.hash || '').replace('#', '');
+    if (views[name]) show(name, false);
+  });
+
+  show(initial(), false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "mode": "static",
+  "updated": "2026-12-07T22:15:00+09:00",
+  "summary": {
+    "total_earned": 0,
+    "withdrawn": 0,
+    "available_balance": 0,
+    "today_earned": 0,
+    "today_entries": 0,
+    "panel_count": 0,
+    "entry_count": 0,
+    "routine_count": 2,
+    "pending_count": 0,
+    "won_count": 0
+  },
+  "daily": [],
+  "panels": [
+    { "name": "패널나우", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "티패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "헤이폴", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "키위서베이", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "스마트패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "한국갤럽패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "엠브레인 패널파워", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
+    { "name": "라쿠텐 인사이트", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" }
+  ],
+  "routines": [
+    {
+      "id": "free-book-apply",
+      "name": "도서 서평단·리뷰노트 정기 탐색",
+      "schedule": "이틀마다",
+      "next_run": "12/9 10:19",
+      "state": "active"
+    },
+    {
+      "id": "reviewnote-check",
+      "name": "리뷰노트·무료체험 당첨 확인",
+      "schedule": "매일 15:00",
+      "next_run": "12/8 15:04",
+      "state": "active"
+    }
+  ],
+  "notes": [
+    "설문 패널 8곳은 아직 가입 전이라 잔액 0원이에요. 가입하면 잔액과 할 일이 여기에 채워집니다.",
+    "수익 기록이 아직 없어 일별 막대는 0원으로 표시돼요.",
+    "경품 응모 후보는 오른쪽 '공모전·이벤트' 탭의 경품 항목에서 가져와 보여줍니다."
+  ]
+}
