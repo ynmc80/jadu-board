@@ -573,8 +573,8 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     var s = computeSummary();
     var cells = [
       { key: 'total', label: '전체 누적', value: s.total, on: state.category === '전체' && !state.query && state.tab === 'upcoming' },
-      { key: 'contest', label: '공모·해커톤', value: s.contest, on: state.category === CATS[1] },
-      { key: 'prize', label: '경품·이벤트', value: s.prize, on: state.category === CATS[2] },
+      { key: 'contest', label: '공모전', value: s.contest, on: state.category === CATS[1] },
+      { key: 'prize', label: '경품', value: s.prize, on: state.category === CATS[2] },
       { key: 'wins', label: '당첨·선정', value: s.wins, on: state.tab === 'results' }
     ];
     $('#stats').innerHTML = cells.map(function(cell){
