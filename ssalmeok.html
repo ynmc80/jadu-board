@@ -179,6 +179,8 @@
   .money.sm.xlong{font-size:15px}
   .meta{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.55}
   .hero .card.today .meta{font-size:12px;letter-spacing:0}
+  /* 좁은 화면에서는 두 카드의 숫자 줄이 같은 높이에서 시작하도록 라벨 자리를 맞춘다 */
+  @media (max-width:699px){.hero .label{min-height:2.95em}}
   .meta b{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
   .dotsep{margin:0 4px;opacity:.7}
 
