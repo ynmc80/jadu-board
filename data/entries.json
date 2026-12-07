@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:34:16+09:00",
+  "updated": "2026-12-08T06:51:12+09:00",
   "note": "공모전·이벤트 현황판이 읽는 일정 목록입니다. 개인정보(실명·연락처·주소·계정) 없이 일정만 담습니다.",
   "entries": [
     {
@@ -494,6 +494,71 @@
       "applied_at": "2026-12-04",
       "status": "선정 완료",
       "summary": "12-04~12-23 20일 무료체험 중이에요. 12-21에 종료 이틀 전 점검으로 유료 전환 여부와 대여 태블릿·체험 패키지 반납 절차를 확인합니다.",
+      "proof": ""
+    },
+    {
+      "id": "prize-kdca-talk-202612",
+      "category": "경품·이벤트",
+      "title": "국민 제안 캠페인 「건강 궁금증 톡(Talk)」",
+      "organizer": "질병관리청",
+      "reward": "모바일 커피 쿠폰 2만 원권 (50명)",
+      "deadline": "2026-12-09",
+      "announce_date": "2026-12-16",
+      "applied_at": "2026-12-08",
+      "status": "응모 완료",
+      "summary": "건강·질병정보 제안 이벤트 응모 완료. 12월 16일 발표.",
+      "proof": ""
+    },
+    {
+      "id": "prize-seocho-stat-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 12월호 서초구 통계 퀴즈",
+      "organizer": "서초여성가족플라자 잠원센터",
+      "reward": "커피 기프티콘",
+      "deadline": "2026-12-18",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-08",
+      "status": "응모 완료",
+      "summary": "12월호 통계 퀴즈 2문항 응모 완료. 12월 4주차 카드뉴스 발표.",
+      "proof": ""
+    },
+    {
+      "id": "prize-anyang-10news-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 시민이 뽑은 안양시 10대 뉴스 투표",
+      "organizer": "안양시",
+      "reward": "메가커피 기프티콘 (50명)",
+      "deadline": "2026-12-13",
+      "announce_date": "2026-12-18",
+      "applied_at": "2026-12-08",
+      "status": "응모 완료",
+      "summary": "10대 뉴스 투표 응모 완료. 12월 중 당첨자 발표.",
+      "proof": ""
+    },
+    {
+      "id": "prize-tongyeong-seafood-202612",
+      "category": "경품·이벤트",
+      "title": "통영 대표 명품 수산물 선정 설문조사",
+      "organizer": "통영시",
+      "reward": "스타벅스 5,000원권 (100명)",
+      "deadline": "2026-12-10",
+      "announce_date": "2026-12-23",
+      "applied_at": "2026-12-08",
+      "status": "응모 완료",
+      "summary": "명품 수산물 설문 응모 완료. 12월 23일 발표.",
+      "proof": ""
+    },
+    {
+      "id": "prize-daedeok-crossword-202612",
+      "category": "경품·이벤트",
+      "title": "대덕라이프 12월호(263호) 십자말풀이",
+      "organizer": "대전 대덕구",
+      "reward": "기프티콘",
+      "deadline": "2026-12-20",
+      "announce_date": "",
+      "applied_at": "2026-12-08",
+      "status": "응모 완료",
+      "summary": "12월호 십자말풀이 응모 완료. 당첨 시 개별 문자 발송.",
       "proof": ""
     }
   ]
