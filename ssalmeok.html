@@ -696,11 +696,20 @@
     summary.today_entries = mapped.filter(function (entry) { return entry.applied === kstToday(); }).length;
     summary.pending_count = mapped.filter(function (entry) { return entry.status === 'pending' && !entry.candidate; }).length;
 
+    var daily = Array.isArray(data.daily) && data.daily.length ? data.daily : zeroDaily();
+    var counts = {};
+    mapped.forEach(function (entry) {
+      if (entry.applied) counts[entry.applied] = (counts[entry.applied] || 0) + 1;
+    });
+    daily.forEach(function (day) {
+      if (!Number(day.entries) && counts[day.date]) day.entries = counts[day.date];
+    });
+
     return {
       ok: true,
       mode: data.mode || 'static',
       summary: summary,
-      daily: Array.isArray(data.daily) && data.daily.length ? data.daily : zeroDaily(),
+      daily: daily,
       panels: Array.isArray(data.panels) ? data.panels : [],
       entries: mapped,
       routines: Array.isArray(data.routines) ? data.routines : [],
