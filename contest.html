@@ -699,10 +699,12 @@ h1{margin:7px 0 5px;font-size:26px;line-height:1.16;font-weight:800;letter-spaci
     if (entry.reward) {
       meta += '<span class="reward">' + ICON.trophy + '<span>' + esc(entry.reward) + '</span></span>';
     }
-    if (entry.announce && !isDecided(entry)) {
+    if (entry.announce && !isDecided(entry) && entry.deadline) {
       meta += '<span class="date">발표 ' + fmtDate(entry.announce) + '</span>';
+    } else if (!meta && entry.deadline) {
+      meta += '<span class="date">마감 ' + fmtDate(entry.deadline) + '</span>';
     } else if (!meta) {
-      meta += '<span class="date">' + (entry.deadline ? '마감 ' + fmtDate(entry.deadline) : '일정 미정') + '</span>';
+      meta += '<span class="date">' + (entry.announce ? '발표 ' + fmtDate(entry.announce) : '일정 미정') + '</span>';
     }
     return '<article class="' + cls + '" role="button" tabindex="0" data-id="' + esc(entry.id) + '" aria-label="' + esc(entry.title) + ' 상세 보기">' +
       '<div class="stub">' + stubHTML(entry) + '</div>' +
@@ -786,7 +788,8 @@ h1{margin:7px 0 5px;font-size:26px;line-height:1.16;font-weight:800;letter-spaci
     state.lastFocus = document.activeElement;
     var st = entryState(entry);
     var pillClass = st === '미선정' ? 'lost' : (st === '당첨' || st === '수상') ? 'win' : st === '마감임박' ? 'soon' : st === '마감' ? 'closed' : 'open';
-    var pillText = st === '미선정' ? '미선정' : (st === '당첨' || st === '수상') ? stampText(entry) : st;
+    var selected = /선정/.test(entry.status) && !/미선정/.test(entry.status);
+    var pillText = st === '미선정' ? '미선정' : (st === '당첨' || st === '수상') ? stampText(entry) : (selected ? '선정 완료' : st);
 
     var facts = [];
     if (entry.deadline || entry.deadlineRaw) {
