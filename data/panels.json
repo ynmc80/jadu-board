@@ -1,7 +1,7 @@
 {
   "ok": true,
   "mode": "static",
-  "updated": "2026-12-09T01:25:00+09:00",
+  "updated": "2026-12-09T02:55:00+09:00",
   "summary": {
     "total_earned": 0,
     "withdrawn": 0,
@@ -18,14 +18,14 @@
     "culture_gyeongbuk": 32,
     "culture_national": 34,
     "culture_daegu": 19,
-    "places_count": 72,
-    "places_gumi": 19,
-    "places_daegu": 21,
-    "places_gyeongbuk": 32,
-    "places_cafe": 16,
+    "places_count": 105,
+    "places_gumi": 26,
+    "places_daegu": 30,
+    "places_gyeongbuk": 49,
+    "places_cafe": 65,
     "places_food": 16,
     "places_spot": 24,
-    "places_winter": 16
+    "places_bakery": 49
   },
   "daily": [],
   "panels": [

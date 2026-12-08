@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T01:20:00+09:00",
-  "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
+  "updated": "2026-12-09T02:20:00+09:00",
+  "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
       "id": "book-decode",
@@ -4821,23 +4821,28 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-museum-people",
+      "id": "plc-dg-haewoldang",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "수성구",
-      "genre": "겨울체험",
-      "title": "[특별전시 연계] 달구벌 사람들",
-      "address": "국립대구박물관 · 대구 수성구",
-      "price": "무료 (회차당 40명, 1가족 4인)",
-      "hours": "2026.12.19~2027.02.27 격주 토·목 10:00~11:30 · 수업일 2주 전 10:00~전날 16:00 누리집 선착순",
-      "parking": "",
-      "summary": "초등학생 가족 대상 특별전시 연계 교육.",
-      "note": "접수는 누리집 선착순. 회차당 40명.",
-      "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001081",
+      "area": "동구 효동로",
+      "genre": "카페",
+      "bakery": true,
+      "title": "해월당 동촌유원지점",
+      "address": "대구 동구 효동로6길 5-26 (1~4층)",
+      "price": "아메리카노 5,000 · 카페라떼 5,500 · 딸기에이드 6,500 · 소금빵·크림빵·크루아상",
+      "hours": "매일 10:00–22:30 (LO 21:30) · 연중무휴",
+      "parking": "매장 앞 무료 주차장(넓음, 주말 만차 잦음)",
+      "summary": "동촌유원지 언덕 위 4층 대형 베이커리 카페. 1층 베이커리, 3~4층 카페 통창으로 금호강·유원지 뷰.",
+      "note": "1층 빵 주문 후 층별 좌석 이용. 2층은 이스트빌리지 다이닝. 주말 저녁엔 빵이 일찍 떨어져 낮 방문이 좋아요.",
+      "url": "http://place.map.kakao.com/1311512284",
       "links": [
         {
-          "label": "신청·안내",
-          "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001081"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1311512284"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/haewoldang_dongchon"
         }
       ],
       "deadline": "",
@@ -4848,23 +4853,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-curator",
+      "id": "plc-dg-slowbutbarrel",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "수성구",
-      "genre": "겨울체험",
-      "title": "[특별전시 연계] 큐레이터와의 대화",
-      "address": "국립대구박물관 · 대구 수성구",
-      "price": "무료",
-      "hours": "2026.12.09, 12.23, 2027.01.03, 01.27, 02.17 14:00~15:00 · 당일 현장 선착순 30명",
-      "parking": "",
-      "summary": "큐레이터가 전시를 해설하는 대화 프로그램.",
-      "note": "예약 없이 당일 현장 선착순 30명.",
-      "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001080",
+      "area": "동구 신평동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "슬로우벗베럴 대구점",
+      "address": "대구 동구 신평로 113",
+      "price": "소금빵·크루아상 4,000원대 · 케이크·구움과자 · 음료 6,000원대(시즌 살구 음료 별도)",
+      "hours": "매일 10:30–22:00 (LO 21:30)",
+      "parking": "카페 안쪽 대형 무료 주차장 80대 이상",
+      "summary": "1,350평 초대형 베이커리 카페. 잔디 테라스의 피라미드 조형물과 폰드, 프랑스산 버터로 직접 굽는 빵.",
+      "note": "대구판 루브르 피라미드 포토존. 자체 체리농장 시즌(5~6월) 행사. 주말 오후 주차 대기 길어요.",
+      "url": "https://maps.google.com/?cid=2703564532007434467",
       "links": [
         {
-          "label": "안내",
-          "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001080"
+          "label": "카카오맵",
+          "url": "https://maps.google.com/?cid=2703564532007434467"
         }
       ],
       "deadline": "",
@@ -4875,23 +4881,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-tree",
+      "id": "plc-dg-jeongpyeongdang",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "중구",
-      "genre": "겨울체험",
-      "title": "빛나는 트리와 함께하는 크리스마스",
-      "address": "대구향토역사관 · 대구 중구",
-      "price": "무료 (매일 50개)",
-      "hours": "2026.12.25~12.27 · 당일 1층 전시실 현장 선착순",
-      "parking": "",
-      "summary": "어린이 동반 가족 대상 크리스마스 체험.",
-      "note": "온라인 접수 없이 당일 현장 선착순(매일 50개).",
-      "url": "https://www.dg1news.com/news/articleView.html?idxno=25387",
+      "area": "달서구 본리동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "정평당 본점",
+      "address": "대구 달서구 대명천로 245 (1·2층)",
+      "price": "정평당바게트 5,000 · 뺑오쇼콜라 4,500 · 뺑브라우니 5,800 · 카페라떼 5,500",
+      "hours": "매일 10:00–23:00 (LO 22:30)",
+      "parking": "건물 앞·뒤·필로티 전용 주차장(넓음)",
+      "summary": "르 꼬르동 블루 출신 셰프의 대형 베이커리 카페. 초코바게트·소금빵과 2층 테라스.",
+      "note": "오픈 직후엔 빵이 없어 11시 이후 방문이 좋아요. 1인 1음료, 2층 계단이 가파릅니다.",
+      "url": "https://maps.google.com/?cid=11453840360268966276",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.dg1news.com/news/articleView.html?idxno=25387"
+          "label": "카카오맵",
+          "url": "https://maps.google.com/?cid=11453840360268966276"
         }
       ],
       "deadline": "",
@@ -4902,23 +4909,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-library",
+      "id": "plc-dg-madeleine-apsan",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "동구",
-      "genre": "겨울체험",
-      "title": "12월 독서문화행사 — 책장을 접어, 크리스마스를 펼치다",
-      "address": "대구광역시립동부도서관 · 대구 동구",
-      "price": "무료",
-      "hours": "2026.12.19(토) 13:00~14:30, 14:40~16:10 · 12.09~ 누리집 선착순",
-      "parking": "",
-      "summary": "초등 3~6학년 40명 대상 독서문화행사.",
-      "note": "12.09부터 누리집 선착순 접수.",
-      "url": "https://www.klej.kr/news/articleView.html?idxno=991",
+      "area": "남구 대명동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "마들렌베이커리 앞산점",
+      "address": "대구 남구 현충로 54",
+      "price": "소금빵 3,900 · 올리브치아바타 6,500 · 생크림바케트 6,900 · 땅콩버터크로와상 7,000",
+      "hours": "매일 09:30–24:00",
+      "parking": "매장 앞 전용 주차장 20대 이상",
+      "summary": "지하~루프탑 3층 대형 베이커리 카페. 앞산 뷰 루프탑과 그래피티 지하 공간, 빵 60여 종.",
+      "note": "앞산 드라이브·곤지곤지 식사 후 카페 코스로 좋아요. 주말엔 주차장이 붐빕니다.",
+      "url": "https://maps.google.com/?cid=11120546056006849800",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.klej.kr/news/articleView.html?idxno=991"
+          "label": "카카오맵",
+          "url": "https://maps.google.com/?cid=11120546056006849800"
         }
       ],
       "deadline": "",
@@ -4929,23 +4937,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-kansong",
+      "id": "plc-dg-deokcheon418",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "수성구",
-      "genre": "겨울체험",
-      "title": "2026 밤의 미술관: 기획자의 시선",
-      "address": "대구간송미술관 · 대구 수성구",
-      "price": "프로그램 무료 (전시 관람료 별도·30% 할인)",
-      "hours": "2026.12.23(수) 18:00~20:00 · 12.11~ 온라인 사전 신청(70명)",
-      "parking": "",
-      "summary": "기획자 시선으로 전시를 듣는 야간 프로그램.",
-      "note": "70명 사전 신청. 전시 관람료는 별도(30% 할인).",
-      "url": "https://www.trvlogue.com/ko/daegu-kansong-jeongseon-exhibition",
+      "area": "수성구 삼덕동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "덕천418 × 롤링핀",
+      "address": "대구 수성구 유니버시아드로 66-46",
+      "price": "롤링핀 천연발효빵 5,000~7,000원대 · 브런치 15,000원대 · 음료 6,000원대",
+      "hours": "평일 10:00–20:00 / 토·일 10:00–22:00 (계절 변동)",
+      "parking": "건물 옆 주차장(협소) — 도로변 주차 병행",
+      "summary": "대구미술관 맞은편 3층 규모 정원형 베이커리 카페. 야외 정원·산책로와 롤링핀 천연발효빵.",
+      "note": "주차장이 좁아 평일 오후에도 대기. 브런치 주문은 10:30~16:00.",
+      "url": "http://place.map.kakao.com/655891904",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.trvlogue.com/ko/daegu-kansong-jeongseon-exhibition"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/655891904"
         }
       ],
       "deadline": "",
@@ -4956,23 +4965,32 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-dg-science",
+      "id": "plc-dg-aufonddubois",
       "category": "맛집·나들이",
       "region": "대구",
-      "area": "달성군",
-      "genre": "겨울체험",
-      "title": "윈터 미션 어드벤처 / 수험생 무료입장",
-      "address": "국립대구과학관 · 대구 달성군",
-      "price": "이벤트 무료 (수험생 동반 1인 무료입장)",
-      "hours": "2026.12월 겨울방학 기간(수험생 ~12.31) · 현장 선착순",
-      "parking": "",
-      "summary": "겨울방학 기간 과학관 이벤트. 수험생은 12.31까지 무료입장.",
-      "note": "현장 선착순. 상설전시 입장료는 별도.",
-      "url": "https://scicenter.or.kr/bbs/board.php?bo_table=member_news&page=9&wr_id=16453",
+      "area": "달성군 가창면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "오퐁드부아",
+      "address": "대구 달성군 가창면 주리2길 104",
+      "price": "감자크림 치아바타·바게트 등 빵 6,000~7,000원대 · 카푸치노 6,000원대",
+      "hours": "평일 11:00–20:00 / 토·일 11:00–21:00 (월요일 휴무 표기 — 방문 전 확인)",
+      "parking": "전용 주차장 2곳(넓음), 무료",
+      "summary": "가창 숲속 '숲의 샘' 컨셉 대형 베이커리 카페. 한옥 건물과 신관, 티하우스·다이닝이 함께 있어요.",
+      "note": "주말엔 사람이 많아 한적한 분위기를 기대하긴 어려워요. 반려동물 동반 가능.",
+      "url": "http://place.map.kakao.com/817232339",
       "links": [
         {
-          "label": "안내",
-          "url": "https://scicenter.or.kr/bbs/board.php?bo_table=member_news&page=9&wr_id=16453"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/817232339"
+        },
+        {
+          "label": "구글맵",
+          "url": "https://maps.google.com/?cid=2464699467764534170"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/cafe_aufonddubois"
         }
       ],
       "deadline": "",
@@ -4983,23 +5001,188 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gm-car",
+      "id": "plc-dg-juri485",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 가창면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "주리485",
+      "address": "대구 달성군 가창면 주리2길 48",
+      "price": "아메리카노 5,500 · 소금빵 3,500(4개 12,000) · 브리오슈 플레이트 8,900 · 잠봉뵈르 9,500",
+      "hours": "평일 10:30–19:00 (LO 18:30) / 토·일 10:30–20:00 (LO 19:30)",
+      "parking": "전용 주차장 매우 넓음(내려가는 길 가파름)",
+      "summary": "가창 마운틴뷰 대형 베이커리 카페. 본관·별관 가든파크와 잔디마당, 브리오슈가 시그니처.",
+      "note": "산속이라 벌레가 있을 수 있어요. 반려동물은 야외만, 브리오슈는 1인 2개까지 포장.",
+      "url": "http://place.map.kakao.com/771254968",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/771254968"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/juri.485"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-rully-gachang",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 가창면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "룰리커피 가창점",
+      "address": "대구 달성군 가창면 우록길 76",
+      "price": "아이스크림커피 6,500 · 드립커피 6,500 · 바게트+생크림 세트 7,500~9,500 · 치즈케이크 7,500",
+      "hours": "월~금 10:00–20:30 (LO 19:30) / 토·일 10:00–22:00 (LO 21:00)",
+      "parking": "무료 제1·2 주차장",
+      "summary": "삼산지 호수를 통창으로 담은 대형 카페. 높은 층고와 브릿지 구조, 야외 테라스.",
+      "note": "주말엔 통창 자리 웨이팅이 생겨요. 바게트+생크림 조합이 인기.",
+      "url": "http://place.map.kakao.com/642782312",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/642782312"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/rullycoffee"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-cuddlepod",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "동구 진인동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "커들포드 (CUDDLEPOD)",
+      "address": "대구 동구 팔공로 1334",
+      "price": "아메리카노 5,500 · 레몬에이드 7,000 · 상투과자 6,500 · 올리브새우피자 5,800 · 파스타·돈가스",
+      "hours": "월~금 10:00–19:00 / 토·일 10:00–21:00",
+      "parking": "매장 앞 대형 전용 주차장",
+      "summary": "팔공산 자락 베이커리 카페. 계류가 흐르는 야외 정원·산책로와 높은 층고의 통창.",
+      "note": "2층은 노키즈존, 여름엔 개울 물놀이. 팔공산 드라이브 중간 기착지로 좋아요.",
+      "url": "http://place.map.kakao.com/1936813086",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1936813086"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-heima",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "동구 공산동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "헤이마 (HEIMA)",
+      "address": "대구 동구 파계로 573",
+      "price": "아메리카노 5,500 · 카페라떼 6,000 · 흑임자크림라떼 7,000 · 소금빵·구움과자",
+      "hours": "매일 10:00–22:00 (LO 21:30)",
+      "parking": "본관·별관 두 곳의 넓은 무료 주차장",
+      "summary": "팔공산 파계로의 정원형 갤러리 카페. 조경된 정원·산책로와 앵무새, 대형 베이커리 진열.",
+      "note": "주말엔 실내 자리 경쟁이 치열해 야외 테이블을 이용하는 편이 나아요.",
+      "url": "http://place.map.kakao.com/1404157553",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1404157553"
+        },
+        {
+          "label": "구글맵",
+          "url": "https://maps.google.com/?cid=12034447586795034389"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/heima_plutus"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-forest-heritage",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 화원읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "포레스트 헤리티지",
+      "address": "대구 달성군 화원읍 사문진로 424 (천내리 286)",
+      "price": "아메리카노 5,500 · 포레스트라떼 8,200 · 헤리티지슈페너 7,300 · 이인상 명인 빵",
+      "hours": "매일 09:30–23:00 (LO 22:50)",
+      "parking": "뒤편 대형 주차장, 3시간 무료(카운터 등록)",
+      "summary": "화원 사문진나루 인근 프리미엄 베이커리 카페. 이인상 명인의 당일생산 빵과 스페셜티 커피.",
+      "note": "카페 규모에 비해 주차장이 매우 넓어 차로 가기 편해요. 화원역 1번 출구 도보 9분.",
+      "url": "http://place.map.kakao.com/534585770",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/534585770"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/forest.heritage"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-moenu",
       "category": "맛집·나들이",
       "region": "구미·칠곡·김천",
-      "area": "구미",
-      "genre": "겨울체험",
-      "title": "요리조리! 스마트 자동차",
-      "address": "구미어린이과학체험관 · 양포도서관 · 구미",
-      "price": "무료 (회당 20명)",
-      "hours": "2026.12월 매주 토·일 14:30, 16:30 · 당일 13:30~ 양포도서관 3층 현장 접수",
-      "parking": "",
-      "summary": "유아~초등 가족 대상 스마트 자동차 만들기.",
-      "note": "당일 현장 접수 20명. 13:30부터.",
-      "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=1&idx=845031&mid=0401020000",
+      "area": "구미 고아읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "모에누 베이커리 (MOENU)",
+      "address": "경북 구미시 고아읍 봉한3길 4",
+      "price": "아메리카노 5,500 · 카페라떼 6,000 · 소금빵 3,500 · 고메버터 크로와상 4,000 · 제철과일 크로와상 7,800",
+      "hours": "매일 08:30–22:00 (LO 21:00) · 연중무휴",
+      "parking": "대형 전용 주차장 무료 + 만차 시 맞은편 시민행복 공영주차장",
+      "summary": "구미 대표 대형 베이커리 카페. 시즌 포토존과 방갈로·야외정원, 직접 굽는 빵 진열이 넓어요.",
+      "note": "주말 오후 주차 대기가 길어 오픈런이 편해요. 겨울 '눈 내리는 모에누' 포토존 인기.",
+      "url": "http://place.map.kakao.com/1918631180",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=1&idx=845031&mid=0401020000"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1918631180"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/moenu__"
         }
       ],
       "deadline": "",
@@ -5010,23 +5193,28 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gm-santa",
+      "id": "plc-gm-stay550",
       "category": "맛집·나들이",
       "region": "구미·칠곡·김천",
-      "area": "구미",
-      "genre": "겨울체험",
-      "title": "산타가 된 과학관",
-      "address": "구미과학관 · 구미",
-      "price": "체험 무료 (입장료 별도)",
-      "hours": "2026.12.01~12.31 10:00~18:00 · 토·일·12/25 14:00~17:00 키링·키트 체험",
-      "parking": "",
-      "summary": "12월 한 달 크리스마스 체험. 주말·크리스마스에는 오후에 키링·키트 체험.",
-      "note": "체험은 무료지만 과학관 입장료는 별도.",
-      "url": "https://www.gumi.go.kr/well/bbs/view.do?bbsSn=2201&key=2505131356765",
+      "area": "구미 송정동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "스테이550 (stay550)",
+      "address": "경북 구미시 송정대로 102-1 1층",
+      "price": "아메리카노 5,000 · 카페라떼 5,800 · 소금빵 4,000 · 소금앙버터 4,500 · 딸기케이크(홀) 48,000",
+      "hours": "매일 09:00–22:00 (LO 21:30) · 연중무휴",
+      "parking": "건물 지하주차장 + 매장 앞 주차, 토·일·공휴일 인근 공영주차장 무료",
+      "summary": "300평 2층 도심형 대형 베이커리 카페. 딸기케이크와 30여 종 베이커리 진열.",
+      "note": "구미문화예술회관 맞은편이라 공연 전후 들르기 좋아요.",
+      "url": "http://place.map.kakao.com/1448699560",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gumi.go.kr/well/bbs/view.do?bbsSn=2201&key=2505131356765"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1448699560"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/stay550_2"
         }
       ],
       "deadline": "",
@@ -5037,23 +5225,56 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gm-picturebook",
+      "id": "plc-gm-geumodang",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 남통동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "금오당",
+      "address": "경북 구미시 선기로2길 6",
+      "price": "소금빵 3,000 · 몽블랑 6,500 · 육쪽마늘빵 · 미니고구마식빵 4,300 · 명란감자치즈소금빵 5,400",
+      "hours": "매일 08:30–22:00 / 휴무 매월 2·4째 월요일",
+      "parking": "건물 뒤 전용 무료주차장 + 옆 시민행복주차장",
+      "summary": "금오산 입구의 대형 베이커리 카페. 천연발효종 빵과 프랑스 발효버터 소금빵, 좌식 자리.",
+      "note": "1층은 애견동반. 금오산 케이블카·도립공원과 묶는 드라이브 코스.",
+      "url": "http://place.map.kakao.com/636266183",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/636266183"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-whodcoffee",
       "category": "맛집·나들이",
       "region": "구미·칠곡·김천",
       "area": "구미 인동",
-      "genre": "겨울체험",
-      "title": "몽글몽글 그림책 콘서트",
-      "address": "구미시립인동도서관 · 송정나래 작은도서관 · 구미",
-      "price": "무료",
-      "hours": "2026.12.19(토) 인동 14:00 / 송정나래 17:30 · 구미시립도서관 누리집 선착순",
-      "parking": "",
-      "summary": "어린이 동반 가족 대상 그림책 콘서트.",
-      "note": "도서관 누리집 선착순. 두 곳 중 한 곳 선택.",
-      "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=211&idx=844954&mid=0504020000",
+      "genre": "카페",
+      "bakery": true,
+      "title": "후드커피 (WHO'D COFFEE)",
+      "address": "경북 구미시 여헌로 56",
+      "price": "크루아상 4,300 · 크림 크루아상 4,800 · 소금빵 3,800 · 소금잠봉 4,500 · 치즈치아바타 4,300",
+      "hours": "매일 10:00–22:30",
+      "parking": "건물 앞 주차",
+      "summary": "인동 2층 규모 베이커리 카페. 매일 굽는 크루아상·치아바타와 2층 테라스.",
+      "note": "빵이 주인공인 집이라 오후엔 품절이 있어요. 1인 1음료 여유.",
+      "url": "http://place.map.kakao.com/81166270",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=211&idx=844954&mid=0504020000"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/81166270"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/whod_coffee"
         }
       ],
       "deadline": "",
@@ -5064,23 +5285,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gm-workshop",
+      "id": "plc-gm-dec17",
       "category": "맛집·나들이",
       "region": "구미·칠곡·김천",
-      "area": "구미",
-      "genre": "겨울체험",
-      "title": "뚝딱뚝딱 크리스마스 겨울 공방 / 2027 겨울방학특강",
-      "address": "구미도서관 · 구미",
-      "price": "무료",
-      "hours": "공방 12.19(접수 ~12.15) · 겨울방학특강 2027.01.06 10:00 접수",
-      "parking": "",
-      "summary": "6세~초3 가족 15팀 겨울 공방과 2027 겨울방학특강.",
-      "note": "공방 접수는 12.15까지. 특강은 2027.01.06 10:00 접수 시작.",
-      "url": "https://www.gbelib.kr/gm/board/view.do?menu_idx=58&manage_idx=132&board_idx=294416",
+      "area": "구미 옥계동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "십이월칠일",
+      "address": "경북 구미시 흥안로2길 10 (1층 101호)",
+      "price": "크랙 소금빵 3,500 · 크림쏙 소금빵 4,500 · 잠봉뵈르 소금빵 8,500 · 브런치 플레이트 24,000",
+      "hours": "월~목 10:00–19:00 (LO 18:00) / 토·일 12:00–19:00 · 휴무일 1일 있음(플랫폼 표기 상이 — 전화 확인)",
+      "parking": "매장 앞 주차(소규모) — 골목 주차 병행",
+      "summary": "옥계동 소금빵 전문 베이커리 카페. 두툼한 '크랙 소금빵'과 브런치 플레이트.",
+      "note": "릴스로 알려진 소금빵집이라 주말 오전 대기. 당일 생산·소진.",
+      "url": "http://place.map.kakao.com/1288971240",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gbelib.kr/gm/board/view.do?menu_idx=58&manage_idx=132&board_idx=294416"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1288971240"
         }
       ],
       "deadline": "",
@@ -5091,23 +5313,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-seorabeol",
+      "id": "plc-gm-myungga-dongmyeong",
       "category": "맛집·나들이",
-      "region": "경북",
-      "area": "경주",
-      "genre": "겨울체험",
-      "title": "서라벌 워크스루 시범운영",
-      "address": "국가유산청 · 신라고분정보센터 · 경주",
-      "price": "무료",
-      "hours": "2026.12.08~12.24 13:00~18:00 · 〈용의 시야〉 네이버 예약, 〈디스커버리〉 현장",
-      "parking": "",
-      "summary": "만 8세 이상. 신라 고분을 실감형으로 체험.",
-      "note": "〈용의 시야〉는 네이버 예약, 〈디스커버리〉는 현장 무료.",
-      "url": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17295&brdType=R&recordCnt=10&searchField=&searchText=&thisPage=1",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 동명면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "커피명가 동명레이크점",
+      "address": "경북 칠곡군 동명면 한티로 115-22",
+      "price": "아메리카노 5,500 · 카페라떼 6,000 · 명가치노 6,000 · 딸기라떼 6,500 · 팥빙수 13,000",
+      "hours": "토 10:30–21:00 / 일 10:30–20:00 (공식 10:30–21:00, 월 휴무설 있음 — 방문 전 확인)",
+      "parking": "매장 앞 전용 무료 주차장(넓음)",
+      "summary": "동명저수지를 통창으로 담은 '물멍' 카페. 2층 루프탑과 시즌 딸기케이크.",
+      "note": "팔공산 드라이브 코스. 주말 오후 대기 있음, 출발 전 영업시간 확인 권장.",
+      "url": "http://place.map.kakao.com/1692177346",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17295&brdType=R&recordCnt=10&searchField=&searchText=&thisPage=1"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1692177346"
         }
       ],
       "deadline": "",
@@ -5118,23 +5341,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-gyeongju-museum",
+      "id": "plc-gm-butterbrew",
       "category": "맛집·나들이",
-      "region": "경북",
-      "area": "경주",
-      "genre": "겨울체험",
-      "title": "상설전시 정규 무료 해설 & 어린이박물관",
-      "address": "국립경주박물관 · 경주",
-      "price": "무료 (회당 30명)",
-      "hours": "상시 10:00·11:00·13:00·14:00·15:00 · 12/14 휴실, 12/25~27 미운영 · 현장 선착순",
-      "parking": "",
-      "summary": "누구나 참여하는 상설전시 해설과 어린이박물관.",
-      "note": "12/14 휴실, 12/25~27 미운영.",
-      "url": "https://gyeongju.museum.go.kr/_prog/bbs/?GotoPage=1&code=0701&menu_dvs_cd=0701&mode=V&no=5571&site_dvs_cd=kor",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 동명면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "버터앤브루 팔공산본점",
+      "address": "경북 칠곡군 동명면 기성3길 5",
+      "price": "아메리카노 5,900~6,400 · 카페라떼 6,400 · 크림라떼 6,900 · 말렌카 허니케이크 · 생딸기 퐁당케이크 8,500",
+      "hours": "월~토 09:00–22:00 (LO 21:00) / 일 09:00–21:00 (LO 20:00) · 연중무휴",
+      "parking": "전용 대형 무료 주차장(주말 오후 만차 가능)",
+      "summary": "팔공산 계곡을 낀 초대형 베이커리 카페. 말렌카 허니케이크가 시그니처, 1·2층 테라스.",
+      "note": "포토존·네컷사진기 구비로 가족 나들이에 좋아요. 주말 오후 주차 만차.",
+      "url": "http://place.map.kakao.com/1126873058",
       "links": [
         {
-          "label": "안내",
-          "url": "https://gyeongju.museum.go.kr/_prog/bbs/?GotoPage=1&code=0701&menu_dvs_cd=0701&mode=V&no=5571&site_dvs_cd=kor"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1126873058"
         }
       ],
       "deadline": "",
@@ -5145,23 +5369,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-poma",
+      "id": "plc-gm-caferudic",
       "category": "맛집·나들이",
-      "region": "경북",
-      "area": "포항",
-      "genre": "겨울체험",
-      "title": "2026 POMA 아카데미 & 스틸아트 기획전 《RE: Figure》",
-      "address": "포항시립미술관 · 포항",
-      "price": "무료",
-      "hours": "아카데미 12.12(토) 14:00~16:00 · 기획전 ~2027.01.03(월 휴관)",
-      "parking": "",
-      "summary": "전 연령 대상 아카데미와 스틸아트 기획전.",
-      "note": "미술관은 월요일 휴관.",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090930",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 동명면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "카페루딕 팔공산",
+      "address": "경북 칠곡군 동명면 팔공산로1길 12",
+      "price": "대표: 고구마 식빵 · '아이엠루딕'(시그니처) — 메뉴 가격은 매장 표기 확인 필요",
+      "hours": "매일 10:00–22:00",
+      "parking": "넓은 전용 주차장",
+      "summary": "팔공산 드라이브길의 신규 대형 브런치 베이커리. 매장 옆 미니 농장과 넓은 홀.",
+      "note": "2026년 신규 오픈 매장이라 가격·메뉴가 자주 바뀌어요. 방문 전 매장 확인 권장.",
+      "url": "https://maps.google.com/?cid=12776232420350353963",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090930"
+          "label": "카카오맵",
+          "url": "https://maps.google.com/?cid=12776232420350353963"
         }
       ],
       "deadline": "",
@@ -5172,23 +5397,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-reading",
+      "id": "plc-gm-meta1976",
       "category": "맛집·나들이",
-      "region": "경북",
-      "area": "안동·예천 도청신도시",
-      "genre": "겨울체험",
-      "title": "2027년 겨울방학 독서교실",
-      "address": "경북도서관 · 안동·예천 도청신도시",
-      "price": "수강료 무료 (일부 재료비 별도)",
-      "hours": "2027.01.12~01.22 · 12.03~12.14 18:00 누리집 온라인 선착순(72명)",
-      "parking": "",
-      "summary": "초1~중학생 대상 겨울방학 독서교실.",
-      "note": "12.14 18:00까지 온라인 선착순 72명.",
-      "url": "https://www.gb.go.kr/lib/board/detail.tc?boardName=NOTICE&boardNo=3887&mn=2376&mngNo=384&pageIndex=1&pageSeq=1613&viewType=sub",
+      "region": "구미·칠곡·김천",
+      "area": "김천 교동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "메타1976",
+      "address": "경북 김천시 조각공원길 330-137",
+      "price": "메타슈페너 7,000 · 메타라떼 7,000 · 아메리카노 5,500 · 연탄빵 8,500 · 브런치 세트 15,900",
+      "hours": "매일 10:00–22:00 (LO 21:30) · 연중무휴 / 브런치 10:00–16:00",
+      "parking": "건물 앞 전용 주차장 무료(주말 오후 만차 잦음)",
+      "summary": "메타세쿼이아 가로수길 끝, 고속도로를 통창으로 담은 김천 대표 대형 베이커리 카페.",
+      "note": "피스타치오 크림 메타슈페너와 유기농 밀가루 빵. 주말 오후 주차 만차 흔해요.",
+      "url": "http://place.map.kakao.com/1777840546",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gb.go.kr/lib/board/detail.tc?boardName=NOTICE&boardNo=3887&mn=2376&mngNo=384&pageIndex=1&pageSeq=1613&viewType=sub"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1777840546"
         }
       ],
       "deadline": "",
@@ -5199,23 +5425,24 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-aqua",
+      "id": "plc-gm-billybaker",
       "category": "맛집·나들이",
-      "region": "경북",
-      "area": "상주",
-      "genre": "겨울체험",
-      "title": "아쿠아키즈 어린이 체험교실",
-      "address": "경상북도 내수면관상어비즈니스센터 · 상주",
-      "price": "무료",
-      "hours": "2026.12.28~12.31 · 접수 12.14 10:00~12.16 18:00 선착순",
-      "parking": "",
-      "summary": "도내 초등 100명 대상 물고기·수생생물 체험.",
-      "note": "접수 12.14 10:00~12.16 18:00 선착순.",
-      "url": "https://www.gb.go.kr/gbaqua",
+      "region": "구미·칠곡·김천",
+      "area": "김천 남면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "빌리베이커 (BILLY BAKER)",
+      "address": "경북 김천시 남면 아포대로 332",
+      "price": "아메리카노 5,000 · 카페라떼 5,500 · 프레첼 5,300 · 퀸아망 4,900 · 치요다 파운드케이크 13,900",
+      "hours": "10:30–21:00 (LO 20:30) / 휴무 매주 화요일",
+      "parking": "매장 앞 넓은 전용 주차장 무료",
+      "summary": "동김천IC 1분, 미국 다이너 감성 대형 베이커리 카페. 새벽 6시부터 직접 굽는 빵.",
+      "note": "전 구간 케어키즈존. 화요일 휴무이니 주말 드라이브 계획에 참고하세요.",
+      "url": "http://place.map.kakao.com/1060363772",
       "links": [
         {
-          "label": "안내",
-          "url": "https://www.gb.go.kr/gbaqua"
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1060363772"
         }
       ],
       "deadline": "",
@@ -5226,20 +5453,862 @@
       "proof": ""
     },
     {
-      "id": "plc-wi-gb-andong-lib",
+      "id": "plc-gm-lavive",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 부곡동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "팜앤키친 라비브",
+      "address": "경북 김천시 부곡길 91 (김천농협 로컬푸드복합문화센터 2층)",
+      "price": "오란다·소금빵·밤가득 밤식빵 등 베이커리, 음료 5,000원대",
+      "hours": "매일 11:00–22:00",
+      "parking": "로컬푸드복합문화센터 무료 주차장(넓음)",
+      "summary": "김천 로컬푸드센터 2층 베이커리 카페. 오란다와 소금빵이 인기, 매장이 넓어요.",
+      "note": "장 보러 온 김에 들르기 좋은 실속형. 대형 마트 주차장을 함께 씁니다.",
+      "url": "http://place.map.kakao.com/1529623902",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1529623902"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-haussoseo",
       "category": "맛집·나들이",
       "region": "경북",
-      "area": "안동 풍산",
-      "genre": "겨울체험",
-      "title": "안동도서관 풍산분관 송년문화행사",
-      "address": "안동도서관 풍산분관 · 안동",
-      "price": "무료",
-      "hours": "2026.12.13~12.24 · 문의 054-858-7613",
-      "parking": "",
-      "summary": "어린이·가족 대상 송년문화행사.",
-      "note": "세부 일정은 안동도서관 풍산분관 문의(054-858-7613).",
-      "url": "",
-      "links": [],
+      "area": "성주 선남면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "하우스소서 (Haus So Seo)",
+      "address": "경북 성주군 선남면 용신6길 45",
+      "price": "흑임자크림라떼 6,500 · 밤 카페라떼 6,500 · 샥슈카 13,500 · 불고기크림떡볶이 13,000 · 티슈브레드",
+      "hours": "매일 10:00–21:00 (LO 20:30) · 연중무휴 / 브런치 10:00–19:00",
+      "parking": "1·2주차장 무료(만차 시 2주차장)",
+      "summary": "성주 '소서집' 복합문화공간. 잔디정원·방갈로·편집숍과 베이커리 카페가 한 부지에 있어요.",
+      "note": "진입로가 좁아 초행은 서행. 실내 반려동물 불가(야외만). 주말 오후 만차.",
+      "url": "http://place.map.kakao.com/395135464",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/395135464"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-treepalette",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "성주 월항면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "카페 트리팔렛 (TREE PALETTE)",
+      "address": "경북 성주군 월항면 주산로 454",
+      "price": "아메리카노 5,000 · 카페라떼 5,800 · 프렌치토스트 18,400 · 피스타치오파스타 17,800 · 크랙·카이막 소금빵",
+      "hours": "10:30–18:00 (LO 17:30, 브런치 16:00까지) / 휴무 매주 월요일",
+      "parking": "카페·갤러리동 앞 전용 주차장 무료(부지 넓음)",
+      "summary": "논밭뷰 통창 2층 브런치 베이커리 카페. 같은 부지에 아트리움 모리 전시관·쿠킹스튜디오.",
+      "note": "카페+전시를 한 번에. 마감이 이른 편(18시)이라 오전 출발이 좋아요.",
+      "url": "http://place.map.kakao.com/888312888",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/888312888"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-myeongjugarden",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "상주 함창읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "명주정원",
+      "address": "경북 상주시 함창읍 새잼이길 7",
+      "price": "고구마 소금빵 4,600 · 밤식빵 7,900 · 아메리카노 5,000 · 명주라떼 6,800 · 딸기라떼 7,500",
+      "hours": "매일 10:00–22:00 (LO 21:30) · 연중무휴",
+      "parking": "매장 앞 넓은 전용 주차장 무료",
+      "summary": "옛 숯가마 찜질방을 개조한 대나무 정원 카페. 숯가마 동굴 좌석과 시간대별 빵 출고표.",
+      "note": "갓 구운 빵을 만나려면 빵 타임표(오전 8·9·10시)를 확인하세요. 상주·문경 드라이브 코스.",
+      "url": "http://place.map.kakao.com/1044581496",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1044581496"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/myeongju_garden"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-forest65",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "상주 함창읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "포레스트65 (FOREST 65)",
+      "address": "경북 상주시 함창읍 당교로 58-5",
+      "price": "아메리카노 4,000(핫)·4,500(아이스) · 라떼 5,500~7,000 · 스무디 6,500 · 크루아상·브라운치즈",
+      "hours": "매일 11:00–23:00 · 연중무휴",
+      "parking": "매장 옆 전용 주차장 무료(규모 보통, 주말 만차 가능)",
+      "summary": "3층 인조잔디 테라스 정원형 대형 카페. 점촌함창IC 인접, 반려견 동반 가능.",
+      "note": "함창명주테마파크·문경 집라인과 묶기 좋아요. 밤 11시까지 열어 늦은 귀가길에 편합니다.",
+      "url": "http://place.map.kakao.com/164151852",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/164151852"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-aden-bomun",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 보문단지",
+      "genre": "카페",
+      "bakery": true,
+      "title": "아덴 보문호수점",
+      "address": "경북 경주시 한국관광1번로 34",
+      "price": "아메리카노 6,500 · 카페라떼 7,300 · 경주커피 7,500 · 소금빵 6,500 · 긍정빵 6,900",
+      "hours": "매일 10:00–22:00 (LO 21:30) · 연중무휴",
+      "parking": "전용 없음 — 보문단지 공영주차장(협소, 주말 혼잡)",
+      "summary": "보문호수를 통창으로 담은 2층 대형 베이커리 카페. 경주커피·첨성대커피 등 시그니처 음료.",
+      "note": "2층·호반장은 노키즈존. 주말엔 주차부터 난관이라 여유 있게 출발하세요.",
+      "url": "http://place.map.kakao.com/425270187",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/425270187"
+        },
+        {
+          "label": "구글맵",
+          "url": "https://maps.google.com/?cid=13050571240838404045"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/aden_gyeongju"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-arenafina",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 감포읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "아레나피나 (Arena Fina)",
+      "address": "경북 경주시 감포읍 동해안로 1957-7",
+      "price": "소금빵 3,800 · 앙버터소금빵 6,600 · 고운모래(땅콩크림라떼) 8,000 · 비스큐파스타 18,000",
+      "hours": "월~금 10:00–19:50 (LO 19:30) / 토·일 09:30–20:50 (LO 20:30) · 연중무휴",
+      "parking": "매장 앞 대형 전용 무료주차장(발렛 운영)",
+      "summary": "나정고운모래해변 앞 6층 전층 카페. 전층 통창 오션뷰와 엘리베이터 완비.",
+      "note": "1~3층 케어키즈존, 4층 이상 노키즈존. 감포 해안 드라이브 중간 기착지.",
+      "url": "http://place.map.kakao.com/1688853991",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1688853991"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/arenafina_/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-theking-jusangjeolli",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 양남면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "더킹 경주주상절리점",
+      "address": "경북 경주시 양남면 동해안로 454",
+      "price": "더블랙 7,000 · 수박식빵 10,000 · 아보카도커피 8,500 · 타르트·케이크 3,500~",
+      "hours": "평일 10:00–20:00 / 토·일·공휴일 09:00–20:00 (구글은 22:00 표기 — 방문 전 확인) · 연중무휴",
+      "parking": "대형 전용 주차장(주말 붐빔)",
+      "summary": "주상절리 전망대 바로 앞 오션뷰 베이커리 카페. 고릴라 조형물 테마와 야외 정원·산책로.",
+      "note": "일 평균 50여 종 빵을 당일 생산. 산책로가 주상절리까지 이어져요.",
+      "url": "http://place.map.kakao.com/628347794",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/628347794"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-ohbremen",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 두호동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "오브레멘 (OH! BREMEN)",
+      "address": "경북 포항시 북구 해안로 191-1",
+      "price": "후르츠산도 7,500 · 뺑오쇼콜라 5,800 · 티라미수 6,800 · 소금수염 7,000 · 카페라떼 6,300",
+      "hours": "매일 10:00–22:30",
+      "parking": "전용 없음 — 인근 공영주차장 이용",
+      "summary": "영일대해수욕장 인근 1~4층 대형 베이커리 카페. 통유리 오션뷰와 회전목마 포토존.",
+      "note": "12세 이하 노키즈존. 주차는 공영주차장을 이용해야 해요.",
+      "url": "http://place.map.kakao.com/2004380662",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/2004380662"
+        },
+        {
+          "label": "구글맵",
+          "url": "https://maps.google.com/?cid=11486218261549209263"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/ohbremen/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-aurora",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 송라면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "아우로라 (AURORA)",
+      "address": "경북 포항시 북구 송라면 동해대로3218번길 58",
+      "price": "선셋샤워 9,000 · 오트라떼 8,000 · 수제흑곡라떼 8,000 · 초코바게트·버터떡·케이크",
+      "hours": "매일 09:00–22:00",
+      "parking": "자체 대형 주차장 + 옆 화진 공영주차장",
+      "summary": "화진해수욕장 바로 앞 1~3층 초대형 베이커리 카페. 전층 통창 오션뷰, 바다로 바로 이어져요.",
+      "note": "2·3층 노키즈존. 주말엔 카운터가 1개라 결제 줄이 길어요. 화장실이 좁아 해변 화장실 이용 안내.",
+      "url": "http://place.map.kakao.com/76833101",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/76833101"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-odin",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 송라면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "오딘 (ODIN)",
+      "address": "경북 포항시 북구 송라면 동해대로 3320",
+      "price": "시오빵 3,500 · 과일크로와상 9,500 · 몽돌흑임자 6,800 · 잠봉뵈르 9,000 · 오딘크림라떼 9,000",
+      "hours": "매일 09:00–21:00 (LO 20:30)",
+      "parking": "대형 무료 주차장",
+      "summary": "화진해변 앞 2층 대형 베이커리 카페. 전 좌석 파노라마 오션뷰, 지역 농산물 활용 80여 종 빵.",
+      "note": "케어키즈존·엘리베이터 완비. 포항 방향에서 오면 영덕 방향 1분 더 가서 좌회전.",
+      "url": "http://place.map.kakao.com/352262122",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/352262122"
+        },
+        {
+          "label": "인스타",
+          "url": "https://maps.google.com/?cid=17224138656261792687"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-arrangement",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 흥해읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "어레인지먼트 (Arrangement)",
+      "address": "경북 포항시 북구 흥해읍 해안로 1804",
+      "price": "아메리카노 6,000 · 카페라떼 7,000 · 비스코프 크림라떼 · 육쪽마늘빵 · 두바이초코소금빵 9,500",
+      "hours": "평일 11:00–20:00 / 토·일 10:00–21:00 (최근 후기 10:30–20:00 — 방문 전 확인)",
+      "parking": "전용 주차장 여러 곳(무료, 안내요원 상주)",
+      "summary": "오도리해수욕장 바로 앞 1~3층 복층 카페. 통창 오션뷰와 미니멀 인테리어, 고양이들이 있는 공간.",
+      "note": "2·3층 노키즈존. 사방기념공원 산책과 묶기 좋아요. 유기농 밀가루 베이커리.",
+      "url": "http://place.map.kakao.com/2076535170",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/2076535170"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/arrangement__"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-wooz-yeongcheon",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영천 조교동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "우즈베이커리 영천점",
+      "address": "경북 영천시 호국로 155 (1층)",
+      "price": "아메리카노 5,300 · 카페라떼 5,300 · 우즈 브런치 14,500 · 치아바타 샌드위치 12,500 · 파스타 13,500",
+      "hours": "매일 09:00–22:10 / 브런치 주문 10:30–16:30",
+      "parking": "1층 넓은 무료주차장, 엘리베이터",
+      "summary": "1·2층 대형 베이커리 카페. 빵·쿠키·케이크·마카롱과 파스타·브런치를 한 번에.",
+      "note": "좌식·야외석·유아의자 있어 가족·단체 모임에 편해요. 영천공설시장·우로지와 묶기 좋아요.",
+      "url": "http://place.map.kakao.com/1355048493",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1355048493"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-dewit",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영천 망정동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "듀잇 (DEW IT)",
+      "address": "경북 영천시 언하공단로 91-14",
+      "price": "아메리카노 4,500 · 카페라떼 5,000 · 햇쌀라떼 6,300 · 수제바닐라빈라떼 5,500 · 단호박 리코타치즈 샌드위치 7,900",
+      "hours": "매일 09:30–22:00 (LO 21:30) / 매달 3째 수요일 휴무(2026-12-16 마지막, 2027년부터 연중무휴)",
+      "parking": "전용 주차장(앞·뒤) + 우로지생태공원 공영주차장",
+      "summary": "우로지 호수를 통창으로 담은 카페. 1층 주문·2층 카페·루프탑 테라스, 직접 로스팅 원두.",
+      "note": "실내·테라스 모두 반려동물 동반 가능(예방접종 확인서). 12월 16일 휴무 주의.",
+      "url": "https://maps.google.com/?cid=10033997631487713172",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://maps.google.com/?cid=10033997631487713172"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/cafe_dewit"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-infilm",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경산 하양읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "인필름 (INFILM)",
+      "address": "경북 경산시 하양읍 금호강변로 690",
+      "price": "아메리카노 5,500 · 프레첼·베이글·케이크 · 피자·파스타·브런치",
+      "hours": "매일 10:00–21:30 / 휴무 매월 첫째 월요일",
+      "parking": "건물 뒤편 전용 주차장 약 50대 무료",
+      "summary": "금호강변 A·B·C동 대형 베이커리 카페. 기차역을 옮긴 듯한 인테리어와 계절 수공간 연출.",
+      "note": "C동 복층은 노키즈존. 비 오는 연출 공간에서 옷이 젖을 수 있어요. 하양 드라이브 코스.",
+      "url": "http://place.map.kakao.com/86237174",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/86237174"
+        },
+        {
+          "label": "인스타",
+          "url": "https://maps.google.com/?cid=2583959144134501804"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-briefjourney",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경산 남산면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "브리프저니 (Brief Journey)",
+      "address": "경북 경산시 남산면 어봉지길 251-90",
+      "price": "아메리카노 5,900 · 어봉지라떼 6,900 · 크루아상 샌드위치 11,000 · 카프레제 치아바타 12,000 · 빵 4,000~6,000",
+      "hours": "매일 10:00–20:30 (LO 20:00) · 연중무휴",
+      "parking": "전용 주차장 3곳(넓음)",
+      "summary": "유럽풍 복합문화공간형 베이커리 카페. 도자기 공방·피자·승마클럽과 정원이 함께 있어요.",
+      "note": "당일생산 빵 18시 이후 20% 할인. 반려동물은 야외 잔디밭만. 반곡지·삼성현공원과 묶기 좋아요.",
+      "url": "http://place.map.kakao.com/832038670",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/832038670"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/brief_journey_official"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-magoplane-daeguuniv",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경산 진량읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "마고플레인 대구대삼거리점",
+      "address": "경북 경산시 진량읍 대학로 1383-1",
+      "price": "탕종소금빵 3,200 · 아메리카노 4,500 · 카페라떼 5,300 · 마고라떼 6,800",
+      "hours": "매일 08:00–23:00 (매장 표기 08:00–22:00, LO 21:50 — 방문 전 확인) · 휴무 없음",
+      "parking": "자체 전용 주차장(넓음) + 전용 주차장 별도",
+      "summary": "2,000평 규모 잔디정원 베이커리 카페. A·B동으로 나뉜 공간과 천연효모 탕종소금빵.",
+      "note": "대구대·영남대에서 가까워 주말 가족 방문이 많아요. 테이크아웃 커피 1,000원 할인.",
+      "url": "http://place.map.kakao.com/1290947163",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1290947163"
+        },
+        {
+          "label": "인스타",
+          "url": "https://maps.google.com/?cid=4694608536703679397"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-road100",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 하동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "로드100 (ROAD100)",
+      "address": "경북 경주시 보불로 98 (하동 674-1, 불국사 인근)",
+      "price": "아메리카노 6,000 · 카페라떼 7,000 · 오션라떼 8,000 · 크로플 13,000~14,000 · 브런치 17,000",
+      "hours": "화~수·금~일 10:00–21:00 / 목 10:00–18:00 (플랫폼 표기 상이 — 목요일 방문 전 확인)",
+      "parking": "무료 전용 주차장(넉넉)",
+      "summary": "불국사 근처 통유리 대형 카페. 계절 꽃밭 포토존과 정원·테라스, 프라이빗룸·단체석.",
+      "note": "2층은 13세 이하 출입 제한(1층 유아의자). 브런치 주문은 평일 14시·주말 15시까지.",
+      "url": "https://place.map.kakao.com/1301948550",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1301948550"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/cafe_road100/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-500bakery",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 양남면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "500베이커리엔카페",
+      "address": "경북 경주시 양남면 동남로 845 (신대리, 1~2층)",
+      "price": "카페라떼 6,500 · 시즌라떼 7,500 · 아포가토 7,000 · 베이커리 매장 진열 판매(가격 현장 확인)",
+      "hours": "매일 08:00–20:00 (동절기 오픈 변동 가능)",
+      "parking": "무료 주차",
+      "summary": "해발 500m 고지의 대형 베이커리 카페. 높은 층고와 통창 너머 산·바다 조망.",
+      "note": "오르는 길이 가파릅니다. 반려견·아이 동반 가능(예스키즈존).",
+      "url": "https://place.map.kakao.com/1627088521",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1627088521"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/500bakery/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-stayclashy",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영천 화룡동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "스테이클래시",
+      "address": "경북 영천시 송정길 85",
+      "price": "아메리카노 5,500 · 카페라떼 6,200 · 바닐라라떼 6,500 · 냄비돈까스 13,000 · 떡볶이 8,000",
+      "hours": "매일 10:00–21:00 (식사 10:30–20:00) / 휴무 매주 월요일",
+      "parking": "무료 주차",
+      "summary": "정원과 리버뷰를 낀 대형 브런치·디저트 카페. '천국의 계단' 포토존과 계단 위 뷰.",
+      "note": "월요일 휴무. 케어키즈존·가족모임용 좌석이 있어요.",
+      "url": "https://place.map.kakao.com/1746480571",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1746480571"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-wolyeongdang",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 성곡동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "월영당",
+      "address": "경북 안동시 민속촌길 26 (월영교 인근)",
+      "price": "대마씨앗라떼 7,500 · 쑥떡쉐이크 7,800 · 파이 6,000 · 마들렌 4,300~4,500 · 생강대추차 7,000",
+      "hours": "매일 10:00–22:00",
+      "parking": "무료 주차(휠체어 접근 가능)",
+      "summary": "월영교 인근 한옥 스타일 대형 카페. 마당·테라스와 국산 재료 디저트(파이·마들렌·휘낭시에).",
+      "note": "애견동반 가능. 안동 월영교 야경 산책과 묶기 좋아요.",
+      "url": "https://place.map.kakao.com/1842338493",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1842338493"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/wolyeongdang"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-coffeehole-pungsan",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 풍산읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "커피홀 베이커리 안동풍산점",
+      "address": "경북 안동시 풍산읍 풍산중앙길 151-5 1층",
+      "price": "소금빵·먹물소금빵 2,800 · 페스츄리 3,500 · 호밀건강식빵 3,500 · 허니브레드 7,000 (2023년 등록가 — 인상 가능)",
+      "hours": "매일 10:00–22:00 (구글은 10:30–21:00 — 방문 전 확인)",
+      "parking": "무료 주차",
+      "summary": "1층 전체가 한옥 스타일인 대형 베이커리 카페. 소금빵·페스츄리 가성비가 좋아요.",
+      "note": "가격 등록이 오래되어 변동 가능. 반려동물 동반·단체·예약 가능.",
+      "url": "https://place.map.kakao.com/686550537",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/686550537"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/coffeehole_andong/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-verdant",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "청도 이서면",
+      "genre": "카페",
+      "bakery": true,
+      "title": "버던트 (VERDANT)",
+      "address": "경북 청도군 이서면 연지로 330 1층",
+      "price": "아메리카노 5,800 · 카페라떼 6,000 · 아보카도커피 7,500 · 샌드위치 11,000~14,000 · 호밀깜빠뉴 6,500",
+      "hours": "매일 10:00–22:00",
+      "parking": "매장 자체 넓은 무료 주차장",
+      "summary": "폐공장 창고를 리모델링한 약 2,000평 대형 카페. 높은 층고와 초록 실내정원, 야외 테라스.",
+      "note": "청도IC·와인터널·운문사 방향 드라이브 코스. 좌석 종류가 다양해요.",
+      "url": "https://place.map.kakao.com/43808096",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/43808096"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/cafe_verdant/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-margoforest",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경산 대평동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "마고포레스트",
+      "address": "경북 경산시 경안로73길 20 (1·2층)",
+      "price": "아메리카노 4,800 · 카페라떼 5,500 · 소금빵 3,200(5개 11,900) · 두바이쫀득쿠키 6,500",
+      "hours": "매일 08:00–23:00",
+      "parking": "건물 앞뒤 전용 주차장(옆 경산중앙교회 주차장은 금 18시 이후·일요일 불가)",
+      "summary": "2층 규모 대형 베이커리 카페. 2층에서 내려다보는 실내정원(숲) 인테리어와 넓은 홀.",
+      "note": "08시 오픈이라 아침 드라이브 출발지로 좋아요. 점심 이후 붐빕니다.",
+      "url": "https://place.map.kakao.com/1709508928",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1709508928"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/margaux__plain"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-choism",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "동구 덕곡동",
+      "genre": "카페",
+      "bakery": true,
+      "title": "초이스엠 (Choi's M)",
+      "address": "대구 동구 팔공산로 260",
+      "price": "호두단팥빵 3,600(5개 18,000) · 27겹 몽블랑 9,000 · 팡도르 9,900 · 아메리카노 5,500",
+      "hours": "매일 10:00–22:00 (LO 21:00) · 연중무휴",
+      "parking": "자체 무료 주차 약 50대(대형버스 가능)",
+      "summary": "대한민국 제과기능장의 팔공산 베이커리 카페. 216시간 발효종·국산 팥 단팥빵이 간판, 2026년 신관 2~3층 증축.",
+      "note": "신관 테라스에서 팔공산 뷰. 관광 페이지에 월요일 휴무 표기가 남아 있어 방문 전 전화 확인 권장.",
+      "url": "http://place.map.kakao.com/10085306",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/10085306"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-cafedam",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 유가읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "카페담 (Cafe Dam)",
+      "address": "대구 달성군 유가읍 유가사2길 15",
+      "price": "아메리카노 6,500 · 카페라떼 6,500 · 음료 주문 시 베이커리 1개 무료(매대 선택) · 피자·파스타·바비큐",
+      "hours": "매일 09:30–20:00 (LO 19:30) · 연중무휴",
+      "parking": "무료 주차장 여러 곳(성수기 혼잡) — 유가사 공영주차장 도보 대안",
+      "summary": "비슬산 계곡에 붙은 대형 카페. 넓은 야외 테이블과 '음료 1잔에 빵 1개' 방식.",
+      "note": "여름엔 계곡 물놀이 카페로 인기. 주말 21시까지 연다는 자료도 있어 확인 권장.",
+      "url": "http://place.map.kakao.com/612497939",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/612497939"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/cafe___dam"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-ormang",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 유가읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "오르망 (ORMANG)",
+      "address": "대구 달성군 유가읍 휴양림길 215",
+      "price": "아메리카노 5,000 · 카페라떼 5,500 · 바닐라빈 라떼 6,000 · 아포가토 7,000 · 소금빵",
+      "hours": "매일 10:00–19:00 (LO 18:00)",
+      "parking": "매장 앞 전용 무료 주차장(넓음, 오르막 경사)",
+      "summary": "비슬산휴양림 초입 700평 카페. 1~3층·루프탑 대형 창으로 비슬산·낙동강 뷰.",
+      "note": "노키즈존·단체석, 담요·책 비치. 올라가는 길 경사가 있어요.",
+      "url": "http://place.map.kakao.com/1446300397",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1446300397"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-magoplane-gangjeong",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 다사읍",
+      "genre": "카페",
+      "bakery": true,
+      "title": "마고플레인 강정보점",
+      "address": "대구 달성군 다사읍 강정본길 68-18",
+      "price": "아메리카노 4,800 · 카페라떼 5,700 · 크로와상 4,000 · 까르보무슈 4,500 · 앙버터 소금빵",
+      "hours": "매일 09:00–22:50 (LO 22:30) · 연중무휴",
+      "parking": "무료 — 건물 2층 옥상 주차장 + 지상 공터(매우 넓음)",
+      "summary": "강정보(낙동강)가 바로 앞에 펼쳐지는 대형 베이커리 카페. 매일 70여 종 빵과 미러룸 포토존.",
+      "note": "달성습지·디아크와 묶는 드라이브 코스. 반려동물 동반 가능.",
+      "url": "http://place.map.kakao.com/1635889996",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1635889996"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/margauxplain_river"
+        }
+      ],
       "deadline": "",
       "announce_date": "",
       "applied_at": "",

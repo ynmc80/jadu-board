@@ -10,7 +10,7 @@
 <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="0">
-<meta name="jadu-build" content="20261209-1">
+<meta name="jadu-build" content="20261209-2">
 <title>맛집·나들이 현황판</title>
 <link rel="icon" href="data:,">
 <style>
@@ -42,9 +42,9 @@
   --spot:#0F6B4E;
   --spot-soft:#E4F2EA;
   --spot-ink:#0B5140;
-  --winter:#2A5CA8;
-  --winter-soft:#E8EFF9;
-  --winter-ink:#1E4885;
+  --bakery:#8E5B1E;
+  --bakery-soft:#FAF0DF;
+  --bakery-ink:#6B4212;
   --shadow:0 1px 2px rgba(15,27,45,.05), 0 12px 28px -20px rgba(15,27,45,.5);
   --shadow-card:0 1px 2px rgba(15,27,45,.06), 0 8px 20px -18px rgba(15,27,45,.35);
   --mono:'Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,sans-serif;
@@ -78,9 +78,9 @@
     --spot:#79D6B4;
     --spot-soft:#11291F;
     --spot-ink:#9BE7CB;
-    --winter:#9CC0F0;
-    --winter-soft:#152238;
-    --winter-ink:#BCD6F7;
+    --bakery:#E6BE8A;
+    --bakery-soft:#2B2114;
+    --bakery-ink:#F2CD9D;
     --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 28px -20px rgba(0,0,0,.8);
     --shadow-card:0 1px 2px rgba(0,0,0,.45);
   }
@@ -157,7 +157,6 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .chip[data-type="카페"] .cd{background:var(--cafe)}
 .chip[data-type="맛집"] .cd{background:var(--food)}
 .chip[data-type="가볼만한곳"] .cd{background:var(--spot)}
-.chip[data-type="겨울체험"] .cd{background:var(--winter)}
 .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .chip.on .cd{background:#8BE7C6}
 .chip.on .n{color:rgba(255,255,255,.8)}
@@ -177,11 +176,9 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .stub.t-cafe{background:var(--cafe-soft)}
 .stub.t-맛집{background:var(--food-soft)}
 .stub.t-가볼만한곳{background:var(--spot-soft)}
-.stub.t-겨울체험{background:var(--winter-soft)}
 .stub.t-cafe .ar{color:var(--cafe-ink)}
 .stub.t-맛집 .ar{color:var(--food-ink)}
 .stub.t-가볼만한곳 .ar{color:var(--spot-ink)}
-.stub.t-겨울체험 .ar{color:var(--winter-ink)}
 
 .body{padding:11px 13px 12px;min-width:0}
 .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-bottom:5px}
@@ -193,7 +190,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .tag.t-cafe{background:var(--cafe-soft);color:var(--cafe-ink)}
 .tag.t-맛집{background:var(--food-soft);color:var(--food-ink)}
 .tag.t-가볼만한곳{background:var(--spot-soft);color:var(--spot-ink)}
-.tag.t-겨울체험{background:var(--winter-soft);color:var(--winter-ink)}
+.tag.t-bakery{background:var(--bakery-soft);color:var(--bakery-ink)}
 .card h3{font-size:15.5px;line-height:1.32;font-weight:800;letter-spacing:-.025em;word-break:keep-all}
 .card h3 + .summary{margin-top:4px}
 .summary{font-size:12.5px;line-height:1.5;color:var(--ink-2);word-break:keep-all;overflow-wrap:break-word}
@@ -220,6 +217,23 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .foot b{color:var(--ink-2)}
 .reloadbtn{margin-top:10px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:12.5px;font-weight:700;padding:8px 12px;border-radius:999px}
 
+.snsp{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow-card);overflow:hidden}
+.snsp>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;color:var(--ink)}
+.snsp>summary::-webkit-details-marker{display:none}
+.snsp>summary .cnt{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--muted)}
+.snsp[open]>summary{border-bottom:1px solid var(--line-2)}
+.snsbody{padding:4px 14px 12px}
+.snsgroup{margin-top:12px}
+.snsgroup h4{margin:0 0 5px;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--muted)}
+.snsrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;padding:7px 0;border-top:1px dashed var(--line-2)}
+.snsgroup .snsrow:first-of-type{border-top:0}
+.snsrow .nm{font-size:12.5px;font-weight:800;color:var(--ink);word-break:keep-all}
+.snsrow .nm em{font-style:normal;font-weight:700;color:var(--muted);font-size:11.5px}
+.snsrow .ds{font-size:11.5px;line-height:1.45;color:var(--muted);word-break:keep-all;overflow-wrap:break-word}
+.snsrow .go{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.snsrow .go a{display:inline-flex;align-items:center;padding:4px 8px;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:800;color:var(--blue-ink);text-decoration:none;white-space:nowrap}
+.snsnote{margin:10px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted);word-break:keep-all}
+
 @media (min-width:760px){
   #list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:stretch}
   #list .grouphead{grid-column:1/-1}
@@ -233,7 +247,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <div class="masthead">
     <span class="eyebrow"><span class="dot"></span><span id="todayLine">오늘 기준</span></span>
     <h1>맛집·나들이</h1>
-    <p class="h1sub">구미·대구·경북 72곳 · 지역과 유형으로 골라 보세요</p>
+    <p class="h1sub">구미·대구·경북 105곳 · 카페 65곳 중 베이커리 카페 49곳</p>
   </div>
 
   <div class="board">
@@ -242,7 +256,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 
   <div class="searchbar">
     <span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg></span>
-    <input id="q" type="search" placeholder="상호·메뉴·지역으로 찾기 (예: 홍합밥, 김천, 눈썰매)" autocomplete="off">
+    <input id="q" type="search" placeholder="상호·메뉴·지역으로 찾기 (예: 소금빵, 가창, 성주)" autocomplete="off">
     <button class="qclear" id="qclear" type="button" aria-label="검색어 지우기" hidden>✕</button>
   </div>
 
@@ -251,11 +265,78 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     <div class="chiprow" id="typeChips" aria-label="유형"></div>
   </div>
 
+  <details class="snsp" id="snsPanel">
+    <summary>📷 인스타·유튜브로 미리 보기<span class="cnt">계정 8 · 채널 13 · 영상 12</span></summary>
+    <div class="snsbody">
+      <div class="snsgroup">
+        <h4>대구·경북 맛집·카페 인스타그램</h4>
+        <div class="snsrow"><div><div class="nm">대구핫플여기 <em>@heredaegu</em></div><div class="ds">대구·경상 맛집·카페·핫플 큐레이션 · 팔로워 23.8만(2026.8 기준)</div></div><div class="go"><a href="https://www.instagram.com/heredaegu/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구핫플 <em>@daeguhotple</em></div><div class="ds">대구 식당·카페·근교 여행지 · 팔로워 21.5만</div></div><div class="go"><a href="https://www.instagram.com/daeguhotple/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구에서 뭐 하지? <em>@all.about.daegu</em></div><div class="ds">대구 맛집·카페·여행·가볼만한곳 · 팔로워 16.8만</div></div><div class="go"><a href="https://www.instagram.com/all.about.daegu/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">민죠리 <em>@m.m_jyori</em></div><div class="ds">대구 로컬맛집·디저트카페 · 팔로워 15.1만</div></div><div class="go"><a href="https://www.instagram.com/m.m_jyori/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">쭈링 <em>@zzuring2</em></div><div class="ds">MZ 감성 대구 핫플·카페·브런치</div></div><div class="go"><a href="https://www.instagram.com/zzuring2/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대카이브 <em>@daegu_archive_</em></div><div class="ds">대구·근교 감성 공간 사진 아카이브 · 팔로워 2.1만</div></div><div class="go"><a href="https://www.instagram.com/daegu_archive_/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">peace:) <em>@khn___record</em></div><div class="ds">대구 카페·전시·공간 기록 · 팔로워 2.2만</div></div><div class="go"><a href="https://www.instagram.com/khn___record/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구요정 쿠아 <em>@lovelypaqua</em></div><div class="ds">대구·경북 핫플·숙소·여행 팁 · 팔로워 3.2만</div></div><div class="go"><a href="https://www.instagram.com/lovelypaqua/" target="_blank" rel="noopener">인스타 ↗</a></div></div>
+      </div>
+
+      <div class="snsgroup">
+        <h4>대구·경북 맛집·카페·여행 유튜브</h4>
+        <div class="snsrow"><div><div class="nm">대구형제_대구맛집 <em>@daegu_brother</em></div><div class="ds">구독 15만 · 대구 맛집·디저트 쇼츠</div></div><div class="go"><a href="https://www.youtube.com/channel/UCpX8i6oWeajas-64cNeMjMw" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구핫플여기 <em>@heredaegu</em></div><div class="ds">구독 2.81만 · 대구 맛집·카페 릴스/숏폼</div></div><div class="go"><a href="https://www.youtube.com/channel/UC5bG8R_WULNC3uAKayM3DIQ" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">쭈링 <em>@zzuring2</em></div><div class="ds">구독 5,290 · 대구 카페·핫플 브이로그</div></div><div class="go"><a href="https://www.youtube.com/@zzuring2" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">숑숑카페</div><div class="ds">구독 4,230 · 카페 공간 리뷰(경주 한옥카페 등)</div></div><div class="go"><a href="https://www.youtube.com/channel/UC8EPgcYSuy2-aEJN3da0OTw" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">빵튜브 뽀니 <em>@breadtube</em></div><div class="ds">구독 15.2만 · 전국 빵집·카페 투어(포항 편 있음)</div></div><div class="go"><a href="https://www.youtube.com/channel/UCysSC6UjONpWKMbBupJZjpg" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">박소룡 Park So Ryong <em>@ssoyonging</em></div><div class="ds">구독 24.9만 · 여행·맛집 브이로그(대구 1박 2일 편)</div></div><div class="go"><a href="https://www.youtube.com/channel/UCcpXmnQFXzRdChYn_cEgQpQ" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">여느날 YEONNAL <em>@YEONNAL</em></div><div class="ds">구독 2.49만 · 대구 카페·빵집 2박 3일 브이로그</div></div><div class="go"><a href="https://www.youtube.com/channel/UCrEJp6FkGG9omagq49yWFCA" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+      </div>
+
+      <div class="snsgroup">
+        <h4>지역별 브이로그 영상</h4>
+        <div class="snsrow"><div><div class="nm">빵지순례의 도시, 대구! <em>대구관광 공식</em></div><div class="ds">대구 베이커리·빵집 투어 · 유튜브</div></div><div class="go"><a href="https://www.youtube.com/watch?v=HuVVf4SBBAg" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">삼덕동 브런치·카페 가이드 <em>대구TV</em></div><div class="ds">대구 중구 삼덕동 카페·소품숍</div></div><div class="go"><a href="https://www.youtube.com/watch?v=fuC5RUAKpck" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">경주 황리단길 카페 BEST 10 <em>눙찌야 어디가?</em></div><div class="ds">경주 카페·베이커리·디저트 정리</div></div><div class="go"><a href="https://www.youtube.com/watch?v=F7yrcmHm_uY" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">테라로사 경주 한옥카페 <em>숑숑카페</em></div><div class="ds">경주 황남동 대형 한옥카페 공간 리뷰</div></div><div class="go"><a href="https://www.youtube.com/watch?v=0DcXfvjvwAU" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">경주 3박 4일 카페투어 <em>Flohee플로히</em></div><div class="ds">황리단길 맛집·경주 카페 투어</div></div><div class="go"><a href="https://www.youtube.com/watch?v=ZRrkBBBzEyw" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">포항 카페&빵투어 <em>빵튜브 뽀니</em></div><div class="ds">포항 카페·빵집 투어</div></div><div class="go"><a href="https://www.youtube.com/watch?v=dVaFGYekghQ" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">경주 여행코스 BEST 10 <em>bubuGO 부부고!</em></div><div class="ds">경주 이색카페·드라이브 코스</div></div><div class="go"><a href="https://www.youtube.com/watch?v=oxUpd_F9HMY" target="_blank" rel="noopener">영상 ↗</a></div></div>
+      </div>
+
+      <div class="snsgroup">
+        <h4>주말에 보기 좋은 전국 인기 크리에이터 (카테고리별)</h4>
+        <div class="snsrow"><div><div class="nm">패션 · 오늘의 주우재 <em>@todaysjoowoojae</em></div><div class="ds">구독 138만 · 남성 데일리룩·코디</div></div><div class="go"><a href="https://www.youtube.com/channel/UCw-kXdzxMdMdLNI0ZlFFbmA" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">패션 · 깡스타일리스트</div><div class="ds">구독 114만 · 스타일링·핏 고민 해결</div></div><div class="go"><a href="https://www.youtube.com/channel/UC8a6z7i9qypp9PqJ_0HhBrw" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">패션 · 밀라논나 <em>@Milanonna</em></div><div class="ds">구독 99.3만 · 4050 스타일·린넨·가방</div></div><div class="go"><a href="https://www.youtube.com/channel/UCXXlcPH1stsP3VwYG90s4wg" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">패션 · 한별Hanbyul <em>@Hanbyul</em></div><div class="ds">구독 73.1만 · 여성 데일리·룩북</div></div><div class="go"><a href="https://www.youtube.com/channel/UC9gW47NqzI1x7e8qsflvUUw" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">뷰티 · PONY Syndrome <em>@PONYMakeup</em></div><div class="ds">구독 586만 · K뷰티 대표 메이크업</div></div><div class="go"><a href="https://www.youtube.com/channel/UCT-_4GqC-yLY1xtTHhwY0hA" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">뷰티 · RISABAE <em>@RISABAE</em></div><div class="ds">구독 269만 · 커버·특수분장 메이크업</div></div><div class="go"><a href="https://www.youtube.com/channel/UC9kmlDcqksaOnCkC_qzGacA" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">뷰티 · 조효진 <em>@hyojin94517</em></div><div class="ds">구독 203만 · 배우 커버·리아리티 메이크업</div></div><div class="go"><a href="https://www.youtube.com/channel/UCuZu8NrpBG4WPXRi-hPBl-A" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">뷰티 · ssin 씬님 <em>@ssinnim</em></div><div class="ds">구독 141만 · 화장품 품평·프로 메이크업</div></div><div class="go"><a href="https://www.youtube.com/channel/UC5xK2Xdrud3-KGjkS1Igumg" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">헤어 · kiu기우샘 <em>@kiudesign</em></div><div class="ds">구독 160만 · 남성 헤어·그루밍</div></div><div class="go"><a href="https://www.youtube.com/channel/UCIZ5rCTYJ0s16FgT7OetVEQ" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">헤어 · 수성헤어 <em>@susung11</em></div><div class="ds">구독 4.93만 · 대구 지역 미용실 채널</div></div><div class="go"><a href="https://www.youtube.com/channel/UCPBVM-UFzez2wiTugTbpzgA" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">일상 · 해그린달 <em>@haegreendal</em></div><div class="ds">구독 206만 · 집·살림·일상 브이로그</div></div><div class="go"><a href="https://www.youtube.com/channel/UCazay-C-shtEEUO78ObKGJg" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+      </div>
+      <div class="snsgroup">
+        <h4>다이어트 홈트·스트레침 (집에서 주말 운동)</h4>
+        <div class="snsrow"><div><div class="nm">빅씨스 · 40분 유산소 홈트 <em>@BIGSIS</em></div><div class="ds">구독 108만 · 층간소음 없는 40분 올인원 유산소</div></div><div class="go"><a href="https://www.youtube.com/watch?v=myNjmnvI6x0" target="_blank" rel="noopener">영상 ↗</a><a href="https://www.youtube.com/channel/UCfDkQiPchwM0F2SkHWl5JYQ" target="_blank" rel="noopener">채널 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">빅씨스 · 50분 전신 근력+유산소</div><div class="ds">체지방 소멸 50분 · 전신 근력 유산소 홈트</div></div><div class="go"><a href="https://www.youtube.com/watch?v=dY_HDYIiZHk" target="_blank" rel="noopener">영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">빅씨스 · 떡국타파(근력+유산소)</div><div class="ds">‘떡국타파’ 편은 유튜브 검색으로 영상 URL을 확인하지 못해 채널로 대신 걸었습니다</div></div><div class="go"><a href="https://www.youtube.com/channel/UCfDkQiPchwM0F2SkHWl5JYQ/videos" target="_blank" rel="noopener">채널 영상 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">땅끄부부 · 15분 전신 다이어트 <em>@thankyoububu</em></div><div class="ds">구독 318만 · 전신 유산소·근력 15분 루틴</div></div><div class="go"><a href="https://www.youtube.com/watch?v=swRNeYw1JkY" target="_blank" rel="noopener">영상 ↗</a><a href="https://www.youtube.com/channel/UCpg89Ys3E4BaLGgEEWVmI9g" target="_blank" rel="noopener">채널 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">빵느 · 20분 전신 매운맛 <em>@bbangneu</em></div><div class="ds">구독 78.6만 · 층간소음 없는 전신 근력·유산소</div></div><div class="go"><a href="https://www.youtube.com/watch?v=TtAD5B0_nes" target="_blank" rel="noopener">영상 ↗</a><a href="https://www.youtube.com/channel/UCRrZ5RYIalHLiHq5ftzxM6A" target="_blank" rel="noopener">채널 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">빵느 · 전신순환 스트레침</div><div class="ds">매일 하는 전신 스트레침 플레이리스트</div></div><div class="go"><a href="https://www.youtube.com/playlist?list=PL2OrN5q5pzIve5p5liiOk61i_C1vaELho" target="_blank" rel="noopener">목록 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">강하나 스트레침 <em>@one_stretching</em></div><div class="ds">구독 78.4만 · 부위별 스트레침·자세 교정</div></div><div class="go"><a href="https://www.youtube.com/channel/UCxHcczukcG21up2MBe8yP_Q" target="_blank" rel="noopener">유튜브 ↗</a></div></div>
+      </div>
+
+      <p class="snsnote">인스타 팔로워는 2026-08~12 조회 기준, 유튜브 구독자는 2026-12-09 YouTube 공개값입니다. 계정·채널이 운영을 멈출 수 있어 방문 전 최신 게시물을 확인하세요. 카드의 ‘인스타’·‘유튜브’ 링크는 해당 매장 공식 계정 또는 관련 영상입니다.</p>
+    </div>
+  </details>
+
   <div id="list"></div>
 
   <p class="foot">
     <b>2026-12-09 조사</b> 기준입니다. 영업시간·휴무·가격은 바뀔 수 있고, 휴무 표기가 플랫폼마다 다른 곳은
     카드의 ‘참고’에 적어 두었습니다. 방문 전에 지도·공식 링크에서 한 번 더 확인하세요.
+    베이커리 카페 38곳은 🥖 태그로 표시했습니다.
   </p>
   <button class="reloadbtn" id="reload" type="button">↻ 최신 목록으로 새로고침</button>
 </div>
@@ -266,8 +347,8 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   var DATA_URL = 'data/entries.json';
   var CAT = '맛집·나들이';
   var REGIONS = ['전체', '구미·칠곡·김천', '대구', '경북'];
-  var TYPES = ['전체', '카페', '맛집', '가볼만한곳', '겨울체험'];
-  var TYPE_ICON = { '카페': '☕', '맛집': '🍚', '가볼만한곳': '🏞', '겨울체험': '❄️' };
+  var TYPES = ['전체', '카페', '맛집', '가볼만한곳'];
+  var TYPE_ICON = { '카페': '☕', '맛집': '🍚', '가볼만한곳': '🏞' };
   var REGION_ORDER = { '구미·칠곡·김천': 0, '대구': 1, '경북': 2 };
   var WD = '일월화수목금토';
 
@@ -278,7 +359,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   function norm(v){ return String(v == null ? '' : v).toLowerCase().replace(/\s+/g, ''); }
   function normType(v){
     var t = String(v == null ? '' : v).trim();
-    if (t === '카페' || t === '맛집' || t === '가볼만한곳' || t === '겨울체험') return t;
+    if (t === '카페' || t === '맛집' || t === '가볼만한곳') return t;
     return t || '가볼만한곳';
   }
 
@@ -296,6 +377,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
       price: r.price || '',
       hours: r.hours || r.time || '',
       parking: r.parking || '',
+      bakery: !!r.bakery,
       summary: r.summary || '',
       note: r.note || '',
       links: links
@@ -373,7 +455,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     var rows = '';
     if (e.address) rows += '<div class="irow addr"><span class="k">주소</span><span class="v">' + esc(e.address) + '</span></div>';
     if (e.price) rows += '<div class="irow"><span class="k">' + priceLabel + '</span><span class="v em' + (/^무료/.test(e.price.trim()) ? ' free' : '') + '">' + esc(e.price) + '</span></div>';
-    if (e.hours) rows += '<div class="irow"><span class="k">' + (e.type === '겨울체험' ? '일시' : '영업') + '</span><span class="v">' + esc(e.hours) + '</span></div>';
+    if (e.hours) rows += '<div class="irow"><span class="k">영업</span><span class="v">' + esc(e.hours) + '</span></div>';
     if (e.parking) rows += '<div class="irow"><span class="k">주차</span><span class="v">' + esc(e.parking) + '</span></div>';
     var links = e.links.map(function(l){
       return '<a class="lnk" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' <span>↗</span></a>';
@@ -385,6 +467,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
           '<div class="kicker">' +
             '<span class="tag region-' + esc(e.region) + '"><span class="cd"></span>' + esc(e.region) + '</span>' +
             '<span class="tag t-' + esc(e.type) + '">' + esc(TYPE_ICON[e.type] ? TYPE_ICON[e.type] + ' ' + e.type : e.type) + '</span>' +
+            (e.bakery ? '<span class="tag t-bakery">🥖 베이커리</span>' : '') +
           '</div>' +
           '<h3>' + esc(e.title) + '</h3>' +
           (e.summary ? '<p class="summary">' + esc(e.summary) + '</p>' : '') +
