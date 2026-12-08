@@ -477,8 +477,8 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     if (compact.indexOf('체험') >= 0 || compact.indexOf('서평') >= 0) return CATS[3];
     return text || '기타';
   }
-  /* 공연·전시 항목은 culture.html 화면에서 보여준다 (공모전 통계·탭에는 넣지 않는다) */
-  function skipEntry(entry){ return entry.category !== '공연·전시'; }
+  /* 공연·전시·맛집·나들이 항목은 각자의 화면(culture.html · places.html)에서 보여준다 (공모전 통계·탭에는 넣지 않는다) */
+  function skipEntry(entry){ return entry.category !== '공연·전시' && entry.category !== '맛집·나들이'; }
   function pick(raw, keys){
     for (var i = 0; i < keys.length; i++) {
       var v = raw[keys[i]];
