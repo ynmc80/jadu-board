@@ -9,21 +9,77 @@
     "today_earned": 0,
     "today_entries": 7,
     "panel_count": 8,
-    "entry_count": 42,
+    "entry_count": 43,
     "routine_count": 2,
     "pending_count": 16,
     "won_count": 24
   },
   "daily": [],
   "panels": [
-    { "name": "패널나우", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "티패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "헤이폴", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "키위서베이", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "스마트패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "한국갤럽패널", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "엠브레인 패널파워", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" },
-    { "name": "라쿠텐 인사이트", "balance": 0, "withdrawable": 0, "tasks": 0, "note": "가입 전", "updated": "" }
+    {
+      "name": "패널나우",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "티패널",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "헤이폴",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "키위서베이",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "스마트패널",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "한국갤럽패널",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "엠브레인 패널파워",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    },
+    {
+      "name": "라쿠텐 인사이트",
+      "balance": 0,
+      "withdrawable": 0,
+      "tasks": 0,
+      "note": "가입 전",
+      "updated": ""
+    }
   ],
   "routines": [
     {
@@ -45,6 +101,6 @@
     "설문 패널 8곳은 아직 가입 전이라 잔액 0원이에요. 가입하면 잔액과 할 일이 여기에 채워집니다.",
     "수익 기록이 아직 없어 일별 막대는 0원으로 표시돼요.",
     "경품 응모 후보는 오른쪽 '공모전·이벤트' 탭의 경품 항목에서 가져와 보여줍니다.",
-    "2026-12-08 07:25 기준 일정 59건 중 경품·당첨·취소 42건을 집계했어요. '오늘 응모'는 12-08에 접수한 경품·퀴즈 7건입니다."
+    "2026-12-08 17:50 기준 일정 60건 중 경품·당첨·취소 43건을 집계했어요. '오늘 응모'는 12-08에 접수한 경품·퀴즈 7건입니다."
   ]
 }
