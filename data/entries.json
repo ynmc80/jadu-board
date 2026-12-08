@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:30:25+09:00",
+  "updated": "2026-12-09T02:32:28+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -6942,6 +6942,766 @@
         {
           "label": "공식",
           "url": "https://gyeongju.museum.go.kr/kor/html/sub01/0101.html"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-venezia",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 원평동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "베네치아",
+      "address": "경북 구미시 금오산로 196-4 1층",
+      "price": "베네치아파스타 17,000 · 정통 까르보나라 17,000 · 구운야채와 등심구이 17,000 · 클래식 베네치아 19,000",
+      "hours": "월~일 11:30–15:00, 17:00–21:00 (브레이크 15:00–17:00) / 휴무 표기 없음",
+      "parking": "전용 없음 — 골목·인근 공영(방문 전 확인)",
+      "summary": "금오산 입구의 이탈리안. 테라스·채식 메뉴, 가족모임·코스요리.",
+      "note": "점심·저녁 2부제. 일요일 영업 표기가 출처마다 달라 방문 전 확인.",
+      "url": "https://place.map.kakao.com/12502630",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/12502630"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-raracost-waegwan",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 왜관읍",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "라라코스트 왜관점",
+      "address": "경북 칠곡군 왜관읍 중앙로 172 2층",
+      "price": "스테이크 10,900 · 파스타 8,900 · 피자 10,900 · 필라프 10,900 (샐러드바·음료 무제한)",
+      "hours": "매일 11:00–21:00 (브레이크 15:00–16:00, 라스트오더 20:30) / 휴무 표기 없음",
+      "parking": "무료(인근 공영 1시간 지원)",
+      "summary": "왜관역 5분, 가족 외식용 패밀리레스토랑. 프라이빗룸·유아의자·채식 메뉴.",
+      "note": "브레이크 15:00–16:00. 예약·단체 가능.",
+      "url": "https://place.map.kakao.com/10718750",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/10718750"
+        },
+        {
+          "label": "홈페이지",
+          "url": "http://www.raracost.com/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-hanmi-waegwan",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 왜관읍",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "한미식당 왜관본점",
+      "address": "경북 칠곡군 왜관읍 석전로 159 1층",
+      "price": "비프 코던블루 18,000 · 모짜치즈시내소 11,000 · 치즈시내소 10,000 · 한미버거 6,000",
+      "hours": "매일 10:30–20:00 / 연중무휴",
+      "parking": "맞은편 골목 + 왼쪽 공영주차장 무료",
+      "summary": "40년 전통 경양식 노포. 단체석·키즈메뉴.",
+      "note": "카카오 3.0·구글 3.8로 평가 갈림 — 옛날 경양식 그대로의 맛.",
+      "url": "https://place.map.kakao.com/19923930",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/19923930"
+        },
+        {
+          "label": "블로그",
+          "url": "https://blog.naver.com/mee929"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-gyeongbokgung",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 대항면",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "경복궁식당",
+      "address": "경북 김천시 대항면 황학동길 11-8 1층",
+      "price": "산채한정식 18,000 · 모듬산채한정식 25,000 · 더덕구이 10,000 · 불고기 10,000",
+      "hours": "화~일 10:00–20:00 (라스트오더 19:00) / 월 휴무",
+      "parking": "가게 앞 전용(넉넉)",
+      "summary": "직지사·김천시립박물관 옆 백년가게 한정식. 단체석·프라이빗룸.",
+      "note": "월요일 휴무. 구글은 매일 10:30–21:00로 표기 — 방문 전 확인.",
+      "url": "https://place.map.kakao.com/11279060",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/11279060"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-rian",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 인동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "리안중화요리",
+      "address": "경북 구미시 인동20길 6 1층",
+      "price": "찹쌀탕수육(미니) 16,000 · 리안짬뽕 8,000 · 간짜장 7,500 · 순두부짬뽕탕 13,000",
+      "hours": "11:00–21:00 (구글 11:00–14:00, 14:30–21:30) / 휴무 표기 없음",
+      "parking": "매장 앞 전용 10대",
+      "summary": "인동의 가족용 중식. 단체석·프라이빗룸·유아의자·키즈메뉴.",
+      "note": "",
+      "url": "https://place.map.kakao.com/21360565",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/21360565"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-dosan",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 지산동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "도산식당",
+      "address": "경북 구미시 지산1길 26 1층",
+      "price": "돼지찌개 9,000원/인 (2인 이상, 단일 메뉴) · 3인분 포장 27,000",
+      "hours": "월~토 11:00–19:30 (브레이크 15:00–17:00) / 일 휴무",
+      "parking": "가게 앞·뒷골목",
+      "summary": "돼지찌개 단일 메뉴 노포. 프라이빗룸, 웨이팅 있음.",
+      "note": "일요일 휴무. 11시 오픈에 맞춰 방문 권장.",
+      "url": "https://place.map.kakao.com/8889457",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/8889457"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-chilgok-hanwoo",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 약목면",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "칠곡한우장터",
+      "address": "경북 칠곡군 약목면 칠곡대로 839",
+      "price": "한우육회비빔밥 10,000 · 한우장터국밥 8,000 · 꽃살 22,000(100g) · 안창살 22,000(100g) · 상차림비 4,000",
+      "hours": "매일 11:30–21:30 / 휴무 표기 없음",
+      "parking": "제1·2 전용주차장(넓음)",
+      "summary": "정육 코너에서 골라 굽는 한우. 착한가격업소, 단체석·프라이빗룸·유아의자.",
+      "note": "상차림비 별도. 주차 넉넉해 가족 모임에 적합.",
+      "url": "https://place.map.kakao.com/27502947",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/27502947"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-gumi-folklore",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 산책길",
+      "genre": "가볼만한곳",
+      "bakery": false,
+      "title": "구미시립민속관",
+      "address": "경북 구미시 산책길 51",
+      "price": "무료",
+      "hours": "동절기(11~2월) 09:30–16:30 / 하절기 09:30–17:30 · 월 휴관·1/1·설·추석",
+      "parking": "무료 주차",
+      "summary": "구미 향토 민속·생활사 전시. 무료 관람.",
+      "note": "동절기는 16:30 마감 — 오전 방문 권장.",
+      "url": "https://place.map.kakao.com/25047933",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/25047933"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-hambak",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 봉산동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "함박별장",
+      "address": "대구 중구 봉산문화길 88 1층",
+      "price": "오리지널 함박 16,500 · 크림 함박 17,800 · 치즈 함박 18,500 · 카레 함박 17,800",
+      "hours": "화~토 12:00–20:00 (브레이크 15:00–17:30), 일 12:00–15:30 / 월 휴무",
+      "parking": "전용 없음(주변 유료)",
+      "summary": "봉산문화거리 함박스테이크 전문. 단체석·프라이빗룸·콜키지 무료.",
+      "note": "월요일 휴무, 일요일은 15:30 마감.",
+      "url": "https://place.map.kakao.com/164952566",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/164952566"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-fullhouse",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 반월당",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "풀하우스",
+      "address": "대구 중구 달구벌대로 2109-21 1~2층",
+      "price": "함박스테이크 17,000 · 돈까스 14,000 · 까르보나라 15,000 · 새우로제파스타 16,000 (샐러드바 무한리필)",
+      "hours": "월~토 11:00–22:00, 일 17:00까지(2026.12 후기) ※구글은 일요일 휴무 표기",
+      "parking": "불가(주변 공영 유료)",
+      "summary": "44년 된 반월당 경양식. 함박·파스타에 샐러드바 포함.",
+      "note": "일요일 영업 여부 출처가 갈림 — 전화 확인.",
+      "url": "https://place.map.kakao.com/353191359",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/353191359"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-entre-nous",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 수성못",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "앙뜨레누보",
+      "address": "대구 수성구 수성못6길 20",
+      "price": "런치 스페셜 코스 45,000 · 디너 파스타 코스 33,000 · 디너 스페셜 풀코스 59,000",
+      "hours": "매일 12:00–21:30 (브레이크 15:00–17:30, 라스트오더 20:30)",
+      "parking": "전용 + 무료 발렛",
+      "summary": "수성못 앞 프렌치·스테이크 코스. 단체석·프라이빗룸·노키즈존.",
+      "note": "디너 첫병 콜키지 무료. 기념일·연말 모임용.",
+      "url": "https://place.map.kakao.com/18502134",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/18502134"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-yeongsaengdeok",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 종로",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "영생덕",
+      "address": "대구 중구 종로 39 1층",
+      "price": "꾼만두 8,000 · 삼선짬뽕 10,000 · 삼선간짜장 9,000 · 삼선우동 10,000",
+      "hours": "11:40–20:30 (라스트오더 19:20) / 1·3째 수요일 휴무(비정기 있음)",
+      "parking": "없음(인근 공영)",
+      "summary": "1960년대부터 이어진 종로 중식 노포. 단체석·프라이빗룸.",
+      "note": "카카오 2.8·구글 3.8로 평가 갈림. 휴무일 전화 확인.",
+      "url": "https://place.map.kakao.com/9252005",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/9252005"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-dongi",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달서구 대곡동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "동이식당",
+      "address": "대구 달서구 한실로6길 165-7 1층",
+      "price": "동이정식 9,000(반찬 15가지·리필) · 깻잎지 5,000 · 고추찜 5,000",
+      "hours": "10:30–21:00 / 매주 수요일 휴무",
+      "parking": "큰골공영주차장 무료",
+      "summary": "9,000원 한정식으로 가성비 최상위. 안동간고등어 포함.",
+      "note": "수요일 휴무. 대구수목원 인근.",
+      "url": "https://place.map.kakao.com/13582169",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/13582169"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-wanggomi",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 동인동",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "왕거미식당",
+      "address": "대구 중구 국채보상로 696-8",
+      "price": "생고기 50,000 · 양지머리 50,000 · 오드래기 50,000 · 육회 35,000",
+      "hours": "월~목·토 16:00–21:00, 금 15:00–21:00 / 일 휴무",
+      "parking": "전용 없음(동인 민영 3,000원)",
+      "summary": "뭉티기·생고기 노포. 2024·2025 카카오 트렌드랭킹 대구 TOP100.",
+      "note": "저녁 영업, 일요일 휴무. 주차 공간 없음.",
+      "url": "https://place.map.kakao.com/21227823",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/21227823"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-yongjibong",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 들안길",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "용지봉",
+      "address": "대구 수성구 들안로 9 1층",
+      "price": "가족특선(점심특선) 19,000 · 연요리특선 25,000 · 정다운한정식 40,000 · 황제대첩 120,000",
+      "hours": "10:00–22:00(한정식 라스트오더 21:00) / 휴무 구정·추석 전날·당일만 ※구글 11:30–15:00, 17:00–21:30",
+      "parking": "전용 50대 + 발렛",
+      "summary": "들안길 한정식, 한식대첩4 우승·백년가게. 상견례·부모님 식사.",
+      "note": "영업시간 표기가 갈림 — 예약 시 확인.",
+      "url": "https://place.map.kakao.com/17077392",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/17077392"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-obokbanjeom",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 화원읍",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "오복반점",
+      "address": "대구 달성군 화원읍 명천로 146",
+      "price": "야끼우동 10,000 · 짬뽕 9,000 · 짜장면 6,000 · 짬뽕밥 9,000",
+      "hours": "11:00–15:00 (하루 4시간) / 월·일 휴무",
+      "parking": "매장 앞 12대(협소)",
+      "summary": "대구 10미 야끼우동. 점심만 운영하는 화원 노포.",
+      "note": "11–15시 영업, 월·일 휴무 — 점심 코스로만.",
+      "url": "https://place.map.kakao.com/25673014",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/25673014"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-kansong",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 미술관로",
+      "genre": "가볼만한곳",
+      "bakery": false,
+      "title": "대구간송미술관",
+      "address": "대구 수성구 미술관로 70",
+      "price": "특별전 성인 14,000·청소년 7,000 / 상설전 성인 6,000·청소년 3,000 (대구시민 20% 할인)",
+      "hours": "동절기 10:00–18:00(입장마감 17:00) / 매주 월요일 휴관",
+      "parking": "주차장 있음(요금 현장 확인)",
+      "summary": "겸재 정선 특별전(2026.09.16~12.27)과 신윤복 미인도실.",
+      "note": "관람형(체험 아님). 온라인 예매(NOL티켓) 권장, 수요일 30% 할인.",
+      "url": "https://place.map.kakao.com/1968820864",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1968820864"
+        },
+        {
+          "label": "공식",
+          "url": "https://www.kansong.org/daegu/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-gardenhiro",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 천북면",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "가든하이로",
+      "address": "경북 경주시 천북남로 27 1층",
+      "price": "수비드 부채살 스테이크 28,000 · 감베리 로제파스타 16,000 · 수제왕릉돈까스 12,000 · 채끝등심 세트 45,000",
+      "hours": "11:30–20:30 (브레이크 15:00–17:00, 라스트오더 19:20) / 매주 수요일 휴무",
+      "parking": "무료 전용",
+      "summary": "보문 인근 정원형 양식당. 아동친화음식점, 단체·대관·반려동물.",
+      "note": "수요일 휴무. 보문단지에서 차 10분.",
+      "url": "https://place.map.kakao.com/3315785",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/3315785"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/garden_hiro"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-seasoning",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 황리단길",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "시즈닝",
+      "address": "경북 경주시 첨성로99번길 25-2 1층",
+      "price": "시즈닝파스타 13,500 · 라구파스타 13,000 · 시즈닝크림뇨끼 17,000 · 프라운라이스 13,500",
+      "hours": "매일 10:30–21:00 (브레이크 15:30–17:00, 라스트오더 20:30) / 연중무휴",
+      "parking": "전용 없음 — 황리단길 공영주차장",
+      "summary": "황리단길 한옥 감성 파스타. 2024·2025 트렌드랭킹 경북 TOP100.",
+      "note": "주말 웨이팅 있음(캐치테이블 가능). 주차는 공영.",
+      "url": "https://place.map.kakao.com/19454026",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/19454026"
+        },
+        {
+          "label": "인스타",
+          "url": "http://www.instagram.com/__seasoning/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-osteria57",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 영일대",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "오스테리아57",
+      "address": "경북 포항시 북구 해안로 231 2층",
+      "price": "화이트라구파스타 16,000 · 마늘쫑 알리오올리오 16,000 · 연어샐러드 16,000 · 들깨크림뇨끼",
+      "hours": "월~목 17:30–24:00(LO 23:00), 금·토 17:30–01:00(LO 00:00) / 일 휴무",
+      "parking": "건물 전용 6대 + 공영",
+      "summary": "영일대 오션뷰 이탈리안. 단체석·프라이빗룸·콜키지 부과.",
+      "note": "저녁 영업 전용(17:30 오픈), 일요일 휴무.",
+      "url": "https://place.map.kakao.com/1004721888",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1004721888"
+        },
+        {
+          "label": "인스타",
+          "url": "https://www.instagram.com/_osteria57/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-yoseokgung",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 교촌마을",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "요석궁 1779",
+      "address": "경북 경주시 교촌안길 19-4",
+      "price": "자미 코스 69,000 · 천미 코스 120,000 (1인)",
+      "hours": "12:00–15:30, 17:30–21:00 / 화 휴무 · 본관 예약제(신관 예약 없이)",
+      "parking": "무료 전용",
+      "summary": "교촌마을 한옥 코스 한정식. 상견례·가족행사·케이크 반입.",
+      "note": "본관은 100% 예약제(캐치테이블). 화요일 휴무.",
+      "url": "https://place.map.kakao.com/8014452",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/8014452"
+        },
+        {
+          "label": "캐치테이블",
+          "url": "https://app.catchtable.co.kr/ct/shop/yosukgung.kr"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-jongga",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 구시장",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "종가찜닭",
+      "address": "경북 안동시 번영길 11 1층",
+      "price": "안동찜닭(대) 48,000 · (중) 32,000 · 순살찜닭 36,000 · 순살조림닭 36,000",
+      "hours": "매일 10:00–21:30 / 연중무휴",
+      "parking": "안동구시장 공영(30분 무료, 최대 1,000원)",
+      "summary": "안동찜닭골목 4.7점. 생생정보통·생활의달인 출연. 단체석·유아의자.",
+      "note": "하회마을·월영교 코스의 점심. 주차는 구시장 공영.",
+      "url": "https://place.map.kakao.com/25466113",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/25466113"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-hwanyeo",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 영일대",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "환여횟집",
+      "address": "경북 포항시 북구 해안로 189-1 1~2층",
+      "price": "물회 18,000 · 물회국수 18,000 · 도다리물회 24,000 · 단지물회 26,000",
+      "hours": "매일 09:30–20:00 (브레이크 10:20–11:00, 15:00–16:30, 라스트오더 19:30)",
+      "parking": "매장 앞 2대 + 공영(유료)",
+      "summary": "영일대 물회 (구글 리뷰 4,000건대). 오션뷰·단체석·유아의자.",
+      "note": "브레이크 두 번 — 시간 확인. 주말 주차 혼잡.",
+      "url": "https://place.map.kakao.com/15935749",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/15935749"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-mungyeong-hanwoo",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "문경 문경읍",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "문경약돌 한우정육식당",
+      "address": "경북 문경시 문경읍 새재로 359-9 1층",
+      "price": "육회(150g) 27,000 · 특수부위1 600g 93,500 · 특수부위2 109,000 · 치마살 600g 138,000",
+      "hours": "10:30–21:00 (라스트오더 20:00), 브레이크 있음 / 화 휴무",
+      "parking": "전용 주차 가능",
+      "summary": "약돌한우·약돌돼지 정육식당. 테라스·유아의자·예약.",
+      "note": "화요일 휴무. 문경새재 도립공원과 차 10분.",
+      "url": "https://place.map.kakao.com/11050580",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/11050580"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-daehwa",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 죽도시장",
+      "genre": "맛집",
+      "bakery": false,
+      "title": "대화식당",
+      "address": "경북 포항시 북구 죽도시장11길 6-7 (죽도시장 1층)",
+      "price": "보리밥정식 9,000 · 땡초진미김밥 5,000 · 땡초멸치김밥 4,000 · 일반야채김밥 3,500",
+      "hours": "06:00–16:00 / 일요일 정기휴무",
+      "parking": "어시장 공영(유료, 20분 500원)",
+      "summary": "죽도시장 보리밥 백반 노포. 백반기행 출연, 채식 메뉴.",
+      "note": "아침~오후 4시 영업, 일요일 휴무.",
+      "url": "https://place.map.kakao.com/13720725",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/13720725"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-persimmon9",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "청도 화양읍",
+      "genre": "카페",
+      "bakery": false,
+      "title": "퍼시몬9",
+      "address": "경북 청도군 화양읍 송금길 46-80",
+      "price": "퍼시몬9 라떼 7,500 · 수제 안심돈까스 16,000 · 베이컨 로제떡볶이 13,000",
+      "hours": "10:30–19:00 (라스트오더 18:00) / 매주 월요일 휴무",
+      "parking": "전용 주차장 무료",
+      "summary": "청도 와인터널 옆 과수원 뷰 카페·브런치. 단체석·유아의자.",
+      "note": "월요일 휴무. 대구 출발 드라이브 정류점.",
+      "url": "https://place.map.kakao.com/352265274",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/352265274"
+        },
+        {
+          "label": "인스타",
+          "url": "https://instagram.com/persimmon._9"
         }
       ],
       "deadline": "",
