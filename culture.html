@@ -302,9 +302,10 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 
   function card(e){
     var d = dday(e.end);
+    var single = e.start === e.end;
     var dd = '';
     if (d !== null) {
-      if (d === 0) dd = '<span class="dd soon">오늘 종료</span>';
+      if (d === 0) dd = '<span class="dd soon">' + (single ? '오늘' : '오늘까지') + '</span>';
       else if (d > 0) dd = '<span class="dd' + (d <= 7 ? ' soon' : '') + '">D-' + d + '</span>';
       else dd = '<span class="dd dim">종료</span>';
     }
