@@ -798,7 +798,7 @@ function runSequence(items, rate, token){
   if(r<0.5) r=0.5;
   if(r>2) r=2;
   var v=englishVoice();
-  var i=0;
+  var i=0, started=false;
   function next(){
     if(token!==speechToken) return;
     if(i>=items.length) return;
@@ -808,6 +808,7 @@ function runSequence(items, rate, token){
     u.lang='en-US'; u.rate=r; u.pitch=1; u.volume=1;
     /* 음성 객체를 못 골라도 lang 지정만으로 기기 기본 TTS가 읽도록 둔다 */
     if(v){ try{ u.voice=v; }catch(e){} }
+    u.onstart=function(){ started=true; };
     u.onend=function(){ speechFailCount=0; next(); };
     u.onerror=function(ev){
       var err=(ev && ev.error)? String(ev.error):'';
@@ -830,6 +831,15 @@ function runSequence(items, rate, token){
     }, 600);
   }
   next();
+  /* 앱 내부 화면처럼 오류도 없이 소리만 안 나는 경우를 잡아 안내한다 */
+  setTimeout(function(){
+    if(token!==speechToken || started || speechHintShown) return;
+    var busy=false;
+    try{ busy=!!(SYN.speaking || SYN.pending); }catch(e){}
+    if(busy) return;
+    speechHintShown=true;
+    speechHint('소리가 나지 않으면 휴대폰 크롬(Chrome)에서 이 주소를 열어 보세요. 앱 내부 화면에서는 음성이 막히는 경우가 있습니다.');
+  }, 1600);
 }
 function fillVoices(){
   var sel=$('voiceSel'); if(!sel) return;
