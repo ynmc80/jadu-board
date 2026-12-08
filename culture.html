@@ -101,11 +101,11 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   box-shadow:var(--shadow);
 }
 .board::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:100% 26px}
-.stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.stat{text-align:left;padding:2px 8px 4px;min-width:0;border-radius:9px;transition:background .15s}
+.stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.stat{text-align:left;padding:2px 6px 4px;min-width:0;border-radius:9px;transition:background .15s}
 .stat + .stat{border-left:1px solid rgba(255,255,255,.16)}
-.stat b{display:block;font-size:24px;line-height:1.05;font-weight:800;letter-spacing:-.045em;color:#fff}
-.stat span{display:block;margin-top:6px;font-size:13.5px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat b{display:block;font-size:21px;line-height:1.05;font-weight:800;letter-spacing:-.045em;color:#fff}
+.stat span{display:block;margin-top:6px;font-size:12.5px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat.on b{color:#8BE7C6}
 .stat.on{background:rgba(255,255,255,.09)}
 
@@ -123,6 +123,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13.5px;font-weight:700;color:var(--ink-2);white-space:nowrap}
 .chip .cd{width:7px;height:7px;border-radius:50%;background:var(--muted)}
 .chip[data-region="구미"] .cd{background:var(--emerald)}
+.chip[data-region="대구"] .cd{background:var(--violet)}
 .chip[data-region="경북"] .cd{background:var(--blue)}
 .chip[data-region="전국"] .cd{background:var(--gold)}
 .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -147,9 +148,10 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink-2);white-space:nowrap}
 .tag .cd{width:6px;height:6px;border-radius:50%;background:currentColor}
 .tag.region-구미{background:var(--emerald-soft);color:var(--emerald-ink)}
+.tag.region-대구{background:var(--violet-soft);color:var(--violet-ink)}
 .tag.region-경북{background:var(--blue-soft);color:var(--blue-ink)}
 .tag.region-전국{background:var(--gold-soft);color:var(--gold-ink)}
-.tag.genre{background:var(--violet-soft);color:var(--violet-ink)}
+.tag.genre{background:var(--chip);color:var(--ink-2)}
 .card h3{font-size:15.5px;line-height:1.32;font-weight:800;letter-spacing:-.025em}
 .venue{margin-top:4px;font-size:13px;font-weight:600;color:var(--muted)}
 .line{margin-top:5px;font-size:13px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 10px}
@@ -200,7 +202,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   'use strict';
   var DATA_URL = 'data/entries.json';
   var CULTURE = '공연·전시';
-  var REGIONS = ['전체', '구미', '경북', '전국'];
+  var REGIONS = ['전체', '구미', '대구', '경북', '전국'];
   var GENRES = ['전체', '콘서트', '뮤지컬', '클래식', '전시·행사', '연극·무용'];
   var WD = '일월화수목금토';
 
@@ -273,6 +275,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     var cells = [
       { key: '전체', label: '전체 일정', n: all.length },
       { key: '구미', label: '구미', n: all.filter(function(e){ return e.region === '구미'; }).length },
+      { key: '대구', label: '대구', n: all.filter(function(e){ return e.region === '대구'; }).length },
       { key: '경북', label: '경북', n: all.filter(function(e){ return e.region === '경북'; }).length },
       { key: '전국', label: '전국', n: all.filter(function(e){ return e.region === '전국'; }).length }
     ];
