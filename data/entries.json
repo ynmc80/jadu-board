@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:10:00+09:00",
-  "note": "공모전·이벤트와 공연·전시 일정을 함께 담습니다. category가 '공연·전시'인 항목은 공연·전시 화면(culture.html)이 region/genre/venue/price/url을 사용합니다. 개인정보(실명·연락처·주소·계정) 없이 일정만 담습니다.",
+  "updated": "2026-12-09T01:20:00+09:00",
+  "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
       "id": "book-decode",
@@ -3217,6 +3217,2033 @@
       "announce_date": "",
       "applied_at": "",
       "status": "공연 예정",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-muhwa",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 범어2동",
+      "genre": "카페",
+      "title": "무화커피",
+      "address": "대구 수성구 국채보상로186길 81 (2층)",
+      "price": "러블리라떼 5,500 · 아메리카노 4,800 (메뉴 26종)",
+      "hours": "매일 10:30–24:00 (LO 22:30) · 연중무휴",
+      "parking": "가게 앞 평행주차 9대",
+      "summary": "로스팅 전문점. 루프탑·바테이블에서 도심 뷰를 보며 마시는 늦은 밤 카페.",
+      "note": "수성구청역 1번 출구 도보 14분. 부분 노키즈존으로 조용한 편.",
+      "url": "https://place.map.kakao.com/430415728",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/430415728"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-romance",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 동산동",
+      "genre": "카페",
+      "title": "로맨스빠빠",
+      "address": "대구 중구 국채보상로 492-6 (1층)",
+      "price": "만년설 5,500 · 아메리카노 4,000",
+      "hours": "매일 12:00–22:00 · 연중무휴",
+      "parking": "자체 없음 · 인근 공영주차장",
+      "summary": "한옥을 고친 레트로 카페. 루프탑·테라스·단체석, 반려동물 동반 가능.",
+      "note": "서문시장역 1번 출구 311m. 서문시장·근대골목 구경과 묶기 좋음. 응대가 무뚝뚝하다는 후기 일부.",
+      "url": "https://place.map.kakao.com/266174726",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/266174726"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-anook",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "남구 대명9동",
+      "genre": "카페",
+      "title": "아눅앞산",
+      "address": "대구 남구 앞산순환로 459",
+      "price": "치아바타 샌드위치 12,000 · 크림코르타도 7,000",
+      "hours": "매일 10:00–22:00 (LO 21:00) · 연중무휴",
+      "parking": "무료 주차",
+      "summary": "앞산 자락 대형카페. 루프탑·야외테라스가 넓고 브런치 메뉴까지 있어 식사 겸 카페.",
+      "note": "안지랑역 2번 출구 도보 18분(차량 권장). 카카오 트렌드랭킹 대구 TOP100.",
+      "url": "https://place.map.kakao.com/63524740",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/63524740"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-mokha",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 가창면",
+      "genre": "카페",
+      "title": "카페목하",
+      "address": "대구 달성군 가창로10길 56",
+      "price": "목하모카 7,000 · 목하꽃 아메리카노 5,500 · 베이커리 시가",
+      "hours": "월–금 10:30–20:00 · 토·일 10:30–21:00 (LO 마감 30분 전)",
+      "parking": "무료 대형 주차장",
+      "summary": "3,000평 규모 베이커리카페. 팔조령 옛길 초입, 야외정원·테라스가 넓어 드라이브 코스.",
+      "note": "휴무 표기가 플랫폼마다 달라 방문 전 전화 확인(053-767-0447) 권장.",
+      "url": "https://place.map.kakao.com/1305551046",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1305551046"
+        },
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/restaurant/1862865573/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-osolla",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 만촌동",
+      "genre": "맛집",
+      "title": "오솔라 브런치&디너",
+      "address": "대구 수성구 달구벌대로526길 22",
+      "price": "브레드+카이막 11,900 · 샥슈카 세트 18,900 · 파스타 15,800~18,500",
+      "hours": "매일 09:30–22:30 (LO 21:50) · 연중무휴",
+      "parking": "매장 내 없음 · 행복드림센터(도보 2분·1시간) / 수성대(도보 8분·20분)",
+      "summary": "주택을 고친 카페형 식당. 직접 만드는 수제 카이막 브런치·파스타가 주력.",
+      "note": "만촌역 3번 출구 도보 9분. 정원·루프탑·유아의자 완비.",
+      "url": "https://m.place.naver.com/restaurant/1781414087/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/restaurant/1781414087/home"
+        },
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/363541797"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-seoyounghong",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 계산동2가",
+      "genre": "맛집",
+      "title": "서영홍합밥 본점",
+      "address": "대구 중구 약령길 33-8",
+      "price": "홍합밥 10,000 · 녹두전 10,000 · 칼국수 7,000",
+      "hours": "11:00–21:00 (브레이크 15:00–17:00) · 일요일 휴무",
+      "parking": "자체 없음 · 약령시서문 공영주차장",
+      "summary": "한옥 주택을 고친 20년 홍합밥 전문점. 프라이빗룸·단체석, 담백한 한 끼.",
+      "note": "반월당역 18번 출구 402m. 카카오 트렌드랭킹 대구 TOP100.",
+      "url": "https://place.map.kakao.com/8360855",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/8360855"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-sinsongja",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "남구 대명3동",
+      "genre": "맛집",
+      "title": "신송자신마산식당 본점",
+      "address": "대구 남구 현충로 214 (1층)",
+      "price": "특따로국밥 10,500 · 수육(소) 17,000 · 고기밥 13,000",
+      "hours": "화–일 09:00–21:00 (브레이크 15:00–16:30, LO 20:30) · 월요일 휴무",
+      "parking": "매장 앞 자체 8~10대",
+      "summary": "대명동 노포 돼지국밥. 국산 냉장 삼겹살·앞다리로 끓인 맑은 국물, 고기 양이 푸짐.",
+      "note": "남산역 2번 출구 도보 12분. 혼잡 시 이중주차·대기 발생.",
+      "url": "https://place.map.kakao.com/16267168",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/16267168"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-hyeonpung",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 현풍읍",
+      "genre": "맛집",
+      "title": "현풍닭칼국수 현풍본점",
+      "address": "대구 달성군 현풍중앙로 50 (1층)",
+      "price": "닭칼국수 8,500 · 닭칼수육세트 16,500 · 갈비고기만두 5,000",
+      "hours": "매일 11:00–21:00 (브레이크 15:30–17:00, LO 20:00) · 연중무휴",
+      "parking": "전용 주차장",
+      "summary": "대구 향토음식 닭칼국수 본점. 들깨가 걸쭉하게 풀린 닭육수와 매운 김치 조합.",
+      "note": "공간 넓고 단체석·유아의자 있음. 대기 길면 1km 내 테크노폴리스점 이용 안내.",
+      "url": "https://place.map.kakao.com/15757455",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/15757455"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-belvil",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 금오산",
+      "genre": "카페",
+      "title": "벨빌베이크하우스 금오산점",
+      "address": "경북 구미시 금오산로 217-11 1층",
+      "price": "아메리카노 4,800 · 카페라떼 5,800 · 베이커리 4,800~5,300",
+      "hours": "매일 09:00~23:00 (LO 22:20) · 휴무 표기 없음",
+      "parking": "자체 주차장(넉넉)",
+      "summary": "한옥 베이커리카페. 통창 너머 정원과 금오산 뷰, 2층 창가가 인기.",
+      "note": "빵 소진이 빨라 오전 방문 권장. 바로 옆 곤지곤지(도보 1분)와 밥→카페 코스.",
+      "url": "https://m.place.naver.com/place/1359766544/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/1359766544/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-timber",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 교동",
+      "genre": "카페",
+      "title": "커피팀버 연화지점",
+      "address": "경북 김천시 연화지1길 20",
+      "price": "아메리카노 4,900~5,900(원두 4종) · 카푸치노 5,800 · 에이드 6,100",
+      "hours": "매일 10:00~23:00 · 휴무 표기 없음",
+      "parking": "건물 앞 3대 · 연화지 주변 공영주차장(무료)",
+      "summary": "연화지 호수를 정면으로 보는 3층 대형 카페. 로스터리형으로 원두 선택 가능.",
+      "note": "2층은 노키즈존. 연화지 산책·벚꽃·연꽃철 나들이 코스.",
+      "url": "https://m.place.naver.com/place/1338289780/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/1338289780/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-brewery",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 남면",
+      "genre": "카페",
+      "title": "양조장카페",
+      "address": "경북 김천시 남면 옥산길 12",
+      "price": "아메리카노 4,500 · 카페라떼 5,500 · 버터크림모카 6,500",
+      "hours": "매일 11:00~22:00 (LO 21:30) · 휴무 표기 없음",
+      "parking": "맞은편 공터 무료 주차",
+      "summary": "옛 양조장 건물을 살린 빈티지 카페. 넓은 마당·큰 창, 좌석 간격이 넓어 모임에 적합.",
+      "note": "김천구미역에서 차 5~10분. 시나몬크림라떼·자몽에이드가 방송 소개 메뉴.",
+      "url": "https://m.place.naver.com/place/1484149308/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/1484149308/home"
+        },
+        {
+          "label": "인스타그램",
+          "url": "https://www.instagram.com/cafe__brewery_"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-moha",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 가산",
+      "genre": "카페",
+      "title": "모하 더 그린하우스",
+      "address": "경북 칠곡군 가산면 학하4길 57-105",
+      "price": "아메리카노 6,000 · 카페라떼 6,500 · 브런치 12,000~18,000",
+      "hours": "매일 10:00~18:00 (LO 17:00, 브런치 16:00 마감) · 휴무 표기 없음",
+      "parking": "가산수피아 주차장 무료(카페까지 도보)",
+      "summary": "가산수피아 정원 안 대형 카페. 통유리로 숲·연못 뷰, 실내 식물·테라스.",
+      "note": "18시 마감·브런치 16시 마감이라 오전~이른 오후 방문 권장. 반려동물은 야외 테라스만.",
+      "url": "https://m.place.naver.com/place/2000394336/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/2000394336/home"
+        },
+        {
+          "label": "인스타그램",
+          "url": "https://www.instagram.com/cafe_moha_thegreenhouse"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-giwajip",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 부곡동",
+      "genre": "맛집",
+      "title": "기와집한정식",
+      "address": "경북 구미시 야은로 133",
+      "price": "영양돌솥밥정식 17,000 · 불고기정식 21,000 · 한우육회 35,000",
+      "hours": "12:00~20:30 (브레이크 14:30~17:00) · 매달 1·3째 월요일 휴무",
+      "parking": "자체 주차장(점심시간 만석 주의)",
+      "summary": "기와집·전통가옥 한정식. 반찬 14종에 갈치구이·육전이 곁들여 나오는 돌솥밥.",
+      "note": "영업 시작이 12:00으로 늦고 브레이크가 길어 점심 12~14시·저녁 17시 이후로 계획. 예약 가능.",
+      "url": "https://m.place.naver.com/place/11608108/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/11608108/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-gonji",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 금오산",
+      "genre": "맛집",
+      "title": "곤지곤지",
+      "address": "경북 구미시 금오산로 217-20",
+      "price": "강된장자연보리밥 10,000 · 영양돌솥밥 12,000 · 곤드레돌솥밥 14,000",
+      "hours": "평일 11:10~21:00 (브레이크 15:20~16:50, LO 20:10) · 주말 브레이크 없음",
+      "parking": "대형 주차장",
+      "summary": "금오산대주차장 맞은편 돌솥밥·강된장 중심 한식. 매장 넓고 단체 룸 있음.",
+      "note": "어른 모시는 자리·단체 모임에 적합. 유아의자·대기공간 구비.",
+      "url": "https://m.place.naver.com/place/98755073/home",
+      "links": [
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/place/98755073/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-naemaeum",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 감천면",
+      "genre": "맛집",
+      "title": "내마음에풍경",
+      "address": "경북 김천시 감천면 금송4길 34-11",
+      "price": "보쌈정식 15,000 (단일 메뉴·1인)",
+      "hours": "11:30~20:00 (브레이크 14:30~17:00, LO 19:00) · 사전 예약 권장",
+      "parking": "가게 앞 넓은 무료 주차장",
+      "summary": "전통찻집을 개조한 보쌈정식 전문점. 9가지 반찬과 맑은 국, 식후 차까지.",
+      "note": "재료 준비 때문에 전화 예약 필수. 영업 시작 표기가 갈려 11:30 이후 방문이 안전.",
+      "url": "https://place.map.kakao.com/8221674",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/8221674"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-charmpoom",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 가산",
+      "genre": "맛집",
+      "title": "참품한우타운",
+      "address": "경북 칠곡군 가산면 경북대로 1701-3",
+      "price": "한우탕 13,000 · 육회 25,000(200g) · 불고기전골 12,000(2인분부터)",
+      "hours": "식당 11:30~21:00(입장 마감 20:00) · 정육 판매장 09:00~21:00",
+      "parking": "전용 무료 주차장",
+      "summary": "정육식당형 한우 전문점. 판매장에서 부위를 골라 식당에서 숯불에 구워 먹는 방식.",
+      "note": "프라이빗룸·유아의자·장애인 편의시설. 대구에서 40분, 주말 웨이팅 있음.",
+      "url": "https://place.map.kakao.com/21464963",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/21464963"
+        },
+        {
+          "label": "홈페이지",
+          "url": "http://charmpoom.com"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-llow",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 보문호수",
+      "genre": "카페",
+      "title": "엘로우 (LLOW)",
+      "address": "경북 경주시 경감로 375-16",
+      "price": "아메리카노 6,500 · 슬로우커피 8,000 · 무화과푸딩 9,000",
+      "hours": "매일 10:00~22:00 (LO 21:30) · 노키즈존",
+      "parking": "전용 주차장 무료",
+      "summary": "보문호수를 앞에 둔 뷰·인테리어 카페.",
+      "note": "노키즈존 운영. 보문단지 나들이와 묶기 좋음.",
+      "url": "http://place.map.kakao.com/1657634396",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1657634396"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-loveblanc",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 송라면",
+      "genre": "카페",
+      "title": "러블랑 (LOVEBLANC)",
+      "address": "경북 포항시 북구 송라면 동해대로 3310",
+      "price": "아메리카노 7,000 · 카페러블랑 9,000 · 브런치 17,000",
+      "hours": "평일 09:00~21:00 · 주말 ~21:30",
+      "parking": "대형 전용 주차장 무료",
+      "summary": "동해를 정면으로 보는 오션뷰 카페. 브런치 메뉴 운영.",
+      "note": "바다 뷰 좌석이 인기. 주말 오후 혼잡.",
+      "url": "http://place.map.kakao.com/71795975",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/71795975"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-lalalune",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 월영교",
+      "genre": "카페",
+      "title": "라라룬 (Lala lune)",
+      "address": "경북 안동시 석주로 213",
+      "price": "아메리카노 5,000 · 카페 아망디오 6,500 · 달소금빵 5,500",
+      "hours": "매일 10:00~22:00 (LO 21:30)",
+      "parking": "매장 앞 · 월영교 공영주차장",
+      "summary": "월영교를 바라보는 카페. 야경 산책과 묶기 좋은 위치.",
+      "note": "월영교 조명은 일몰~24시.",
+      "url": "http://place.map.kakao.com/96556944",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/96556944"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-objeto",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "청도 화양읍",
+      "genre": "카페",
+      "title": "오브제토 (objeto)",
+      "address": "경북 청도군 화양읍 이슬미로 61-7",
+      "price": "바닐라라떼 7,000 · 큐브스테이크덮밥 22,000",
+      "hours": "매일 10:00~20:30 (브런치 10:30~18:00)",
+      "parking": "매장 앞·뒤 무료",
+      "summary": "산을 앞에 둔 마운틴뷰 카페. 브런치 겸 식사 가능.",
+      "note": "청도 드라이브 코스로 묶기 좋음.",
+      "url": "http://place.map.kakao.com/27588476",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/27588476"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-sanyang",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "문경 산양면",
+      "genre": "카페",
+      "title": "산양정행소",
+      "address": "경북 문경시 산양면 불암2길 14-5",
+      "price": "쌀라떼 5,500 · 정행슈페너 6,000 · 막걸리 소금빵 3,500",
+      "hours": "수~일 11:00~18:00 · 월·화 휴무",
+      "parking": "맞은편 공터·갓길",
+      "summary": "한적한 시골 마을의 작은 카페. 쌀라떼·막걸리 소금빵이 대표.",
+      "note": "월·화 휴무라 평일 방문 계획 시 확인.",
+      "url": "http://place.map.kakao.com/656609150",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/656609150"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-nox",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영주",
+      "genre": "카페",
+      "title": "녹스고지",
+      "address": "경북 영주시 두서길87번길 38",
+      "price": "오곡슈페너 · 임복히 아이스티 7,500 · 크로와상 7,000",
+      "hours": "매일 10:00~22:00 (LO 21:30)",
+      "parking": "전용 주차장 무료",
+      "summary": "전망대형 카페. 탁 트인 뷰와 시그니처 슈페너.",
+      "note": "영주 시내·소백산 방향 드라이브와 묶기 좋음.",
+      "url": "http://place.map.kakao.com/1924341475",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1924341475"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-bowm",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영덕 영덕읍",
+      "genre": "카페",
+      "title": "보움 (BOWM)",
+      "address": "경북 영덕군 영덕읍 영덕대게로 928",
+      "price": "아메리카노 6,000 · 보움라떼 7,500 · 마늘 소금빵 4,900",
+      "hours": "평일·일 10:00~18:00 · 토 ~20:00",
+      "parking": "매장 내 주차장 무료",
+      "summary": "동해 오션뷰 카페. 마늘 소금빵이 대표 메뉴.",
+      "note": "평일·일요일은 18시 마감이라 이른 방문 권장.",
+      "url": "http://place.map.kakao.com/1845246215",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1845246215"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-cafe121",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "울진 근남면",
+      "genre": "카페",
+      "title": "카페 1-21 (Cafe 1-21)",
+      "address": "경북 울진군 근남면 세포2길 1-21",
+      "price": "흑임자크림라떼 6,300 · 샥슈카 13,800",
+      "hours": "수~월 11:00~21:00 · 화요일 휴무",
+      "parking": "매장 앞 무료",
+      "summary": "바다를 앞에 둔 오션뷰 카페. 브런치 메뉴(샥슈카) 운영.",
+      "note": "화요일 휴무.",
+      "url": "http://place.map.kakao.com/1068207817",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1068207817"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-matdol",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 보문단지",
+      "genre": "맛집",
+      "title": "맷돌순두부",
+      "address": "경북 경주시 북군길 7",
+      "price": "맷돌순두부찌개 13,000 · 파전 15,000",
+      "hours": "금~수 08:00~21:00 (평일 브레이크 16~17시) · 목요일 휴무",
+      "parking": "전용·인근 공영 무료",
+      "summary": "맷돌로 갈아 끓이는 순두부 전문점. 보문단지 안.",
+      "note": "아침 8시부터 영업, 목요일 휴무.",
+      "url": "http://place.map.kakao.com/10341223",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/10341223"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-gonji-pohang",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 장성동",
+      "genre": "맛집",
+      "title": "곤지곤지 장성점",
+      "address": "경북 포항시 북구 장량로 17",
+      "price": "강된장자연보리밥 10,000 · 영양돌솥밥 12,000",
+      "hours": "매일 11:00~21:00 (평일 브레이크 15:20~17:00)",
+      "parking": "가게 앞 전용 무료",
+      "summary": "보리밥·돌솥밥 중심 한식. 구미 금오산점과 같은 브랜드의 포항 지점.",
+      "note": "평일 브레이크 있음.",
+      "url": "http://place.map.kakao.com/26591085",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/26591085"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-andonggalbi",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 갈비골목",
+      "genre": "맛집",
+      "title": "안동촌갈비",
+      "address": "경북 안동시 경동로 677-10",
+      "price": "한우생·양념·마늘갈비(200g) 각 32,000",
+      "hours": "매일 10:30~23:00 (LO 21:30)",
+      "parking": "공영주차장(1시간 지원)",
+      "summary": "안동 갈비골목의 한우갈비 전문점. 생갈비·양념·마늘갈비 3종.",
+      "note": "하회마을·월영교 일정과 묶기 좋은 위치.",
+      "url": "http://place.map.kakao.com/12751876",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/12751876"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-cheongbori",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "청도 이서면",
+      "genre": "맛집",
+      "title": "청보리보릿고개",
+      "address": "경북 청도군 이서면 연지로 318-10",
+      "price": "보리밥정식(2인+) 13,000 · 제육볶음 15,000",
+      "hours": "목~화 10:30~20:00 · 수요일 휴무",
+      "parking": "매장 앞·언덕 위 무료",
+      "summary": "보리밥정식 전문점. 청도 드라이브 코스에서 들르기 좋음.",
+      "note": "보리밥정식은 2인부터 주문. 수요일 휴무.",
+      "url": "http://place.map.kakao.com/525771481",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/525771481"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-sangju-hanwoo",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "상주",
+      "genre": "맛집",
+      "title": "명실상감한우프라자 (상주축협)",
+      "address": "경북 상주시 영남제일로 1119-9",
+      "price": "상감한우탕 15,000 · 육회비빔밥 12,000 · 한우구이류",
+      "hours": "매일 11:10~21:00 (평일 브레이크 14:30~17:00)",
+      "parking": "전용 무료(50대)",
+      "summary": "상주축산농협 직영 한우 식당. 한우탕·육회비빔밥·구이.",
+      "note": "주차 50대 규모. 평일 브레이크 있음.",
+      "url": "http://place.map.kakao.com/668606087",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/668606087"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-yonggung",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "예천 용궁면",
+      "genre": "맛집",
+      "title": "용궁단골식당 본점",
+      "address": "경북 예천군 용궁면 용궁시장길 30",
+      "price": "오징어불고기 12,000 · 따로순대국밥 9,000",
+      "hours": "매일 08:00~20:00 (LO 19:30)",
+      "parking": "인근 갓길 · 신관 주차장",
+      "summary": "용궁시장 옆 노포. 오징어불고기와 순대국밥.",
+      "note": "아침 8시부터 영업.",
+      "url": "http://place.map.kakao.com/10266657",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/10266657"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-bapjipkong",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영덕 영덕읍",
+      "genre": "맛집",
+      "title": "밥집콩",
+      "address": "경북 영덕군 영덕읍 도매샛길 35",
+      "price": "돌솥 낙지 비빔밥 15,000 · 보쌈(2인상) 50,000",
+      "hours": "수~월 11:00~20:00 (브레이크 14~17시) · 화요일 휴무",
+      "parking": "건물 뒤·갓길 무료",
+      "summary": "돌솥 낙지 비빔밥이 대표인 한식집.",
+      "note": "브레이크 14~17시, 화요일 휴무.",
+      "url": "http://place.map.kakao.com/690066540",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/690066540"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-jangwon",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "울진 울진읍",
+      "genre": "맛집",
+      "title": "장원돌솥밥",
+      "address": "경북 울진군 울진읍 울진중앙로 115-6",
+      "price": "돌솥밥한정식 18,000 · 돼지주물럭(2인+) 16,000",
+      "hours": "매일 10:30~20:00 (브레이크 14:30~17:00)",
+      "parking": "골목·군청 주차장",
+      "summary": "돌솥밥한정식 전문점. 울진 읍내.",
+      "note": "브레이크 14:30~17:00.",
+      "url": "http://place.map.kakao.com/2058946377",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/2058946377"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-geumosan",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 금오산",
+      "genre": "가볼만한곳",
+      "title": "금오산도립공원 · 케이블카",
+      "address": "경북 구미시 금오산로 419 (남통동)",
+      "price": "공원 무료 · 케이블카 왕복 대인 11,000·소인 6,000 / 편도 6,000·4,000",
+      "hours": "케이블카 09:00~17:30, 15분 간격 · 신정·설·추석 당일과 점검일 휴관",
+      "parking": "금오산 제1~4주차장 유료(승용 1,500·경차 500), 대주차장 2,000",
+      "summary": "805m 케이블카로 6분 30초. 해운사에서 정상까지 도보 1시간, 대혜폭포·금오산성.",
+      "note": "요금·시각이 자료마다 달라(17:15 마감·왕복 12,000 안내도 있음) 방문 전 확인. 054-451-6177",
+      "url": "https://www.gumi.go.kr/tour/tourist/view.do?idx=486&mid=0101000000",
+      "links": [
+        {
+          "label": "구미시 문화관광",
+          "url": "https://www.gumi.go.kr/tour/tourist/view.do?idx=486&mid=0101000000"
+        },
+        {
+          "label": "지도",
+          "url": "https://maps.google.com/?cid=1136606100227970057"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-saemaul",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 사곡동",
+      "genre": "가볼만한곳",
+      "title": "새마을운동테마공원",
+      "address": "경북 구미시 박정희로 155",
+      "price": "무료",
+      "hours": "전시관 09:00~18:00 · 야외 24시간 · 월요일 휴관(공휴일이면 다음날), 1/1·설·추석 당일",
+      "parking": "주차장 있음",
+      "summary": "새마을운동 역사 전시관 + 야외공원. 실내 전시 비중이 커 겨울·눈·비 오는 날 대안.",
+      "note": "월요일 휴관이라 월요일 일정에는 넣지 않기.",
+      "url": "https://gb.go.kr/Main/saemaul",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://gb.go.kr/Main/saemaul"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/774720573"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-jikjisa",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 대항면",
+      "genre": "가볼만한곳",
+      "title": "직지사",
+      "address": "경북 김천시 대항면 직지사길 95",
+      "price": "무료 (2023.5.4 문화재관람료 폐지)",
+      "hours": "07:00~18:00 · 연중무휴",
+      "parking": "주차장 약 소형 100대(무료 안내)",
+      "summary": "418년 창건 사찰. 직지문화공원·사명대사공원과 한 동선, 겨울 설경.",
+      "note": "템플스테이는 별도 예약·요금.",
+      "url": "http://www.jikjisa.or.kr/",
+      "links": [
+        {
+          "label": "직지사",
+          "url": "http://www.jikjisa.or.kr/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8095894"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-samyeong",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 대항면",
+      "genre": "가볼만한곳",
+      "title": "사명대사공원",
+      "address": "경북 김천시 대항면 직지사길 130",
+      "price": "무료",
+      "hours": "공원 상시 · 체험시설 10:00~18:00, 월요일 휴관(공휴일이면 다음날)·1/1·설·추석",
+      "parking": "무료 주차(장애인·가족배려 구역)",
+      "summary": "사명대사 유적·기념관과 넓은 잔디광장. 한복·활쏘기 등 체험시설.",
+      "note": "화장실·수유실·휠체어 대여 등 편의시설이 잘 갖춰져 어르신·유아 동반에 편함.",
+      "url": "https://www.gc.go.kr/Sa-myeong/main.tc",
+      "links": [
+        {
+          "label": "김천시",
+          "url": "https://www.gc.go.kr/Sa-myeong/main.tc"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/600592446"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-yeonhwaji",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 교동",
+      "genre": "가볼만한곳",
+      "title": "연화지",
+      "address": "경북 김천시 교동택지5길 2 (교동 820-2)",
+      "price": "무료",
+      "hours": "상시 개방 · 연중무휴, 봉황대 09:00~20:00, 조명 일몰~24시",
+      "parking": "교동 공영주차장·종합스포츠타운 주차장(무료, 도보 5~15분)",
+      "summary": "8,885평 저수지와 봉황대. 둘레 800m 평탄 산책로, 야간 조명.",
+      "note": "겨울에는 사람이 적어 호수 한 바퀴(약 30분) 산책에 좋음. '대한민국 밤밤곡곡 100선'.",
+      "url": "http://place.map.kakao.com/8500637",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8500637"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-gasansupia",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 가산",
+      "genre": "가볼만한곳",
+      "title": "가산수피아",
+      "address": "경북 칠곡군 가산면 학하들안2길 105",
+      "price": "정원 무료(2025.7~) · 알파카랜드 7,000 · 눈놀이뜰 패스 별도(2025 시즌 13,900)",
+      "hours": "10:00~18:00(매표 마감 17:00) · 연중무휴 / 알파카랜드 10:30~16:30, 월요일 휴무",
+      "parking": "전용 주차장(무료)",
+      "summary": "4만 평 민간정원. 겨울엔 눈놀이뜰·눈썰매, 알파카랜드, 정원 안 카페(모하).",
+      "note": "눈놀이뜰 패스는 시즌마다 달라 2026~27 시즌 요금은 054-971-9861 확인.",
+      "url": "http://www.gasansupia.com/",
+      "links": [
+        {
+          "label": "공식",
+          "url": "http://www.gasansupia.com/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/423276923"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-chilgok-hoguk",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "칠곡 석적읍",
+      "genre": "가볼만한곳",
+      "title": "칠곡호국평화기념관",
+      "address": "경북 칠곡군 석적읍 강변대로 1580",
+      "price": "무료",
+      "hours": "동절기(11~2월) 09:00~17:00 · 월요일 휴관(공휴일이면 다음 평일), 1/1·설·추석",
+      "parking": "무료",
+      "summary": "6·25 호국역사 전시. 전부 실내라 겨울 답사에 가장 부담이 없음.",
+      "note": "구미 산동읍에서 차 42분(30.4km). 동절기는 17시 마감.",
+      "url": "https://www.chilgok.go.kr/chppm/main.do",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://www.chilgok.go.kr/chppm/main.do"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/27071471"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-apsan",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "남구",
+      "genre": "가볼만한곳",
+      "title": "앞산전망대 · 앞산케이블카",
+      "address": "대구 남구 앞산순환로 454 · 케이블카 승강장 앞산순환로 574-114",
+      "price": "전망대 무료 · 케이블카 왕복 대인 14,000·소인 10,000 / 편도 10,000·6,000",
+      "hours": "전망대·공원 상시(공원 동절기 10:00~18:00) · 케이블카 첫차 10:30, 12월 막차 평일 18:30·금~일 20:00, 기상 시 중지",
+      "parking": "앞산공원 공영주차장 유료(2시간 이내 1,000원, 초과 2,000원)",
+      "summary": "대구 시가지 360도 조망. 케이블카 795m·5분, 노을과 야경.",
+      "note": "야경을 길게 보려면 금~일 방문. 표는 막차 30분 전까지 판매.",
+      "url": "http://apsan-cablecar.co.kr/",
+      "links": [
+        {
+          "label": "케이블카",
+          "url": "http://apsan-cablecar.co.kr/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8068553"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-suseongmot",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "가볼만한곳",
+      "title": "수성못",
+      "address": "대구 수성구 두산동 539 일원 (수성못길)",
+      "price": "무료",
+      "hours": "상시 개방 · 연중무휴",
+      "parking": "동편(울루루광장)·서편 공영 유료(30분 600원+10분 300원, 09:00~20:00)",
+      "summary": "둘레 약 2km 산책로와 카페거리. 상화동산.",
+      "note": "겨울엔 음악분수가 멈춰 조용한 산책·카페 위주로 계획.",
+      "url": "http://place.map.kakao.com/10545564",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/10545564"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-sayuwon",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "군위 부계면",
+      "genre": "가볼만한곳",
+      "title": "사유원",
+      "address": "대구광역시 군위군 부계면 치산효령로 1176",
+      "price": "평일 성인 50,000 / 주말·공휴일 69,000 · 청소년 45,000~62,000",
+      "hours": "09:00~18:00, 입장 마감 15:00 · 사전 예약 필수, 설·추석 당일 휴원",
+      "parking": "전용 주차장",
+      "summary": "정원과 건축을 결합한 예약제 문화공간. 팔공산 자락, 조용한 관람·사진.",
+      "note": "입장료가 이번 목록에서 가장 비쌈. 일반 관람권은 방문 전날까지 예약.",
+      "url": "https://www.sayuwon.com/",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://www.sayuwon.com/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-eworld83",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달서구",
+      "genre": "가볼만한곳",
+      "title": "이월드 83타워",
+      "address": "대구 달서구 두류공원로 200",
+      "price": "전망대 성인 18,000 · 어린이(36개월~13세)·65세 이상 14,000 (2026.10 요금표) · 자유이용권 소지자 50%",
+      "hours": "11:00~21:00(월~금) · 11:00~22:00(토·일) · 매표 마감 30분 전, 연중무휴",
+      "parking": "이월드 주차장(유료)",
+      "summary": "77층 전망대 360도 조망 + 76층 전시관. 아래 이월드·아이스링크.",
+      "note": "야경은 평일 20:30까지 입장. 두류역 15번 출구 도보 5분.",
+      "url": "https://eworld.kr/tower",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://eworld.kr/tower"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/17985190"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-daegu-arboretum",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달서구",
+      "genre": "가볼만한곳",
+      "title": "대구수목원",
+      "address": "대구 달서구 화암로 342",
+      "price": "무료",
+      "hours": "09:00~18:00(1~4월·9~12월) · 08:00~19:00(5~8월) · 월요일은 온실·전시관 관람 제한(야외 개방)",
+      "parking": "무료",
+      "summary": "매립지에서 만든 수목원. 겨울엔 선인장·열대과일 온실(10:00~16:00)이 핵심.",
+      "note": "월요일은 온실·산림문화전시관 관람 제한이라 화~일 방문 권장.",
+      "url": "https://www.daegu.go.kr/cts/index.do?menu_id=00000952",
+      "links": [
+        {
+          "label": "대구시",
+          "url": "https://www.daegu.go.kr/cts/index.do?menu_id=00000952"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/10260939"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-daegu-science",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군 유가읍",
+      "genre": "가볼만한곳",
+      "title": "국립대구과학관",
+      "address": "대구 달성군 유가읍 테크노대로6길 20",
+      "price": "상설전시 대인 3,000·소인 2,000 · 천체투영관 2,000·1,000 (65세 이상·우대 무료)",
+      "hours": "09:30~17:30(입장 마감 16:30) · 월요일 휴관(공휴일이면 다음날), 1/1·설·추석",
+      "parking": "일반 2,000원(경차·전기차 1,000)",
+      "summary": "상설전시·천체투영관·4D영상관. 아이 동반 실내 관람에 가장 적합.",
+      "note": "16:30 입장 마감, 월요일 휴관.",
+      "url": "https://www.dnsm.or.kr/",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://www.dnsm.or.kr/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/18428850"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-modernalley",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구",
+      "genre": "가볼만한곳",
+      "title": "대구 근대골목",
+      "address": "대구 중구 동산동·종로 일대 (집결: 청라언덕 선교박물관 앞)",
+      "price": "무료 (토요 해설 무료)",
+      "hours": "상시 개방 · 해설 투어 매주 토요일 10:00·14:00",
+      "parking": "전용 없음 · 약령시·동산 공영주차장(유료), 도보 권장",
+      "summary": "1.64km·약 2시간 코스. 계산성당·이상화 고택·약령시·진골목.",
+      "note": "단체 15명 이상이면 수시 투어 신청(중구 관광과 053-661-2625).",
+      "url": "https://tour.daegu.go.kr/front/tour/tourMapsView.do?tourId=KOATTR_268",
+      "links": [
+        {
+          "label": "대구관광",
+          "url": "https://tour.daegu.go.kr/front/tour/tourMapsView.do?tourId=KOATTR_268"
+        },
+        {
+          "label": "중구 문화관광",
+          "url": "https://www.jung.daegu.kr/new/culture/pages/main/"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-bulguksa",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 진현동",
+      "genre": "가볼만한곳",
+      "title": "불국사",
+      "address": "경북 경주시 불국로 385",
+      "price": "무료 (2023.5.4~)",
+      "hours": "09:00~17:00 입장 마감(11~1월) · 연중무휴",
+      "parking": "승용·중형 2,000원, 버스 4,000원",
+      "summary": "유네스코 세계유산. 겨울 설경이 좋고 동선이 짧아 반나절 코스.",
+      "note": "겨울 입장 마감이 17:00로 빨라 오전 일정에 넣기. 석굴암은 주차비 별도.",
+      "url": "http://www.bulguksa.or.kr/",
+      "links": [
+        {
+          "label": "공식",
+          "url": "http://www.bulguksa.or.kr/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/12760573"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-donggung",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주",
+      "genre": "가볼만한곳",
+      "title": "동궁과 월지",
+      "address": "경북 경주시 원화로 102",
+      "price": "성인 3,000 · 청소년 2,000 · 어린이 1,000",
+      "hours": "09:00~22:00(매표·입장 마감 21:30) · 연중무휴",
+      "parking": "전용 주차장 무료",
+      "summary": "신라 별궁 터와 연못. 일몰 후 조명이 켜지는 야경이 대표 장면.",
+      "note": "해 지기 30분 전 입장해 낮 풍경과 야경을 함께 보기.",
+      "url": "https://www.gyeongju.go.kr/tour/page.do?area_uid=50&cmd=2&mnu_uid=4716",
+      "links": [
+        {
+          "label": "경주문화관광",
+          "url": "https://www.gyeongju.go.kr/tour/page.do?area_uid=50&cmd=2&mnu_uid=4716"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8179010"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-spacewalk",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 환호동",
+      "genre": "가볼만한곳",
+      "title": "포항 스페이스워크",
+      "address": "경북 포항시 북구 환호공원길 30 (환호동)",
+      "price": "무료 (신장 110cm 이하 이용 불가, 동시 150명 제한)",
+      "hours": "동절기(11~3월) 평일 10:00~17:00 · 주말 10:00~18:00 · 매월 첫째 월요일 휴무, 강우·강풍(8m/s 이상) 시 통제",
+      "parking": "공원 주차장(조형물까지 차량 진입 불가, 도보 5~12분)",
+      "summary": "333m 곡선 트랙. 걸으면서 영일만·제철소 야경 조망.",
+      "note": "동절기엔 17~18시에 닫아 조명 켜진 야간 트랙은 하절기나 주말 늦은 오후에.",
+      "url": "http://www.pohang.go.kr/dept/contents.do?mid=0603050000",
+      "links": [
+        {
+          "label": "포항시 운영안내",
+          "url": "http://www.pohang.go.kr/dept/contents.do?mid=0603050000"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/1440340624"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-homigot",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 호미곶면",
+      "genre": "가볼만한곳",
+      "title": "호미곶 해맞이광장",
+      "address": "경북 포항시 남구 호미곶면 해맞이로 136",
+      "price": "광장·등대박물관 무료 · 새천년기념관 성인 3,000(임시 휴관 공지 확인)",
+      "hours": "광장 24시간·연중무휴 · 국립등대박물관 09:00~18:00, 월요일 휴관",
+      "parking": "광장 옆 공영주차장(무료)",
+      "summary": "한반도 지형의 꼬리. 상생의 손·호미곶 등대·국립등대박물관이 도보권.",
+      "note": "새천년기념관은 2026년 중 임시 휴관 공지가 있었으니 포항시 공지 확인.",
+      "url": "http://place.map.kakao.com/8178254",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8178254"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-wolyeonggyo",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 상아동",
+      "genre": "가볼만한곳",
+      "title": "안동 월영교",
+      "address": "경북 안동시 석주로 203",
+      "price": "무료",
+      "hours": "상시 개방 · 연중무휴 (음악분수·미디어파사드는 3~11월)",
+      "parking": "월영교·박물관 주차장 251면, 24시간 무료",
+      "summary": "국내 최장 목조 인도교 387m, 다리 가운데 월영정. 일몰~24시 조명.",
+      "note": "겨울엔 16:40쯤 도착하면 밝을 때 건너고 돌아오며 점등을 봄.",
+      "url": "http://place.map.kakao.com/11624585",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/11624585"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-hahoe",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 풍천면",
+      "genre": "가볼만한곳",
+      "title": "안동 하회마을",
+      "address": "경북 안동시 풍천면 전서로 186-8",
+      "price": "어른 5,000 · 청소년 2,500 · 어린이 1,500 (단체 4,000·2,000·1,200) · 65세 이상 무료",
+      "hours": "동절기(10~3월) 09:00~17:00, 입장 마감 16:30 · 연중무휴",
+      "parking": "공용주차장 무료, 마을까지 셔틀 무료",
+      "summary": "유네스코 세계유산. 낙동강이 감싼 전통마을, 부용대·병산서원 연계.",
+      "note": "동절기 입장 마감이 16:30로 빨라 오후 일정 배치 주의. 겨울엔 1~1시간 30분이면 충분.",
+      "url": "http://www.hahoe.or.kr/",
+      "links": [
+        {
+          "label": "하회마을",
+          "url": "http://www.hahoe.or.kr/"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/7999373"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-mungyeong",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "문경 문경읍",
+      "genre": "가볼만한곳",
+      "title": "문경새재 도립공원",
+      "address": "경북 문경시 문경읍 새재로 932",
+      "price": "공원 무료 · 오픈세트장 어른 2,000·청소년 1,000·어린이 500",
+      "hours": "탐방로 상시 · 오픈세트장 11~2월 09:00~17:00, 옛길박물관 같은 시간",
+      "parking": "주차장 08:30~17:30 — '무료' 표기와 유료 요금표(승용 2,000)가 함께 있어 현장 확인",
+      "summary": "1~3관문 옛길 트레킹, 오픈세트장·옛길박물관. 겨울 눈길 산책.",
+      "note": "전동차는 눈·비에 멈춰 출발 전 확인. 1관문~오픈세트장 구간만 걸어도 좋음.",
+      "url": "https://www.gbmg.go.kr/tour/contents.do?mId=0101010100",
+      "links": [
+        {
+          "label": "문경시",
+          "url": "https://www.gbmg.go.kr/tour/contents.do?mId=0101010100"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/11373883"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-unmunsa",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "청도 운문면",
+      "genre": "가볼만한곳",
+      "title": "청도 운문사",
+      "address": "경북 청도군 운문면 운문사길 264",
+      "price": "무료",
+      "hours": "04:00~20:00 (사찰 안내) · 연중무휴",
+      "parking": "공영주차장 승용 2,000원",
+      "summary": "호거산 자락 천년 고찰, 비구니 승가대학. 솔바람길 산책.",
+      "note": "겨울 숲길은 해 지면 어두워지니 낮에 도착. 운문댐 진입로 풍경이 좋음.",
+      "url": "http://place.map.kakao.com/8031932",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/8031932"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-buseoksa",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "영주 부석면",
+      "genre": "가볼만한곳",
+      "title": "영주 부석사",
+      "address": "경북 영주시 부석면 부석사로 345",
+      "price": "무료 (2023.5.4~)",
+      "hours": "상시 개방 · 연중무휴 (법회·보존작업 시 일부 제한)",
+      "parking": "주차장 있음 — 승용 3,000원 안내와 무료 표기가 갈림",
+      "summary": "유네스코 세계유산. 무량수전과 소백산 능선, 은행나무길 800m.",
+      "note": "주차장에서 무량수전까지 오르막·계단이 이어져 관람·휴식 합쳐 1시간 30분~2시간.",
+      "url": "http://place.map.kakao.com/7909668",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/7909668"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-dukgu",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "울진 북면",
+      "genre": "가볼만한곳",
+      "title": "울진 덕구온천 스파월드",
+      "address": "경북 울진군 북면 덕구온천로 924",
+      "price": "대온천장 일반 11,000·소인 8,000 · 스파월드 비수기 26,000~32,000, 성수기(12월 중순~3월 초) 일반 38,000·소인 30,000",
+      "hours": "대온천장 06:00~22:00 · 스파월드 평일 10:00~19:00·주말 10:00~20:00 · 연중무휴",
+      "parking": "약 2,000대 무료",
+      "summary": "자연 용출 온천수로 알려진 온천. 계곡·불영사와 묶는 겨울 드라이브 코스.",
+      "note": "12월 중순~3월 초는 성수기 요금(38,000원) 적용. 목욕만 하려면 대온천장.",
+      "url": "http://www.dukgu.com",
+      "links": [
+        {
+          "label": "공식",
+          "url": "http://www.dukgu.com"
+        },
+        {
+          "label": "카카오맵",
+          "url": "http://place.map.kakao.com/310657506"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-museum-people",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "겨울체험",
+      "title": "[특별전시 연계] 달구벌 사람들",
+      "address": "국립대구박물관 · 대구 수성구",
+      "price": "무료 (회차당 40명, 1가족 4인)",
+      "hours": "2026.12.19~2027.02.27 격주 토·목 10:00~11:30 · 수업일 2주 전 10:00~전날 16:00 누리집 선착순",
+      "parking": "",
+      "summary": "초등학생 가족 대상 특별전시 연계 교육.",
+      "note": "접수는 누리집 선착순. 회차당 40명.",
+      "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001081",
+      "links": [
+        {
+          "label": "신청·안내",
+          "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001081"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-curator",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "겨울체험",
+      "title": "[특별전시 연계] 큐레이터와의 대화",
+      "address": "국립대구박물관 · 대구 수성구",
+      "price": "무료",
+      "hours": "2026.12.09, 12.23, 2027.01.03, 01.27, 02.17 14:00~15:00 · 당일 현장 선착순 30명",
+      "parking": "",
+      "summary": "큐레이터가 전시를 해설하는 대화 프로그램.",
+      "note": "예약 없이 당일 현장 선착순 30명.",
+      "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001080",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://daegu.museum.go.kr/prog/edu/kor/sub04_01/view.do?eduId=EDU_0000000000001080"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-tree",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구",
+      "genre": "겨울체험",
+      "title": "빛나는 트리와 함께하는 크리스마스",
+      "address": "대구향토역사관 · 대구 중구",
+      "price": "무료 (매일 50개)",
+      "hours": "2026.12.25~12.27 · 당일 1층 전시실 현장 선착순",
+      "parking": "",
+      "summary": "어린이 동반 가족 대상 크리스마스 체험.",
+      "note": "온라인 접수 없이 당일 현장 선착순(매일 50개).",
+      "url": "https://www.dg1news.com/news/articleView.html?idxno=25387",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.dg1news.com/news/articleView.html?idxno=25387"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-library",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "동구",
+      "genre": "겨울체험",
+      "title": "12월 독서문화행사 — 책장을 접어, 크리스마스를 펼치다",
+      "address": "대구광역시립동부도서관 · 대구 동구",
+      "price": "무료",
+      "hours": "2026.12.19(토) 13:00~14:30, 14:40~16:10 · 12.09~ 누리집 선착순",
+      "parking": "",
+      "summary": "초등 3~6학년 40명 대상 독서문화행사.",
+      "note": "12.09부터 누리집 선착순 접수.",
+      "url": "https://www.klej.kr/news/articleView.html?idxno=991",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.klej.kr/news/articleView.html?idxno=991"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-kansong",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "겨울체험",
+      "title": "2026 밤의 미술관: 기획자의 시선",
+      "address": "대구간송미술관 · 대구 수성구",
+      "price": "프로그램 무료 (전시 관람료 별도·30% 할인)",
+      "hours": "2026.12.23(수) 18:00~20:00 · 12.11~ 온라인 사전 신청(70명)",
+      "parking": "",
+      "summary": "기획자 시선으로 전시를 듣는 야간 프로그램.",
+      "note": "70명 사전 신청. 전시 관람료는 별도(30% 할인).",
+      "url": "https://www.trvlogue.com/ko/daegu-kansong-jeongseon-exhibition",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.trvlogue.com/ko/daegu-kansong-jeongseon-exhibition"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-dg-science",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "달성군",
+      "genre": "겨울체험",
+      "title": "윈터 미션 어드벤처 / 수험생 무료입장",
+      "address": "국립대구과학관 · 대구 달성군",
+      "price": "이벤트 무료 (수험생 동반 1인 무료입장)",
+      "hours": "2026.12월 겨울방학 기간(수험생 ~12.31) · 현장 선착순",
+      "parking": "",
+      "summary": "겨울방학 기간 과학관 이벤트. 수험생은 12.31까지 무료입장.",
+      "note": "현장 선착순. 상설전시 입장료는 별도.",
+      "url": "https://scicenter.or.kr/bbs/board.php?bo_table=member_news&page=9&wr_id=16453",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://scicenter.or.kr/bbs/board.php?bo_table=member_news&page=9&wr_id=16453"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gm-car",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미",
+      "genre": "겨울체험",
+      "title": "요리조리! 스마트 자동차",
+      "address": "구미어린이과학체험관 · 양포도서관 · 구미",
+      "price": "무료 (회당 20명)",
+      "hours": "2026.12월 매주 토·일 14:30, 16:30 · 당일 13:30~ 양포도서관 3층 현장 접수",
+      "parking": "",
+      "summary": "유아~초등 가족 대상 스마트 자동차 만들기.",
+      "note": "당일 현장 접수 20명. 13:30부터.",
+      "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=1&idx=845031&mid=0401020000",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=1&idx=845031&mid=0401020000"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gm-santa",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미",
+      "genre": "겨울체험",
+      "title": "산타가 된 과학관",
+      "address": "구미과학관 · 구미",
+      "price": "체험 무료 (입장료 별도)",
+      "hours": "2026.12.01~12.31 10:00~18:00 · 토·일·12/25 14:00~17:00 키링·키트 체험",
+      "parking": "",
+      "summary": "12월 한 달 크리스마스 체험. 주말·크리스마스에는 오후에 키링·키트 체험.",
+      "note": "체험은 무료지만 과학관 입장료는 별도.",
+      "url": "https://www.gumi.go.kr/well/bbs/view.do?bbsSn=2201&key=2505131356765",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gumi.go.kr/well/bbs/view.do?bbsSn=2201&key=2505131356765"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gm-picturebook",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 인동",
+      "genre": "겨울체험",
+      "title": "몽글몽글 그림책 콘서트",
+      "address": "구미시립인동도서관 · 송정나래 작은도서관 · 구미",
+      "price": "무료",
+      "hours": "2026.12.19(토) 인동 14:00 / 송정나래 17:30 · 구미시립도서관 누리집 선착순",
+      "parking": "",
+      "summary": "어린이 동반 가족 대상 그림책 콘서트.",
+      "note": "도서관 누리집 선착순. 두 곳 중 한 곳 선택.",
+      "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=211&idx=844954&mid=0504020000",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gumi.go.kr/portal/board/post/view.do?bcIdx=211&idx=844954&mid=0504020000"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gm-workshop",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미",
+      "genre": "겨울체험",
+      "title": "뚝딱뚝딱 크리스마스 겨울 공방 / 2027 겨울방학특강",
+      "address": "구미도서관 · 구미",
+      "price": "무료",
+      "hours": "공방 12.19(접수 ~12.15) · 겨울방학특강 2027.01.06 10:00 접수",
+      "parking": "",
+      "summary": "6세~초3 가족 15팀 겨울 공방과 2027 겨울방학특강.",
+      "note": "공방 접수는 12.15까지. 특강은 2027.01.06 10:00 접수 시작.",
+      "url": "https://www.gbelib.kr/gm/board/view.do?menu_idx=58&manage_idx=132&board_idx=294416",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gbelib.kr/gm/board/view.do?menu_idx=58&manage_idx=132&board_idx=294416"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-seorabeol",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주",
+      "genre": "겨울체험",
+      "title": "서라벌 워크스루 시범운영",
+      "address": "국가유산청 · 신라고분정보센터 · 경주",
+      "price": "무료",
+      "hours": "2026.12.08~12.24 13:00~18:00 · 〈용의 시야〉 네이버 예약, 〈디스커버리〉 현장",
+      "parking": "",
+      "summary": "만 8세 이상. 신라 고분을 실감형으로 체험.",
+      "note": "〈용의 시야〉는 네이버 예약, 〈디스커버리〉는 현장 무료.",
+      "url": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17295&brdType=R&recordCnt=10&searchField=&searchText=&thisPage=1",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17295&brdType=R&recordCnt=10&searchField=&searchText=&thisPage=1"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-gyeongju-museum",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주",
+      "genre": "겨울체험",
+      "title": "상설전시 정규 무료 해설 & 어린이박물관",
+      "address": "국립경주박물관 · 경주",
+      "price": "무료 (회당 30명)",
+      "hours": "상시 10:00·11:00·13:00·14:00·15:00 · 12/14 휴실, 12/25~27 미운영 · 현장 선착순",
+      "parking": "",
+      "summary": "누구나 참여하는 상설전시 해설과 어린이박물관.",
+      "note": "12/14 휴실, 12/25~27 미운영.",
+      "url": "https://gyeongju.museum.go.kr/_prog/bbs/?GotoPage=1&code=0701&menu_dvs_cd=0701&mode=V&no=5571&site_dvs_cd=kor",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://gyeongju.museum.go.kr/_prog/bbs/?GotoPage=1&code=0701&menu_dvs_cd=0701&mode=V&no=5571&site_dvs_cd=kor"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-poma",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항",
+      "genre": "겨울체험",
+      "title": "2026 POMA 아카데미 & 스틸아트 기획전 《RE: Figure》",
+      "address": "포항시립미술관 · 포항",
+      "price": "무료",
+      "hours": "아카데미 12.12(토) 14:00~16:00 · 기획전 ~2027.01.03(월 휴관)",
+      "parking": "",
+      "summary": "전 연령 대상 아카데미와 스틸아트 기획전.",
+      "note": "미술관은 월요일 휴관.",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090930",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090930"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-reading",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동·예천 도청신도시",
+      "genre": "겨울체험",
+      "title": "2027년 겨울방학 독서교실",
+      "address": "경북도서관 · 안동·예천 도청신도시",
+      "price": "수강료 무료 (일부 재료비 별도)",
+      "hours": "2027.01.12~01.22 · 12.03~12.14 18:00 누리집 온라인 선착순(72명)",
+      "parking": "",
+      "summary": "초1~중학생 대상 겨울방학 독서교실.",
+      "note": "12.14 18:00까지 온라인 선착순 72명.",
+      "url": "https://www.gb.go.kr/lib/board/detail.tc?boardName=NOTICE&boardNo=3887&mn=2376&mngNo=384&pageIndex=1&pageSeq=1613&viewType=sub",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gb.go.kr/lib/board/detail.tc?boardName=NOTICE&boardNo=3887&mn=2376&mngNo=384&pageIndex=1&pageSeq=1613&viewType=sub"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-aqua",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "상주",
+      "genre": "겨울체험",
+      "title": "아쿠아키즈 어린이 체험교실",
+      "address": "경상북도 내수면관상어비즈니스센터 · 상주",
+      "price": "무료",
+      "hours": "2026.12.28~12.31 · 접수 12.14 10:00~12.16 18:00 선착순",
+      "parking": "",
+      "summary": "도내 초등 100명 대상 물고기·수생생물 체험.",
+      "note": "접수 12.14 10:00~12.16 18:00 선착순.",
+      "url": "https://www.gb.go.kr/gbaqua",
+      "links": [
+        {
+          "label": "안내",
+          "url": "https://www.gb.go.kr/gbaqua"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-wi-gb-andong-lib",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 풍산",
+      "genre": "겨울체험",
+      "title": "안동도서관 풍산분관 송년문화행사",
+      "address": "안동도서관 풍산분관 · 안동",
+      "price": "무료",
+      "hours": "2026.12.13~12.24 · 문의 054-858-7613",
+      "parking": "",
+      "summary": "어린이·가족 대상 송년문화행사.",
+      "note": "세부 일정은 안동도서관 풍산분관 문의(054-858-7613).",
+      "url": "",
+      "links": [],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
       "reward": "",
       "proof": ""
     }

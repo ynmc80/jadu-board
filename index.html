@@ -116,7 +116,7 @@
   }
   .switch{
     display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-template-columns:repeat(4,minmax(0,1fr));
     gap:4px;
     max-width:900px;
     margin:0 auto;
@@ -175,18 +175,23 @@
   }
   [hidden]{display:none !important}
 
+  @media (max-width:599px){
+    /* 390px 모바일에서는 4개 탭을 2×2로 나눠 이름이 잘리지 않게 한다 */
+    .switch{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:4px}
+    .seg{font-size:13.5px;min-height:40px;padding:0 8px}
+  }
   @media (max-width:399px){
-    .seg{font-size:12px;gap:5px;padding:0 6px}
-    .seg .em{font-size:13px}
+    .seg{font-size:12.5px;gap:5px;padding:0 6px}
+    .seg .em{font-size:14px}
   }
   @media (max-width:359px){
     header{padding-left:10px;padding-right:10px}
-    .seg{font-size:11px;gap:4px;padding:0 4px}
+    .seg{font-size:11.5px;gap:4px;padding:0 4px}
     .seg .em{font-size:12px}
   }
   @media (min-width:760px){
     header{padding-left:24px;padding-right:24px}
-    .seg{min-height:42px;font-size:13px}
+    .seg{min-height:42px;font-size:13.5px}
     .title b{font-size:14.5px}
   }
 </style>
@@ -204,14 +209,18 @@
       <button class="seg" type="button" role="tab" id="tab-culture" data-view="culture" aria-selected="false" aria-controls="view-culture">
         <span class="em" aria-hidden="true">🎭</span>공연·전시
       </button>
+      <button class="seg" type="button" role="tab" id="tab-places" data-view="places" aria-selected="false" aria-controls="view-places">
+        <span class="em" aria-hidden="true">🍽️</span>맛집·나들이
+      </button>
     </div>
   </header>
 
   <main>
     <iframe id="view-contest" src="contest.html" title="공모전·이벤트 현황판"></iframe>
     <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 수익 장부" hidden></iframe>
-    <!-- 캐시된 옛 화면이 뜨지 않도록 culture.html은 탭을 열 때 ?v=타임스탬프로 새로 받는다 -->
+    <!-- 캐시된 옛 화면이 뜨지 않도록 culture.html·places.html은 탭을 열 때 ?v=타임스탬프로 새로 받는다 -->
     <iframe id="view-culture" data-src="culture.html" title="공연·전시 현황판" hidden></iframe>
+    <iframe id="view-places" data-src="places.html" title="맛집·나들이 현황판" hidden></iframe>
   </main>
 </div>
 
@@ -224,12 +233,14 @@
   var views = {
     contest: document.getElementById('view-contest'),
     ssalmeok: document.getElementById('view-ssalmeok'),
-    culture: document.getElementById('view-culture')
+    culture: document.getElementById('view-culture'),
+    places: document.getElementById('view-places')
   };
   var titles = {
     contest: '통합 현황판 · 공모전·이벤트',
     ssalmeok: '통합 현황판 · 쌀먹 수익',
-    culture: '통합 현황판 · 공연·전시'
+    culture: '통합 현황판 · 공연·전시',
+    places: '통합 현황판 · 맛집·나들이'
   };
 
   function todayText() {
