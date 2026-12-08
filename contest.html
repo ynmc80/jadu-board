@@ -477,6 +477,8 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     if (compact.indexOf('체험') >= 0 || compact.indexOf('서평') >= 0) return CATS[3];
     return text || '기타';
   }
+  /* 공연·전시 항목은 culture.html 화면에서 보여준다 (공모전 통계·탭에는 넣지 않는다) */
+  function skipEntry(entry){ return entry.category !== '공연·전시'; }
   function pick(raw, keys){
     for (var i = 0; i < keys.length; i++) {
       var v = raw[keys[i]];
@@ -886,7 +888,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   function applyPayload(payload){
     if (!payload || typeof payload !== 'object') return false;
     var raw = Array.isArray(payload.entries) ? payload.entries : [];
-    var next = raw.map(normalizeEntry);
+    var next = raw.map(normalizeEntry).filter(skipEntry);
     var changed = JSON.stringify(next) !== JSON.stringify(state.entries);
     state.entries = next;
     state.today = todayKST();
@@ -913,7 +915,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     var banner = !options || options.banner !== false;
     return fetchEntries()
       .then(function(data){
-        var incoming = data.entries.map(normalizeEntry);
+        var incoming = data.entries.map(normalizeEntry).filter(skipEntry);
         var changed = JSON.stringify(incoming) !== JSON.stringify(state.entries);
         if (!changed) {
           state.source = { state: 'ok', path: 'data/entries.json', count: incoming.length };

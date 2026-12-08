@@ -116,7 +116,7 @@
   }
   .switch{
     display:grid;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:repeat(3,minmax(0,1fr));
     gap:4px;
     max-width:900px;
     margin:0 auto;
@@ -175,10 +175,14 @@
   }
   [hidden]{display:none !important}
 
+  @media (max-width:399px){
+    .seg{font-size:12px;gap:5px;padding:0 6px}
+    .seg .em{font-size:13px}
+  }
   @media (max-width:359px){
     header{padding-left:10px;padding-right:10px}
-    .seg{font-size:11.5px;gap:5px}
-    .seg .em{font-size:13px}
+    .seg{font-size:11px;gap:4px;padding:0 4px}
+    .seg .em{font-size:12px}
   }
   @media (min-width:760px){
     header{padding-left:24px;padding-right:24px}
@@ -197,12 +201,16 @@
       <button class="seg" type="button" role="tab" id="tab-ssalmeok" data-view="ssalmeok" aria-selected="false" aria-controls="view-ssalmeok">
         <span class="em" aria-hidden="true">💰</span>쌀먹 수익
       </button>
+      <button class="seg" type="button" role="tab" id="tab-culture" data-view="culture" aria-selected="false" aria-controls="view-culture">
+        <span class="em" aria-hidden="true">🎭</span>공연·전시
+      </button>
     </div>
   </header>
 
   <main>
     <iframe id="view-contest" src="contest.html" title="공모전·이벤트 현황판"></iframe>
     <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 수익 장부" hidden></iframe>
+    <iframe id="view-culture" src="culture.html" title="공연·전시 현황판" hidden></iframe>
   </main>
 </div>
 
@@ -214,11 +222,13 @@
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.seg'));
   var views = {
     contest: document.getElementById('view-contest'),
-    ssalmeok: document.getElementById('view-ssalmeok')
+    ssalmeok: document.getElementById('view-ssalmeok'),
+    culture: document.getElementById('view-culture')
   };
   var titles = {
     contest: '통합 현황판 · 공모전·이벤트',
-    ssalmeok: '통합 현황판 · 쌀먹 수익'
+    ssalmeok: '통합 현황판 · 쌀먹 수익',
+    culture: '통합 현황판 · 공연·전시'
   };
 
   function todayText() {
