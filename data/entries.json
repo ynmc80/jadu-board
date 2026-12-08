@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:20:00+09:00",
+  "updated": "2026-12-09T02:40:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -2311,11 +2311,11 @@
       "period": "2026-11-03 ~ 2027-02-14",
       "start": "2026-11-03",
       "end": "2027-02-14",
-      "time": "관람시간 미표기",
-      "price": "관람료 미확인 (미술관 확인)",
+      "time": "10:00~18:00 (입장 17:00)",
+      "price": "일반전 성인 1,000 · 수요일 무료 (특별전 별도)",
       "organizer": "대구미술관",
       "url": "https://daeguartmuseum.or.kr/index.do?menu_id=00000729",
-      "summary": "이인성미술상 수상자전.",
+      "summary": "이인성미술상 수상자전. 매주 수요일(문화가 있는 날)은 일반전 무료, 월·1/1 휴관.",
       "deadline": "2027-02-14",
       "announce_date": "",
       "applied_at": "",
@@ -2334,11 +2334,11 @@
       "period": "2026-11-17 ~ 2027-03-14",
       "start": "2026-11-17",
       "end": "2027-03-14",
-      "time": "관람시간 미표기",
-      "price": "관람료 미확인 (미술관 확인)",
+      "time": "10:00~18:00 (입장 17:00)",
+      "price": "특별전 성인 10,000 · 수요일 50%(5,000원), 일반전 포함",
       "organizer": "대구미술관",
       "url": "https://daeguartmuseum.or.kr/index.do?menu_id=00000729",
-      "summary": "라M 소장품 중심 근현대 초상전.",
+      "summary": "라M 소장품 중심 근현대 초상전. 수요일(문화가 있는 날)은 특별전 50%로 일반전까지 관람, 월·1/1 휴관.",
       "deadline": "2027-03-14",
       "announce_date": "",
       "applied_at": "",
@@ -6307,6 +6307,473 @@
         {
           "label": "인스타",
           "url": "https://instagram.com/margauxplain_river"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-pastabera",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 봉곡동",
+      "genre": "맛집",
+      "title": "파스타베라",
+      "address": "경북 구미시 봉곡로18길 17-6 101호",
+      "price": "아마트리치아나 19,000 · 봉골레 20,000 · 살치살 스테이크 38,000",
+      "hours": "11:30–22:00 (브레이크 15:00–17:30, LO 21:00) · 화·수 휴무",
+      "parking": "전용 없음 · 골목 주차 또는 명지공원 인근 공영(도보 2분, 33면 무료)",
+      "summary": "주택가 골목 10석 남짓, 셰프가 혼자 차리는 예약제 정통 이탈리안.",
+      "note": "예약제라 방문 전 예약 권장. 와인 콜키지 여부는 예약할 때 확인. 화·수 휴무라 그 요일 일정에는 넣지 않기.",
+      "url": "https://place.map.kakao.com/1284959587",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1284959587"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-osteriadani",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 원평동",
+      "genre": "맛집",
+      "title": "오스테리아다니",
+      "address": "경북 구미시 금오산로 134 1층",
+      "price": "알리오올리오 17,000 · 까르보나라 18,000 · 한우 라구 파스타 20,000",
+      "hours": "화–금 10:30–21:20 · 토·일 11:30–21:30 (브레이크 없음) · 월 휴무",
+      "parking": "가게 앞 무료",
+      "summary": "매일 반죽해 뽑는 생면 파스타가 주력인 작은 오스테리아. 콜키지 무료.",
+      "note": "개업한 지 얼마 안 된 매장이라 방문 전 영업 여부 확인 권장. 와인 지참 시 콜키지 무료, 반려동물 동반 가능.",
+      "url": "https://place.map.kakao.com/1183084135",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1183084135"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-illarecolo",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 원평동",
+      "genre": "맛집",
+      "title": "일라레콜로로",
+      "address": "경북 구미시 금오산로18길 3 1층",
+      "price": "일라레피자A 22,000 · 킹짱 오징어파스타 19,500 · 부라타 에 하몽 29,500",
+      "hours": "11:30–20:00 (브레이크 15:00–17:00, LO 19:30) · 화 휴무",
+      "parking": "가게 앞 2~3대(협소) · 대중교통 권장",
+      "summary": "참나무 장작 450도 화덕에서 굽는 나폴리 스타일 피자와 파스타.",
+      "note": "카카오맵은 휴무 표기가 비어 있고 네이버·다이닝코드는 화요일 휴무로 안내 — 방문 전 확인. 도우 소진 시 조기 마감, 일행 동시 입장 요청.",
+      "url": "https://place.map.kakao.com/1067592393",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1067592393"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-porine",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "구미 인동",
+      "genre": "맛집",
+      "title": "폴이네키친",
+      "address": "경북 구미시 인동중앙로5길 28-5 1층 106~107호 (탑프라자)",
+      "price": "오징어 먹물파스타 24,000 · 씨푸드 토마토 아라비아따 23,000 · 립아이 스테이크(400g) 65,000",
+      "hours": "11:30–21:00 (평일 브레이크 15:00–17:00 / 주말 15:00–16:30, LO 20:00) · 연중무휴",
+      "parking": "건물 뒤편 무료",
+      "summary": "오픈 키친에서 코스처럼 차려내는 정찬형 이탈리안. 단체석 있어 모임 자리로도 무리 없음.",
+      "note": "가격대가 있는 대신 양과 플레이팅이 정찬식. 저녁·주말은 예약 권장. 가게 인스타그램에 휴무·예약 공지가 올라옴.",
+      "url": "https://place.map.kakao.com/981378349",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/981378349"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gm-pastavanita",
+      "category": "맛집·나들이",
+      "region": "구미·칠곡·김천",
+      "area": "김천 율곡동",
+      "genre": "맛집",
+      "title": "파스타바니타 김천율곡점",
+      "address": "경북 김천시 혁신4로 9 2층 (세원스퀘어)",
+      "price": "알리오올리오 14,000 · 봉골레 15,000 · 해물듬뿍 로제 17,000 · 안심 스테이크 35,000",
+      "hours": "화–일 11:30–21:00 (브레이크 15:00–16:30, LO 20:00) · 월 휴무",
+      "parking": "전용 없음 · 맞은편 율곡동 행정복지센터 주차장(주말 편리)",
+      "summary": "부산에서 10년 넘게 운영한 파스타집의 김천점. 넓은 매장과 프라이빗룸.",
+      "note": "채식 메뉴·샐러드 별도, 단체·예약·포장 가능. 점심 12시 전후는 대기 가능.",
+      "url": "https://place.map.kakao.com/1734964381",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1734964381"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-nosecondo",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 대안동",
+      "genre": "맛집",
+      "title": "노세콘도",
+      "address": "대구 중구 서성로16길 78 BRICK 2층",
+      "price": "크림 파빠르델레 21,000 · 링귀니 21,000 · 라자냐 19,000 · 한우 카르파치오 18,500",
+      "hours": "수–일 12:00–22:00 (브레이크 16:00–17:30, LO 14:30·20:30) · 월·화 휴무",
+      "parking": "전용 없음 · 건물 앞 유료주차장",
+      "summary": "핸드메이드 생면 파스타와 내추럴 와인에 집중한 32석 레스토랑. 기념일·소규모 모임에 적합.",
+      "note": "생면이라 조리 시간이 짧고 간이 센 편. 전 메뉴 포장·예약 가능. 월·화 휴무.",
+      "url": "https://place.map.kakao.com/214151053",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/214151053"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-pietra",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 남성로",
+      "genre": "맛집",
+      "title": "삐에뜨라",
+      "address": "대구 중구 약령길 45 1층",
+      "price": "뇨끼 23,000 · 스콜리오 파스타 24,000 · 라자냐 25,000 · 안심 스테이크 58,000",
+      "hours": "화–일 11:30–21:00 (브레이크 15:00–17:00, LO 20:00) · 월 휴무",
+      "parking": "없음 · 인근 유료주차장",
+      "summary": "약전골목에서 10년 넘게 자리한 정통 이탈리안. 감자 뇨끼와 라자냐가 대표.",
+      "note": "코스는 하루 전 예약 필수. 36석 + 14명 단체룸 1개. 반월당역 18번 출구 도보 6분.",
+      "url": "https://place.map.kakao.com/21087961",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/21087961"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-dana",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "중구 동성로",
+      "genre": "맛집",
+      "title": "다나 동성로본점",
+      "address": "대구 중구 동성로2길 12-24 2층",
+      "price": "시그니처세트 28,000 · 부채살 스테이크 25,000 · 하프앤하프 피자 18,000",
+      "hours": "매일 11:30–22:00 (브레이크 15:30–17:00, LO 21:00) · 연중무휴",
+      "parking": "전용 없음 · 메트로 지하주차장·228공원 공영(도보 5분)",
+      "summary": "통유리 복층 레스토랑. 베이크드리조또와 부채살 수비드 스테이크가 시그니처.",
+      "note": "네이버 예약 가능. 15:30 이전 입장하면 브레이크와 겹쳐도 식사 가능. 대기 시 입구 태블릿으로 순번 등록.",
+      "url": "https://place.map.kakao.com/643775116",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/643775116"
+        },
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/restaurant/881085182/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-gione",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "남구 대명동",
+      "genre": "맛집",
+      "title": "지오네키친",
+      "address": "대구 남구 현충로 21",
+      "price": "지오네 알리오올리오 14,900 · 아마트리치아나 15,900 · 채끝 스테이크 48,900",
+      "hours": "11:30–21:40 (브레이크 15:30–17:00, LO 14:30·20:40) · 월 휴무",
+      "parking": "가게 앞 + 지하 전용 10대 (혼잡 시 발렛)",
+      "summary": "2017년 대구 최초 AVPN 인증 나폴리 화덕피자. 파스타·리조또·스테이크를 함께 냄.",
+      "note": "테라스·단체석 있음. 주말 저녁 예약 권장. 앞산 산책 후 들르기 좋은 위치.",
+      "url": "https://place.map.kakao.com/496242307",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/496242307"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-dg-sicilia",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구 범어동",
+      "genre": "맛집",
+      "title": "시칠리아 파스타바",
+      "address": "대구 수성구 동원로1길 35 1층",
+      "price": "오늘의 라비올리 26,000 · 제철생선 크루도 29,000 · 단새우 크루도 24,000",
+      "hours": "12:00–22:00 (브레이크 15:00–17:00, LO 20:30) · 정기휴무 없음(임시휴무 공지 확인)",
+      "parking": "건물 지하 몇 칸(협소) · 골목·공영주차장, 대중교통 권장",
+      "summary": "5년 연속 블루리본 생면 파스타바. 남부 이탈리아 스타일 파스타와 크루도.",
+      "note": "워크인은 웨이팅이 기본 — 네이버·캐치테이블 예약 필수. 짜다는 후기가 있어 저염을 원하면 주문 시 요청.",
+      "url": "https://place.map.kakao.com/2121459426",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/2121459426"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-hwangri",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 사정동",
+      "genre": "맛집",
+      "title": "황리화덕가",
+      "address": "경북 경주시 사정로50번길 12",
+      "price": "시그니처 콰트로포르마지피자 25,000 · 그릴드 쉬림프피자 27,000 · 큐브치즈샐러드 13,000",
+      "hours": "매일 11:00–21:00 (평일 브레이크 15:00–17:00 / 주말 16:00–17:00, LO 20:30) · 연중무휴",
+      "parking": "가게 앞·골목 무료 · 주말엔 황남생활문화센터 공영 권장",
+      "summary": "한옥 마당에서 굽는 참나무 화덕 나폴리 피자. 마당·프라이빗룸 있음.",
+      "note": "네이버 예약 가능. 황리단길 메인거리에서 한 블록 들어가 있어 대기 부담이 덜함.",
+      "url": "https://place.map.kakao.com/658428",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/658428"
+        },
+        {
+          "label": "네이버",
+          "url": "https://m.place.naver.com/restaurant/1531464136/home"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-maisondemoon",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주 황남동",
+      "genre": "맛집",
+      "title": "메종드문",
+      "address": "경북 경주시 포석로1068번길 20 1층",
+      "price": "해산물 토마토파스타 18,000 · 스테이크 크림리조또 18,000 · 랍스타 오일파스타 25,000",
+      "hours": "11:30–20:30 (브레이크 15:30–17:00, LO 20:00) · 수 휴무(비정기 휴무 있음)",
+      "parking": "전용 없음 · 황남생활문화센터 공영(도보 2분)·쪽샘 공영",
+      "summary": "골목 끝 한옥을 고친 이탈리안. 호텔에서 23년 일한 셰프가 조리하는 파스타·리조또.",
+      "note": "네이버 예약 권장(주말·연휴는 대기가 김). 매운맛 선택 가능. 수요일 휴무라 수요일 일정에는 넣지 않기.",
+      "url": "https://place.map.kakao.com/2101796009",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/2101796009"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-arcano",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "포항 영일대",
+      "genre": "맛집",
+      "title": "알카노",
+      "address": "경북 포항시 북구 삼호로 324-10 1층",
+      "price": "알카노 시그니처 18,000 · 새우 관자 로제 리조또 16,000 · 한우 안심 스테이크 48,000",
+      "hours": "매일 11:30–21:00 (브레이크 15:00–17:00, LO 14:30·20:00) · 연중무휴",
+      "parking": "무료",
+      "summary": "영일대 해변·환호공원 산책 후 들르기 좋은 예약제 이탈리안.",
+      "note": "카카오맵 온라인 예약 가능. 프라이빗룸·채식 메뉴 있고 케이크 반입됨. 공간이 작아 주말 저녁은 예약이 안전.",
+      "url": "https://place.map.kakao.com/930249207",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/930249207"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-gb-binceiro",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "안동 정하동",
+      "genre": "맛집",
+      "title": "빈체로 안동점",
+      "address": "경북 안동시 충효로 4465 2층",
+      "price": "뽀모도로 9,000 · 아마트리치아나 12,500 · 볼로네제 12,800 · 볼로네제 그라탕 14,500",
+      "hours": "화–일 11:00–21:00 (브레이크 15:00–17:00) · 월 휴무",
+      "parking": "건물 1층 전용 + 뒤편·정하동 공영 무료",
+      "summary": "로마식 클래식 파스타를 1만원 안팎에 내는 넓은 매장. 주차가 편해 가족 외식에 적합.",
+      "note": "가성비가 좋아 점심 손님이 많음. 겨울 한정 뚝배기 파스타(페쉐) 후기가 좋고 배달도 운영.",
+      "url": "https://place.map.kakao.com/1850789659",
+      "links": [
+        {
+          "label": "카카오맵",
+          "url": "https://place.map.kakao.com/1850789659"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-daegu-museum",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "가볼만한곳",
+      "title": "대구미술관",
+      "address": "대구 수성구 미술관로 40",
+      "price": "일반전 성인 1,000 · 특별전 10,000 (매주 수요일 일반전 무료·특별전 50%) · 65세 이상·영유아 무료",
+      "hours": "10:00~18:00 (입장 17:00) · 월·1/1 휴관(월이 공휴일이면 다음 평일)",
+      "parking": "외환들공영주차장 643면 무료",
+      "summary": "수성알파시티 옆 미술관. 겨울 특별전 《피카소에서 키키 스미스까지》가 2027.3.14까지 이어짐.",
+      "note": "수요일은 문화가 있는 날 — 일반전 무료, 특별전 50%(5,000원)로 전관 관람. 2호선 수성알파시티역 5번 출구에서 무료 순환버스(편도 10분).",
+      "url": "https://www.daeguartmuseum.or.kr/index.do?menu_id=00000743",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://www.daeguartmuseum.or.kr/index.do?menu_id=00000743"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-daegu-museum-national",
+      "category": "맛집·나들이",
+      "region": "대구",
+      "area": "수성구",
+      "genre": "가볼만한곳",
+      "title": "국립대구박물관",
+      "address": "대구 수성구 청호로 321",
+      "price": "무료 (상설·기획전시, 전시해설)",
+      "hours": "09:00~18:00 (입장 17:30) · 월·1/1·설·추석 휴관",
+      "parking": "관람시간 내 무료(자리 부족, 대중교통 권장)",
+      "summary": "상설·기획전시와 전시해설까지 모두 무료. 겨울에 부담 없이 들르는 실내 관람 코스.",
+      "note": "전시해설 10·11·13·14·15·16시(약 40분, 회당 30명 내외). 월요일과 1월 1일은 휴관.",
+      "url": "https://daegu.museum.go.kr/kor/sub01_01.do",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://daegu.museum.go.kr/kor/sub01_01.do"
+        }
+      ],
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "영업 중",
+      "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "plc-sp-gyeongju-museum",
+      "category": "맛집·나들이",
+      "region": "경북",
+      "area": "경주",
+      "genre": "가볼만한곳",
+      "title": "국립경주박물관",
+      "address": "경북 경주시 일정로 186",
+      "price": "무료 (상설·특별전시)",
+      "hours": "10:00~18:00 (입장 17:30) · 1/1·설·추석 휴관 · 12/14(월) 정기휴실",
+      "parking": "주차장 있음",
+      "summary": "경주 대표 무료 박물관. 월요일에도 열려 황리단길·보문단지와 묶기 좋음.",
+      "note": "야간 연장개관(20:00)은 3~10월 토요일만이라 겨울엔 없음. 12/14(월)은 전시관만 휴실하고 야외 정원은 정상 운영.",
+      "url": "https://gyeongju.museum.go.kr/kor/html/sub01/0101.html",
+      "links": [
+        {
+          "label": "공식",
+          "url": "https://gyeongju.museum.go.kr/kor/html/sub01/0101.html"
         }
       ],
       "deadline": "",

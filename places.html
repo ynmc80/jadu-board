@@ -10,7 +10,7 @@
 <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="0">
-<meta name="jadu-build" content="20261209-2">
+<meta name="jadu-build" content="20261209-3">
 <title>맛집·나들이 현황판</title>
 <link rel="icon" href="data:,">
 <style>
@@ -45,6 +45,9 @@
   --bakery:#8E5B1E;
   --bakery-soft:#FAF0DF;
   --bakery-ink:#6B4212;
+  --winter:#2F6F9E;
+  --winter-soft:#E6F0F7;
+  --winter-ink:#245B82;
   --shadow:0 1px 2px rgba(15,27,45,.05), 0 12px 28px -20px rgba(15,27,45,.5);
   --shadow-card:0 1px 2px rgba(15,27,45,.06), 0 8px 20px -18px rgba(15,27,45,.35);
   --mono:'Pretendard','Noto Sans KR',-apple-system,BlinkMacSystemFont,sans-serif;
@@ -81,6 +84,9 @@
     --bakery:#E6BE8A;
     --bakery-soft:#2B2114;
     --bakery-ink:#F2CD9D;
+    --winter:#7FB6D9;
+    --winter-soft:#12242F;
+    --winter-ink:#A8D3EA;
     --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 28px -20px rgba(0,0,0,.8);
     --shadow-card:0 1px 2px rgba(0,0,0,.45);
   }
@@ -247,7 +253,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <div class="masthead">
     <span class="eyebrow"><span class="dot"></span><span id="todayLine">오늘 기준</span></span>
     <h1>맛집·나들이</h1>
-    <p class="h1sub">구미·대구·경북 105곳 · 카페 65곳 중 베이커리 카페 49곳</p>
+    <p class="h1sub">구미·대구·경북 122곳 · 맛집 30곳 · 카페 65곳 중 베이커리 카페 49곳</p>
   </div>
 
   <div class="board">
@@ -264,6 +270,23 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     <div class="chiprow" id="regionChips" aria-label="지역"></div>
     <div class="chiprow" id="typeChips" aria-label="유형"></div>
   </div>
+
+  <details class="snsp" id="winterPanel">
+    <summary>❄️ 겨울방학 무료·할인 관람 혜택<span class="cnt">7건</span></summary>
+    <div class="snsbody">
+      <div class="snsgroup">
+        <h4>박물관·미술관·문화 할인 (성인·청소년)</h4>
+        <div class="snsrow"><div><div class="nm">문화가 있는 날 <em>매주 수요일</em></div><div class="ds">전국 국·공립 박물관·미술관·문화시설 무료·할인·연장개방, 공공도서관 도서 두 배 대출. 영화관은 매월 둘째·마지막 수요일 17~21시에 시작하는 일반관 회차가 성인 10,000·청소년 8,000원(정가 15,000원) — 12/9·12/30, 1/13·1/27.</div></div><div class="go"><a href="https://www.culture.go.kr/local/wday/cltrDay.do" target="_blank" rel="noopener">안내 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구미술관 <em>수요일 무료·할인</em></div><div class="ds">매주 수요일 일반전 무료, 특별전 50%(10,000→5,000원, 일반전 포함 전관). 10:00~18:00(입장 17:00), 월·1/1 휴관. 특별전 《피카소에서 키키 스미스까지》 2026.11.17~2027.3.14.</div></div><div class="go"><a href="https://www.daeguartmuseum.or.kr/index.do?menu_id=00000743" target="_blank" rel="noopener">공식 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">국립대구박물관 <em>상시 무료</em></div><div class="ds">상설·기획전시와 전시해설 모두 무료. 09:00~18:00(입장 17:30), 월·1/1·설·추석 휴관. 주차는 무료지만 자리가 적어 대중교통 권장.</div></div><div class="go"><a href="https://daegu.museum.go.kr/kor/sub01_01.do" target="_blank" rel="noopener">공식 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">국립대구과학관 <em>특별전 무료</em></div><div class="ds">겨울 특별전 3건 무료(「드라이빙 더 퓨처」 ~2027.1.10, 「생존의 기술」·「미래를 보는 창」 ~2027.3.1). 상설전시 대인 3,000·소인 2,000, 65세 이상·영유아 무료. 화~일 09:30~17:30(매표 16:30), 월·1/1 휴관.</div></div><div class="go"><a href="https://old.dnsm.or.kr/tourGuide/tourGuide.do" target="_blank" rel="noopener">공식 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">국립경주박물관 <em>상시 무료</em></div><div class="ds">상설·특별전시 무료, 10:00~18:00(입장 17:30). 1/1·설·추석만 휴관하고 월요일은 개관 — 12/14(월)만 전시관 정기휴실, 야외 정원은 정상.</div></div><div class="go"><a href="https://gyeongju.museum.go.kr/kor/html/sub01/0101.html" target="_blank" rel="noopener">공식 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">대구수목원 <em>입장·주차 무료</em></div><div class="ds">09:00~18:00(1~4월·9~12월), 온실 10:00~16:00. 월요일은 온실·전시관 관람 제한(야외 정원은 정상).</div></div><div class="go"><a href="https://www.daegu.go.kr/cts/index.do?menu_id=00000952" target="_blank" rel="noopener">공식 ↗</a></div></div>
+        <div class="snsrow"><div><div class="nm">새마을운동테마공원 <em>구미 · 무료</em></div><div class="ds">입장료 무료. 전시관 09:00~18:00, 야외공원 24시간. 월·1/1·설·추석 휴관(월이 공휴일이면 화).</div></div><div class="go"><a href="https://gb.go.kr/Main/saemaul" target="_blank" rel="noopener">공식 ↗</a></div></div>
+      </div>
+      <p class="snsnote">1월 1일은 국립대구박물관·대구미술관·국립대구과학관·새마을운동테마공원이 모두 휴관합니다. 요금·시간·휴관일은 2026-12-09 각 기관 공식 안내 기준이고 임시휴관·행사로 바뀔 수 있습니다. 영화관 문화가 있는 날 할인은 2027년 1월 이후 조건이 아직 발표되지 않아 예매 전 가격을 확인해야 합니다.</p>
+    </div>
+  </details>
 
   <details class="snsp" id="snsPanel">
     <summary>📷 인스타·유튜브로 미리 보기<span class="cnt">계정 8 · 채널 13 · 영상 12</span></summary>
@@ -336,7 +359,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <p class="foot">
     <b>2026-12-09 조사</b> 기준입니다. 영업시간·휴무·가격은 바뀔 수 있고, 휴무 표기가 플랫폼마다 다른 곳은
     카드의 ‘참고’에 적어 두었습니다. 방문 전에 지도·공식 링크에서 한 번 더 확인하세요.
-    베이커리 카페 38곳은 🥖 태그로 표시했습니다.
+    베이커리 카페 49곳은 🥖 태그로 표시했습니다. 겨울방학 무료·할인 관람 혜택은 목록 위 ‘❄️’ 패널에 모았습니다.
   </p>
   <button class="reloadbtn" id="reload" type="button">↻ 최신 목록으로 새로고침</button>
 </div>
