@@ -210,7 +210,8 @@
   <main>
     <iframe id="view-contest" src="contest.html" title="공모전·이벤트 현황판"></iframe>
     <iframe id="view-ssalmeok" src="ssalmeok.html" title="쌀먹 수익 장부" hidden></iframe>
-    <iframe id="view-culture" src="culture.html" title="공연·전시 현황판" hidden></iframe>
+    <!-- 캐시된 옛 화면이 뜨지 않도록 culture.html은 탭을 열 때 ?v=타임스탬프로 새로 받는다 -->
+    <iframe id="view-culture" data-src="culture.html" title="공연·전시 현황판" hidden></iframe>
   </main>
 </div>
 
@@ -238,8 +239,21 @@
     return month + '.' + day + ' (' + WEEKDAYS[now.getDay()] + ')';
   }
 
+  /* iframe은 처음 열 때와 60초가 지난 뒤 다시 열 때 새 주소(?v=)로 받아 캐시된 옛 화면을 피한다. */
+  var FRAME_TTL = 60000;
+  function loadFrame(frame) {
+    if (!frame || !frame.getAttribute('data-src')) return;
+    var now = Date.now();
+    var loadedAt = Number(frame.getAttribute('data-loaded-at') || 0);
+    if (!frame.getAttribute('src') || (now - loadedAt) > FRAME_TTL) {
+      frame.setAttribute('src', frame.getAttribute('data-src') + '?v=' + now);
+      frame.setAttribute('data-loaded-at', String(now));
+    }
+  }
+
   function show(name, remember) {
     if (!views[name]) name = 'contest';
+    loadFrame(views[name]);
     Object.keys(views).forEach(function (key) {
       views[key].hidden = key !== name;
     });
