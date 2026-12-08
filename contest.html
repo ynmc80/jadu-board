@@ -496,6 +496,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
       reward: String(pick(item, ['reward', '혜택', '상금', '시상']) || ''),
       deadline: deadline,
       deadlineRaw: String(pick(item, ['deadline_raw', 'deadline', '마감일', '마감']) || ''),
+      applied: isoOf(pick(item, ['applied_at', 'appliedAt', '신청일', '접수일'])),
       announce: announce,
       announceRaw: String(pick(item, ['announce_raw', 'announce_date', '발표일', '발표']) || ''),
       status: String(pick(item, ['status', '상태', '결과']) || ''),
@@ -703,7 +704,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     if (st === '미선정') return '<span class="flag lose">미선정</span>';
     if (/미응모|후보/.test(String(entry.status || ''))) return '<span class="flag">미응모</span>';
     if (state.tab === 'due') {
-      return entry.proof.trim()
+      return (entry.proof.trim() || entry.applied)
         ? '<span class="flag ok">제출 완료</span>'
         : '<span class="flag">미응모</span>';
     }
@@ -822,6 +823,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     if (entry.announce || entry.announceRaw) {
       facts.push(['발표일', entry.announce ? fmtFull(entry.announce) : entry.announceRaw]);
     }
+    if (entry.applied) facts.push(['신청일', fmtFull(entry.applied)]);
     if (entry.status) facts.push(['진행 상태', entry.status, true]);
     if (entry.reward) facts.push(['혜택', entry.reward, true]);
 
@@ -998,7 +1000,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     state.tab = 'due';
     render();
     var due = state.entries.filter(function(entry){ return inTab(entry, 'due'); });
-    var unsubmitted = due.filter(function(entry){ return !entry.proof.trim(); });
+    var unsubmitted = due.filter(function(entry){ return !(entry.proof.trim() || entry.applied); });
     setTimeout(function(){
       var nodes = document.querySelectorAll('#list .card');
       for (var i = 0; i < nodes.length; i++) {

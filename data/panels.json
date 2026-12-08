@@ -1,18 +1,18 @@
 {
   "ok": true,
   "mode": "static",
-  "updated": "2026-12-07T22:50:52+09:00",
+  "updated": "2026-12-08T17:45:00+09:00",
   "summary": {
     "total_earned": 0,
     "withdrawn": 0,
     "available_balance": 0,
     "today_earned": 0,
-    "today_entries": 9,
-    "panel_count": 0,
-    "entry_count": 9,
+    "today_entries": 7,
+    "panel_count": 8,
+    "entry_count": 42,
     "routine_count": 2,
-    "pending_count": 9,
-    "won_count": 0
+    "pending_count": 16,
+    "won_count": 24
   },
   "daily": [],
   "panels": [
@@ -37,7 +37,7 @@
       "id": "reviewnote-check",
       "name": "리뷰노트·무료체험 당첨 확인",
       "schedule": "매일 15:00",
-      "next_run": "12/8 15:04",
+      "next_run": "12/9 15:00",
       "state": "active"
     }
   ],
@@ -45,6 +45,6 @@
     "설문 패널 8곳은 아직 가입 전이라 잔액 0원이에요. 가입하면 잔액과 할 일이 여기에 채워집니다.",
     "수익 기록이 아직 없어 일별 막대는 0원으로 표시돼요.",
     "경품 응모 후보는 오른쪽 '공모전·이벤트' 탭의 경품 항목에서 가져와 보여줍니다.",
-    "2026-12-07 밤 경품·퀴즈 9건 응모와 도서 서평단 2건 접수를 반영했어요. 이 화면의 '오늘 응모'는 경품·퀴즈 기준으로 셉니다."
+    "2026-12-08 07:25 기준 일정 59건 중 경품·당첨·취소 42건을 집계했어요. '오늘 응모'는 12-08에 접수한 경품·퀴즈 7건입니다."
   ]
 }
