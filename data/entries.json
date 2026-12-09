@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:32:28+09:00",
+  "updated": "2026-12-09T14:54:24+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -191,10 +191,10 @@
       "organizer": "리뷰노트 · 방문형",
       "reward": "4만 원 상당 식사권",
       "deadline": "",
-      "announce_date": "2026-12-09",
+      "announce_date": "2026-12-08",
       "applied_at": "2026-12-07",
-      "status": "신청 완료",
-      "summary": "월~목·일 19:00~01:00 영업이라 일 끝난 뒤나 일요일 저녁에 갈 수 있어요.",
+      "status": "미선정",
+      "summary": "12-08 발표에서 미선정으로 확인됐어요. 다음 리뷰노트 방문형을 노려볼게요.",
       "proof": ""
     },
     {
@@ -7939,6 +7939,100 @@
       "applied_at": "",
       "status": "공연 예정",
       "reward": "",
+      "proof": ""
+    },
+    {
+      "id": "rn-misogopchang",
+      "category": "체험단·서평",
+      "title": "[구미 산동] 미소곱창 산동점",
+      "organizer": "리뷰노트 · 방문형",
+      "reward": "방문형 체험",
+      "deadline": "2026-12-18",
+      "announce_date": "2026-12-19",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 리뷰노트 신청 완료 (캠페인 #1590953). 마감 12-18, 발표 12-19예요.",
+      "proof": "",
+      "url": "https://www.reviewnote.co.kr/campaigns/1590953"
+    },
+    {
+      "id": "rn-denia-waxing",
+      "category": "체험단·서평",
+      "title": "[구미] 데니아왁싱",
+      "organizer": "리뷰노트 · 방문형",
+      "reward": "방문형 체험",
+      "deadline": "2026-12-18",
+      "announce_date": "2026-12-19",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 리뷰노트 신청 완료 (캠페인 #1583785). 마감 12-18, 발표 12-19예요.",
+      "proof": "",
+      "url": "https://www.reviewnote.co.kr/campaigns/1583785"
+    },
+    {
+      "id": "rn-sindaegwang",
+      "category": "체험단·서평",
+      "title": "[구미] 신대광 반점",
+      "organizer": "리뷰노트 · 방문형",
+      "reward": "방문형 체험",
+      "deadline": "2026-12-18",
+      "announce_date": "2026-12-19",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 리뷰노트 신청 완료 (캠페인 #1585202). 마감 12-18, 발표 12-19예요.",
+      "proof": "",
+      "url": "https://www.reviewnote.co.kr/campaigns/1585202"
+    },
+    {
+      "id": "book-chamssaem-friend",
+      "category": "체험단·서평",
+      "title": "『나는 나랑 친해지는 중이야』 서평단",
+      "organizer": "참쌤스쿨",
+      "reward": "도서 제공",
+      "deadline": "",
+      "announce_date": "2026-12-16",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 신청 완료. 발표는 12-16이에요.",
+      "proof": ""
+    },
+    {
+      "id": "book-nervous-girls",
+      "category": "체험단·서평",
+      "title": "『신경쇠약 직전의 소녀들』 서평단",
+      "organizer": "안전가옥",
+      "reward": "도서 제공",
+      "deadline": "",
+      "announce_date": "2026-12-11",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 신청 완료. 발표는 12-11이에요.",
+      "proof": ""
+    },
+    {
+      "id": "book-nuremberg",
+      "category": "체험단·서평",
+      "title": "『뉘른베르크, 나치와 정신과 의사』 서평단",
+      "organizer": "동아시아",
+      "reward": "도서 제공 (관람권 포함)",
+      "deadline": "",
+      "announce_date": "2026-12-10",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 신청 완료. 관람권이 함께 오는 서평단이고, 발표는 12-10이에요.",
+      "proof": ""
+    },
+    {
+      "id": "book-goldpen-2026",
+      "category": "체험단·서평",
+      "title": "『한국추리문학상 황금펜상 수상작품집 2026』 서평단",
+      "organizer": "나비클럽",
+      "reward": "도서 제공",
+      "deadline": "",
+      "announce_date": "2026-12-10",
+      "applied_at": "2026-12-09",
+      "status": "신청 완료",
+      "summary": "12-09 신청 완료. 발표는 12-10이에요.",
       "proof": ""
     }
   ]
