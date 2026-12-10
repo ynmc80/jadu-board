@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:40:00+09:00",
+  "updated": "2026-12-10T15:55:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -412,10 +412,10 @@
       "organizer": "리뷰노트 · 방문형",
       "reward": "붕어빵 제공",
       "deadline": "",
-      "announce_date": "2026-12-11",
+      "announce_date": "2026-12-10",
       "applied_at": "2026-12-06",
-      "status": "신청 완료",
-      "summary": "12-06 밤 접수, 발표 12-11.",
+      "status": "미선정",
+      "summary": "12-10 발표에서 미선정으로 확인됐어요. 다음 리뷰노트 방문형을 노려볼게요.",
       "proof": ""
     },
     {
@@ -8163,6 +8163,45 @@
       "applied_at": "2026-12-10",
       "status": "신청 완료",
       "summary": "12-10 디너의여왕 58차 신청 완료. 신청 마감 12-14 · 발표 12-15 · 리뷰 12.16~12.30.",
+      "proof": ""
+    },
+    {
+      "id": "rn-oilnae-sandong",
+      "category": "체험단·서평",
+      "title": "[구미 산동] 오일내 산동점",
+      "organizer": "리뷰노트 · 방문형",
+      "reward": "방문형 체험",
+      "deadline": "",
+      "announce_date": "2026-12-09",
+      "applied_at": "2026-12-09",
+      "status": "미선정",
+      "summary": "12-09 발표에서 미선정으로 확인됐어요. 다음 리뷰노트 방문형을 노려볼게요.",
+      "proof": ""
+    },
+    {
+      "id": "prize-gyeonggidocouncil-survey-202612",
+      "category": "경품·이벤트",
+      "title": "경기도의회 홈페이지 만족도 설문조사",
+      "organizer": "경기도의회",
+      "reward": "커피 기프티콘 100명 추첨",
+      "deadline": "2026-12-18",
+      "announce_date": "",
+      "applied_at": "2026-12-10",
+      "status": "신청 완료",
+      "summary": "12-10 설문 응모 완료. 커피 기프티콘 100명 추첨, 12-18 마감이에요.",
+      "proof": ""
+    },
+    {
+      "id": "prize-donghak-nokdukkot-survey-202612",
+      "category": "경품·이벤트",
+      "title": "동학농민혁명기념재단 소식지 「녹두꽃」 만족도 조사",
+      "organizer": "동학농민혁명기념재단",
+      "reward": "싸이버거 세트 15명 추첨",
+      "deadline": "2026-12-25",
+      "announce_date": "",
+      "applied_at": "2026-12-10",
+      "status": "신청 완료",
+      "summary": "12-10 소식지 만족도 조사 응모 완료. 싸이버거 세트 15명 추첨, 12-25 마감이에요.",
       "proof": ""
     }
   ]
