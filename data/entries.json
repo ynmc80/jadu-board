@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:55:00+09:00",
+  "updated": "2026-12-11T02:40:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -819,10 +819,10 @@
       "reward": "GS25 모바일 금액권 2만 원 50명 추첨 · 발표 12-18",
       "deadline": "2026-12-11",
       "announce_date": "2026-12-18",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "구독 여부 확인 문항 없이 11문항·3~5분이면 끝나요. 네이버폼이라 로그인 없습니다.",
-      "proof": "",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "11문항 설문 제출 완료(개인정보 수집·이용 동의만, 제3자 제공 조항 없음). 12-11 23:30 마감, 12-18 발표.",
+      "proof": "01_KOICA_독자만족도_제출완료-2026-12-11-015312.png",
       "url": "https://form.naver.com/response/CpJdSPPzXES"
     },
     {
@@ -8329,6 +8329,104 @@
       "summary": "12-10 오후 이용자 만족도 조사 제출 완료. 12-23 마감, 선착순 400명에게 CU 5,000원권, 발표는 12-28이에요.",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform"
+    },
+    {
+      "id": "prize-moef-policy-mvp-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 재정경제부 정책 MVP 국민투표",
+      "organizer": "재정경제부",
+      "reward": "모바일 기프티콘 2만 원 상당 100명 추첨",
+      "deadline": "2026-12-11",
+      "announce_date": "",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "정책과제 5개·지원과제 2개를 골라 투표 완료. 이름·휴대전화와 개인정보 수집·이용 동의만 했어요.",
+      "proof": "03_재정경제부_정책MVP_투표_참여완료-2026-12-11-015802.png",
+      "url": "https://finance.opentest.kr"
+    },
+    {
+      "id": "prize-chungmuro-sunsin-202612",
+      "category": "경품·이벤트",
+      "title": "충무로프렌즈 순신의 동작에 한마디",
+      "organizer": "서울특별시 중구",
+      "reward": "투썸플레이스 아메리카노 기프티콘 500명 추첨",
+      "deadline": "2026-12-20",
+      "announce_date": "",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "6개 동작 중 6번을 골라 말풍선 한 줄을 적어 제출 완료. 12-20 23:30 마감이에요.",
+      "proof": "04_충무로프렌즈_순신의동작_제출완료-2026-12-11-015955.png",
+      "url": "https://form.naver.com/response/1LECB8YvJHR"
+    },
+    {
+      "id": "prize-seoulmetro-weakseat-202612",
+      "category": "경품·이벤트",
+      "title": "따뜻한 서울 지하철 교통약자 배려문화 및 임산부 배려석 설문조사",
+      "organizer": "서울교통공사",
+      "reward": "올리브영 모바일 상품권 5천 원권 추첨",
+      "deadline": "2026-12-20",
+      "announce_date": "2026-12-30",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "일반 고객용 5페이지 설문 제출 완료. 연락처만 적었고 제3자 제공 동의 항목은 없어요.",
+      "proof": "05_서울교통공사_교통약자석설문_제출완료-2026-12-11-020129.png",
+      "url": "https://form.naver.com/response/ILvbAn4zlZu"
+    },
+    {
+      "id": "prize-mcst-digital-comm-202612",
+      "category": "경품·이벤트",
+      "title": "2026 정부 디지털 소통 활동 온라인 평가",
+      "organizer": "문화체육관광부 국민소통실",
+      "reward": "디지털 온누리상품권 3만 원권 50명 · 커피 쿠폰 450명 추첨",
+      "deadline": "2026-12-13",
+      "announce_date": "2026-12-17",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "구글폼 6페이지 설문 제출 완료(실명·휴대전화, 개인정보 수집·이용 동의만). 12-17 발표·12-23 지급이에요.",
+      "proof": "07_문체부_정부디지털소통평가_응답기록-2026-12-11-020527.png",
+      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
+    },
+    {
+      "id": "prize-incheon-city-homepage-202612",
+      "category": "경품·이벤트",
+      "title": "인천광역시 대표 누리집 이용 만족도 설문",
+      "organizer": "인천광역시",
+      "reward": "커피 쿠폰 100명 추첨",
+      "deadline": "2026-12-20",
+      "announce_date": "2026-12-18",
+      "applied_at": "",
+      "status": "미응모(후보)",
+      "summary": "12-11 마감으로 정리된 곳이 있지만 공식 설문 페이지는 12-07~12-11(1304번은 12-14~12-20)로 바뀌어 오늘은 응답할 수 없어요. 12-14 이후 로그인 없이 참여 가능합니다.",
+      "proof": "",
+      "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304&srchSttus="
+    },
+    {
+      "id": "prize-koddi-user-survey-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 장애통계데이터포털 이용자 의견조사",
+      "organizer": "한국장애인개발원",
+      "reward": "모바일 상품권 100명 추첨",
+      "deadline": "2026-12-15",
+      "announce_date": "",
+      "applied_at": "",
+      "status": "미응모(후보)",
+      "summary": "포털을 2026년에 이용한 사람만 대상이고 '본인확인 완료' 체크가 필수라 보류했어요. 12-15 마감입니다.",
+      "proof": "06_KODDI_통계퀴즈_본인확인필수_퀴즈미로딩_제외-2026-12-11-020342.png",
+      "url": "https://koddi.or.kr/stat/"
+    },
+    {
+      "id": "prize-junggu-plaza-202612",
+      "category": "경품·이벤트",
+      "title": "2026 중구 소식지 「중구광장」 구민 만족도 조사",
+      "organizer": "서울특별시 중구",
+      "reward": "이디야 커피 모바일 쿠폰 100명 추첨",
+      "deadline": "2026-12-20",
+      "announce_date": "2027-01-01",
+      "applied_at": "",
+      "status": "미응모(후보)",
+      "summary": "구독 경로를 묻는 필수 문항에 '구독 안 함' 선택지가 없어 구독하지 않은 사람은 답할 수 없어요. 12-20 23:30 마감입니다.",
+      "proof": "",
+      "url": "https://form.naver.com/response/LAkb7Ymy3v9"
     }
   ]
 }
