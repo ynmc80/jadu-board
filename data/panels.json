@@ -1,7 +1,7 @@
 {
   "ok": true,
   "mode": "static",
-  "updated": "2026-12-11T02:30:00+09:00",
+  "updated": "2026-12-11T08:40:00+09:00",
   "summary": {
     "total_earned": 0,
     "withdrawn": 0,
@@ -9,23 +9,23 @@
     "today_earned": 0,
     "today_entries": 5,
     "panel_count": 8,
-    "entry_count": 93,
+    "entry_count": 97,
     "routine_count": 2,
     "pending_count": 26,
     "won_count": 24,
-    "culture_count": 116,
+    "culture_count": 119,
     "culture_gumi": 22,
-    "culture_gyeongbuk": 37,
+    "culture_gyeongbuk": 32,
     "culture_national": 34,
-    "culture_daegu": 23,
-    "places_count": 148,
-    "places_gumi": 39,
-    "places_daegu": 46,
-    "places_gyeongbuk": 63,
-    "places_cafe": 66,
+    "culture_daegu": 31,
+    "places_count": 151,
+    "places_gumi": 40,
+    "places_daegu": 47,
+    "places_gyeongbuk": 64,
+    "places_cafe": 69,
     "places_food": 53,
     "places_spot": 29,
-    "places_bakery": 49
+    "places_bakery": 52
   },
   "daily": [],
   "panels": [
@@ -111,6 +111,7 @@
     }
   ],
   "notes": [
+    "2026-12-11 주간 정기 업데이트 — 공연·전시는 종료된 10건을 정리하고 12월 중순~1월 초 신작 13건(대구 가족뮤지컬 4·전시 1·콘서트 4, 구미 2, 경주 1, 구미 상점가 행사 1)을 공식 예매·공연 페이지로 확인해 더했어요. 공모전·이벤트는 마감이 지난 미응모 2건을 미응모(마감)으로 내리고, 구미시·구미시의회·경북교육청·경북개발공사 4건을 새로 담았어요. 맛집·나들이는 체험 없이 대형 베이커리 카페 3곳(슈츠·폴모스트·라파테 범어점)을 추가했고, 공연·전시 119건·맛집·나들이 151곳이 화면에 올라가 있어요.",
     "2026-12-11 기준 현황판 집계 93건(경품·이벤트 40 · 체험단·서평 40 · 공모전·해커톤 4 · 혜택·지원금 9)이에요. 12-11에는 KOICA 독자 만족도 조사·재정경제부 정책 MVP 투표·충무로프렌즈 순신의 동작·서울교통공사 교통약자석 설문·문체부 정부 디지털 소통 평가 5건을 실제 제출했고, 『사르티나의 꿈』 프리뷰 북 서평단 1건도 접수해 오늘 응모는 모두 6건이에요(이 화면의 '오늘 응모'는 경품·이벤트 기준이라 5건으로 보여요). 새로 찾은 무료 서평단·교재·방문형 8건과 현금·포인트·지역 혜택 9건, 현금성 공모전 3건은 사유와 함께 미응모(후보)로 담았어요.",
     "설문 패널 8곳은 아직 가입 전이라 잔액 0원이에요. 가입하면 잔액과 할 일이 여기에 채워집니다.",
     "수익 기록이 아직 없어 일별 막대는 0원으로 표시돼요.",
