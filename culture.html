@@ -109,19 +109,19 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .stat{text-align:left;padding:2px 6px 4px;min-width:0;border-radius:9px;transition:background .15s}
 .stat + .stat{border-left:1px solid rgba(255,255,255,.16)}
 .stat b{display:block;font-size:21px;line-height:1.05;font-weight:800;letter-spacing:-.045em;color:#fff}
-.stat span{display:block;margin-top:6px;font-size:12.5px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat span{display:block;margin-top:6px;font-size:13px;font-weight:700;color:rgba(255,255,255,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat.on b{color:#8BE7C6}
 .stat.on{background:rgba(255,255,255,.09)}
 @media (max-width:430px){
   .board{padding:14px 4px 12px}
   .stat{padding:2px 3px 4px}
   .stat b{font-size:18px}
-  .stat span{font-size:11px;margin-top:4px;letter-spacing:-.03em}
+  .stat span{font-size:13px;margin-top:4px;letter-spacing:-.03em}
   /* 지역 칩 5개(전체·구미·대구·경북·전국)가 390px에서 잘리지 않게 줄바꿈 허용 */
   .chiprow{gap:6px}
   #regionChips,.chiprow{flex-wrap:wrap;overflow-x:visible;row-gap:6px}
   .chip{height:32px;padding:0 9px;font-size:13px;gap:5px}
-  .flabel{min-width:30px;font-size:12px;padding-top:7px}
+  .flabel{min-width:30px;font-size:13px;padding-top:7px}
 }
 
 .searchbar{display:flex;align-items:center;gap:9px;margin-top:16px;height:46px;padding:0 12px;background:var(--surface);border:1px solid var(--line);border-radius:13px}
@@ -134,7 +134,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .filters{margin-top:12px;display:flex;flex-direction:column;gap:8px}
 .chiprow{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
 .chiprow::-webkit-scrollbar{display:none}
-.flabel{flex:0 0 auto;font-size:12.5px;font-weight:700;color:var(--muted);padding:8px 2px 0;min-width:34px}
+.flabel{flex:0 0 auto;font-size:13px;font-weight:700;color:var(--muted);padding:8px 2px 0;min-width:34px}
 .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13.5px;font-weight:700;color:var(--ink-2);white-space:nowrap}
 .chip .cd{width:7px;height:7px;border-radius:50%;background:var(--muted)}
 .chip[data-region="구미"] .cd{background:var(--emerald)}
@@ -145,7 +145,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .chip.on .cd{background:#8BE7C6}
 
 .grouphead{display:flex;align-items:baseline;gap:8px;margin:22px 2px 8px;font-size:14px;font-weight:800;color:var(--ink-2)}
-.grouphead span{font-size:12.5px;font-weight:700;color:var(--muted)}
+.grouphead span{font-size:13px;font-weight:700;color:var(--muted)}
 
 .card{
   display:grid;grid-template-columns:72px minmax(0,1fr);gap:0;
@@ -154,13 +154,13 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 }
 .stub{background:var(--stub);border-right:1px solid var(--line-2);padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center}
 .stub .md{font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-.stub .wd{font-size:11.5px;font-weight:700;color:var(--muted)}
-.stub .dd{margin-top:3px;font-size:11.5px;font-weight:800;color:var(--emerald);background:var(--emerald-soft);border-radius:6px;padding:1px 6px}
+.stub .wd{font-size:13px;font-weight:700;color:var(--muted)}
+.stub .dd{margin-top:3px;font-size:13px;font-weight:800;color:var(--emerald);background:var(--emerald-soft);border-radius:6px;padding:1px 6px}
 .stub .dd.soon{color:var(--coral-ink);background:var(--coral-soft)}
 .stub .dd.dim{color:var(--muted);background:var(--chip)}
 .body{padding:11px 13px 12px;min-width:0}
 .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-bottom:5px}
-.tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink-2);white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--ink-2);white-space:nowrap}
 .tag .cd{width:6px;height:6px;border-radius:50%;background:currentColor}
 .tag.region-구미{background:var(--emerald-soft);color:var(--emerald-ink)}
 .tag.region-대구{background:var(--violet-soft);color:var(--violet-ink)}
@@ -173,14 +173,14 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .line b{font-weight:700;color:var(--ink)}
 .price{font-weight:800;color:var(--emerald-ink)}
 .price.paid{color:var(--gold-ink)}
-.golink{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:12.5px;font-weight:800;color:var(--blue-ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+.golink{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:13.5px;font-weight:800;color:var(--blue-ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
 @media (prefers-color-scheme: dark){ .golink{color:var(--blue-ink)} }
 
 .empty{text-align:center;padding:40px 16px;color:var(--muted)}
 .empty b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}
-.foot{margin-top:22px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.foot{margin-top:22px;font-size:13px;line-height:1.6;color:var(--muted)}
 .foot b{color:var(--ink-2)}
-.reloadbtn{margin-top:10px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:12.5px;font-weight:700;padding:8px 12px;border-radius:999px}
+.reloadbtn{margin-top:10px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:13.5px;font-weight:700;padding:8px 12px;border-radius:999px}
 </style>
 </head>
 <body>
