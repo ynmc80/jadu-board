@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:40:00+09:00",
+  "updated": "2026-12-11T10:46:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -181,7 +181,7 @@
       "announce_date": "2026-12-14",
       "applied_at": "2026-12-07",
       "status": "신청 완료",
-      "summary": "인스타그램 피드나 릴스로 후기를 올리는 조건이에요. 발표는 12-14 오전 이메일 안내.",
+      "summary": "인스타그램 피드나 릴스로 후기를 올리는 조건이에요. 12-07 접수 뒤 12-11 메일로 한 번 더 접수했고, 발표는 12-14 오전 이메일 안내입니다.",
       "proof": ""
     },
     {
@@ -8211,6 +8211,19 @@
       "summary": "12-11 02:02 구글폼 접수 완료(로그인 없이 7칸). 모집 200명, 발표·발송은 12-15(화)예요. 수령 후 SNS 또는 알라딘 기대평 1회와 #도서협찬 표기가 조건입니다.",
       "proof": "사르티나의꿈_제출완료-2026-12-11-020122.png",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5hL6Y-_LokpwWW_GrqrxH6ZROeyqobbTK3E05tGn96RaBCQ/viewform"
+    },
+    {
+      "id": "rn-chakhanhanwoo",
+      "category": "체험단·서평",
+      "title": "[재택] 착한한우정육점",
+      "organizer": "리뷰노트 · 배송형",
+      "reward": "289,000원 상당 1++한우 이바지 선물세트",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-11",
+      "status": "신청 완료",
+      "summary": "리뷰노트 캠페인 1589112, 자택 배송형이에요. 신청 마감 12-21, 발표 12-22이고 선정되면 리뷰 마감은 2027-01-04입니다.",
+      "proof": ""
     },
     {
       "id": "book-dotonbori-spring",
