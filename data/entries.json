@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:35:00+09:00",
+  "updated": "2026-12-12T20:33:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -861,10 +861,10 @@
       "reward": "도서 1권 제공",
       "deadline": "2026-12-13",
       "announce_date": "2026-12-14",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "100명 모집, 서평 마감 12/28. 네이버폼으로 로그인 없이 신청되지만 성함·연락처·주소·SNS 링크 입력이 필요해요. 응답 마감은 12/13 밤 12시예요.",
-      "proof": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "12-12 20:30 네이버폼 제출 완료(로그인 없이 무료 신청). 100명 모집, 발표·도서 발송은 12-14 문자 안내, 서평 마감 12-28이에요.",
+      "proof": "gamedocu-submitted.png",
       "url": "https://form.naver.com/response/mQIDqNQE3z"
     },
     {
