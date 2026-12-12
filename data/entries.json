@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:36:00+09:00",
+  "updated": "2026-12-12T21:15:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -874,11 +874,11 @@
       "organizer": "펍스테이션 · 필담사",
       "reward": "종이책 1권 무료 배송 · 모집 10명",
       "deadline": "2026-12-13",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "장편소설 1권. 네이버 블로그 서평에 표지·내지 사진, #협찬 표시, 알라딘 링크까지 넣어야 해요. 신청 50명(모집 10명)이고 펍스테이션 이메일 회원가입이 필요해요.",
-      "proof": "",
+      "announce_date": "2026-12-14",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "펍스테이션 가입 후 신청 완료(신청 50명/모집 10명). 발표 12-14~16, 콘텐츠 등록 01-01. 표지·내지 사진, 장면·문체 감상, 결말 직접 설명 금지, #협찬 표시, 알라딘 링크까지 조건이에요.",
+      "proof": "pubstation-03-applied-list-samkin-2026-12-12-210340.png",
       "url": "https://pubstation.co.kr/campaigns/449bdde2-52cd-452e-b59d-f48ebae4f10d"
     },
     {
@@ -888,11 +888,11 @@
       "organizer": "펍스테이션 · 무제",
       "reward": "종이책 1권 (교보문고 선물하기) · 모집 1명",
       "deadline": "2026-12-13",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "성해나 신작 208쪽인데 1명만 뽑아 경쟁이 가장 셈(신청 98명). 블로그 1,000자·사진 3장 이상 조건이고 펍스테이션 이메일 회원가입이 필요해요.",
-      "proof": "",
+      "announce_date": "2026-12-14",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "펍스테이션 가입 후 신청 완료(신청 98명/모집 1명으로 경쟁 최고). 교보문고 선물하기로 휴대폰 수령, 블로그 1,000자·사진 3장 이상, 첫 줄 제공 사실 명시 조건이에요.",
+      "proof": "pubstation-04-ilil-submitted-2026-12-12-210358.png",
       "url": "https://pubstation.co.kr/campaigns/1eabf91b-2f0e-409f-8f27-42a7fe692101"
     },
     {
@@ -902,11 +902,11 @@
       "organizer": "펍스테이션 · 사람책",
       "reward": "도서 1부 무료 배송 · 모집 10명",
       "deadline": "2026-12-16",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "무영·무인 건강서 1부. 네이버 블로그 서평이 조건이고 신청은 64명(모집 10명)이에요. 펍스테이션 이메일 회원가입이 필요해요.",
-      "proof": "",
+      "announce_date": "2026-12-17",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "펍스테이션 가입 후 신청 완료(신청 64명/모집 10명). 발표 12-17~19, 콘텐츠 등록 01-04. 블로그 1,000자·사진 3장 이상, 개인 경험 위주로 쓰고 효능 단정은 금지예요.",
+      "proof": "pubstation-05-applied-3-2026-12-12-210417.png",
       "url": "https://pubstation.co.kr/campaigns/29cec9b2-59d3-4af1-9098-16e8b1ac9ed6"
     },
     {
@@ -915,13 +915,13 @@
       "title": "『강의 남쪽 이야기』 서평단",
       "organizer": "펍스테이션 · 건강과 생명",
       "reward": "도서 1부 무료 배송 (정가 14,900원) · 모집 10명",
-      "deadline": "2026-12-13",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "신청 16명(모집 10명)이라 경쟁이 낮은 편이지만 마감이 12/13으로 앞당겨졌어요. 인스타그램 피드 1건이 필수(사진 3장·300자 이상·필수 해시태그 3개+선택 2개)라 인스타 계정이 필요해요.",
-      "proof": "",
-      "url": "https://pubstation.co.kr/campaigns/74458774-c22d-43a3-8a1b-1c1a205f943f"
+      "deadline": "2026-12-17",
+      "announce_date": "2026-12-18",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "인스타그램판은 프로페셔널 계정 연결이 필수라, 같은 책·같은 출판사의 네이버 블로그판(신청 18명/모집 10명, 마감 12-17)으로 신청 완료. 발표 12-18~20, 콘텐츠 등록 01-05. 블로그 1,000자·사진 5장 이상, 필수 해시태그 7개 조건이에요.",
+      "proof": "pubstation-08-applied-6-final-2026-12-12-210527.png",
+      "url": "https://pubstation.co.kr/campaigns/642eb0eb-e627-410b-959a-b7803bba4d7e"
     },
     {
       "id": "book-dammo-remembers",
@@ -930,11 +930,11 @@
       "organizer": "펍스테이션 · 리틀라이트",
       "reward": "실물 책 1권 + 배송비 출판사 부담 · 모집 10명",
       "deadline": "2026-12-20",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "영문 그림책(정가 13,000원), 네이버 블로그 서평. 초등 대상이라 개인 서평용으로 두는 편이 맞아요. 신청 37명, 펍스테이션 이메일 회원가입이 필요해요.",
-      "proof": "",
+      "announce_date": "2026-12-21",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "펍스테이션 가입 후 신청 완료(신청 37명/모집 10명). 발표 12-21~23, 콘텐츠 등록 01-08. 영문 그림책으로 표지·내지 사진 5~10장과 아이 반응을 담는 블로그 서평이에요.",
+      "proof": "pubstation-06-applied-4-2026-12-12-210436.png",
       "url": "https://pubstation.co.kr/campaigns/5e6a0b49-3e7e-4c9a-b02b-b001ee8d0e95"
     },
     {
@@ -944,11 +944,11 @@
       "organizer": "펍스테이션 · 리틀라이트",
       "reward": "실물 책 1권 + 한·영 STEM 활동지 PDF · 모집 10명",
       "deadline": "2026-12-20",
-      "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "어린이 영어 과학 그림책(정가 13,000원), 블로그 서평 조건이에요. 신청 31명, 펍스테이션 이메일 회원가입이 필요해요.",
-      "proof": "",
+      "announce_date": "2026-12-21",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "펍스테이션 가입 후 신청 완료(신청 31명/모집 10명). 발표 12-21~23, 콘텐츠 등록 01-08. STEM 활동지 소개가 필수이고 제목에 'Eye Kingdom'과 어린이 영어·과학 그림책 문구를 넣어야 해요.",
+      "proof": "pubstation-07-applied-5-2026-12-12-210454.png",
       "url": "https://pubstation.co.kr/campaigns/e784f6df-0d7b-4570-9e6f-6a13d3bf3294"
     },
     {
