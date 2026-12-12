@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:30:00+09:00",
+  "updated": "2026-12-12T20:45:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -863,8 +863,9 @@
       "announce_date": "2026-12-14",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "100명 모집, 개인 블로그·인스타 서평. 개인정보 입력 확인만 남아 접수 전이에요.",
-      "proof": ""
+      "summary": "100명 모집, 서평 마감 12/28. 네이버폼으로 로그인 없이 신청되지만 성함·연락처·주소·SNS 링크 입력이 필요해요. 응답 마감은 12/13 밤 12시예요.",
+      "proof": "",
+      "url": "https://form.naver.com/response/mQIDqNQE3z"
     },
     {
       "id": "book-samkin-gyeolpip",
@@ -876,7 +877,7 @@
       "announce_date": "",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "장편소설 1권. 네이버 블로그 서평에 표지·내지 사진, #협찬 표시, 알라딘 링크까지 넣어야 해요. 신청 30명.",
+      "summary": "장편소설 1권. 네이버 블로그 서평에 표지·내지 사진, #협찬 표시, 알라딘 링크까지 넣어야 해요. 신청 50명(모집 10명)이고 펍스테이션 이메일 회원가입이 필요해요.",
       "proof": "",
       "url": "https://pubstation.co.kr/campaigns/449bdde2-52cd-452e-b59d-f48ebae4f10d"
     },
@@ -890,7 +891,7 @@
       "announce_date": "",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "성해나 신작 208쪽인데 1명만 뽑아 경쟁이 가장 셈(신청 77명). 블로그 1,000자·사진 3장 이상 조건이에요.",
+      "summary": "성해나 신작 208쪽인데 1명만 뽑아 경쟁이 가장 셈(신청 98명). 블로그 1,000자·사진 3장 이상 조건이고 펍스테이션 이메일 회원가입이 필요해요.",
       "proof": "",
       "url": "https://pubstation.co.kr/campaigns/1eabf91b-2f0e-409f-8f27-42a7fe692101"
     },
@@ -904,7 +905,7 @@
       "announce_date": "",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "무영·무인 건강서 1부. 네이버 블로그 서평이 조건이고 신청은 48명이에요.",
+      "summary": "무영·무인 건강서 1부. 네이버 블로그 서평이 조건이고 신청은 64명(모집 10명)이에요. 펍스테이션 이메일 회원가입이 필요해요.",
       "proof": "",
       "url": "https://pubstation.co.kr/campaigns/29cec9b2-59d3-4af1-9098-16e8b1ac9ed6"
     },
@@ -932,7 +933,7 @@
       "announce_date": "",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "영문 그림책(정가 13,000원), 네이버 블로그 서평. 초등 대상이라 개인 서평용으로 두는 편이 맞아요. 신청 27명.",
+      "summary": "영문 그림책(정가 13,000원), 네이버 블로그 서평. 초등 대상이라 개인 서평용으로 두는 편이 맞아요. 신청 37명, 펍스테이션 이메일 회원가입이 필요해요.",
       "proof": "",
       "url": "https://pubstation.co.kr/campaigns/5e6a0b49-3e7e-4c9a-b02b-b001ee8d0e95"
     },
@@ -946,7 +947,7 @@
       "announce_date": "",
       "applied_at": "",
       "status": "미응모(후보)",
-      "summary": "어린이 영어 과학 그림책(정가 13,000원), 블로그 서평 조건이에요. 신청 24명.",
+      "summary": "어린이 영어 과학 그림책(정가 13,000원), 블로그 서평 조건이에요. 신청 31명, 펍스테이션 이메일 회원가입이 필요해요.",
       "proof": "",
       "url": "https://pubstation.co.kr/campaigns/e784f6df-0d7b-4570-9e6f-6a13d3bf3294"
     },
