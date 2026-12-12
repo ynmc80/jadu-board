@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:46:00+09:00",
+  "updated": "2026-12-12T20:30:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -844,13 +844,13 @@
       "category": "경품·이벤트",
       "title": "「2026 서울시 10대 뉴스」 공익캠페인 투표",
       "organizer": "서울특별시 · 다음",
-      "reward": "치킨 교환권 50명 · 커피 교환권 300명 추첨(정리값)",
+      "reward": "치킨 교환권 50명 · 커피 교환권 300명 추첨",
       "deadline": "2026-12-18",
       "announce_date": "",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-11 확인 결과 첫 화면에서 성별·연령을 고르고 20개 정책 중 3개를 선택해 투표하는 방식이에요. 마감(12-18) 전에 시간을 두고 처리할 후보로 남겼습니다. 로그인 없음.",
-      "proof": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "성별·연령을 고르고 20개 뉴스 중 3개(120 동행 콜택시·저출생 대응 서울 아이 동행·2026 한강 드론라이트쇼)를 골라 투표 완료. 개인정보 취급방침·취급위탁 동의(모두 필수, 제3자 제공 조항 없음).",
+      "proof": "02_서울시10대뉴스_참여완료-2026-12-12-200125.png",
       "url": "https://campaign.daum-kg.net/2026seoulnews/"
     },
     {
@@ -8946,6 +8946,90 @@
         }
       ],
       "bakery": true
+    },
+    {
+      "id": "prize-busanpa-10achievements-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 부산항 10대 성과 대국민 투표",
+      "organizer": "부산항만공사(BPA)",
+      "reward": "커피 기프티콘 100명 추첨 · 12-21 추첨·개별 발송",
+      "deadline": "2026-12-16",
+      "announce_date": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "15개 성과 후보 중 3개를 골라 투표 완료(이름 없이 휴대전화 번호만 입력). 구글폼, 로그인 없음, 제3자 제공 조항 없음.",
+      "proof": "01_부산항만공사_10대성과투표_제출완료-2026-12-12-195937.png",
+      "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000027&dataSid=37204&menuCd=DOM_000000105001001000"
+    },
+    {
+      "id": "prize-seoul-edu4all-202612",
+      "category": "경품·이벤트",
+      "title": "「서울, 모두를 위한 기본교육」 공익캠페인 — 서울교육비전 집중탐사",
+      "organizer": "서울특별시교육청 · 다음",
+      "reward": "치킨·케이크·피자·커피 기프티콘 495명 추첨",
+      "deadline": "2026-12-31",
+      "announce_date": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "캠페인 3종 중 빈칸 퀴즈(기본·협력)를 맞혀 응모 완료. 개인정보 취급방침·취급위탁 동의(둘 다 필수)만 했고 제3자 제공 조항은 없어요.",
+      "proof": "03_서울교육청_기본교육_이벤트1_참여완료-2026-12-12-200345.png",
+      "url": "https://campaign.daum-kg.net/edu4all/"
+    },
+    {
+      "id": "prize-reb-realestate-tech-quiz-202612",
+      "category": "경품·이벤트",
+      "title": "부동산테크 리뉴얼 기념 시세 퀴즈",
+      "organizer": "한국부동산원",
+      "reward": "GS25 모바일 상품권 1만 원 350명 추첨",
+      "deadline": "2026-12-13",
+      "announce_date": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "2025년 3.3㎡당 아파트 매매시세 정답(3700) 제출 완료. 휴대전화만 입력, 개인정보 수집·이용 및 위탁(경품 발송 대행) 동의 — 제3자 제공 별도 조항 없음.",
+      "proof": "04_한국부동산원_부동산테크_시세퀴즈_응모완료-2026-12-12-200433.png",
+      "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do"
+    },
+    {
+      "id": "prize-cnosm-slogan-vote-202612",
+      "category": "경품·이벤트",
+      "title": "국립청주해양과학관 개관 기념 슬로건 공모 3차 국민 투표",
+      "organizer": "국립청주해양과학관",
+      "reward": "모바일 커피 쿠폰 24명 추첨 · 12월 중 발표",
+      "deadline": "2026-12-13",
+      "announce_date": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "최종 후보 10개 중 1개를 골라 투표 완료. 네이버폼, 로그인 없음, 개인정보 수집·이용(쿠폰 발송 대행 위탁) 동의만 했어요.",
+      "proof": "05_국립청주해양과학관_슬로건투표_제출완료-2026-12-12-200710.png",
+      "url": "https://form.naver.com/response/Y8LNyh6fQP"
+    },
+    {
+      "id": "prize-saemangeum-homepage-202612",
+      "category": "경품·이벤트",
+      "title": "새만금개발공사 2026년 홈페이지 만족도 조사",
+      "organizer": "새만금개발공사",
+      "reward": "아메리카노 기프티콘 60명 추첨",
+      "deadline": "2026-12-20",
+      "announce_date": "",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "홈페이지를 직접 둘러본 뒤 6페이지 설문(방문 경로·만족도·개선점) 제출 완료. 개인정보 수집·이용 동의만 했고 제3자 제공 조항은 없어요.",
+      "proof": "06_새만금개발공사_홈페이지만족도_제출완료-2026-12-12-201820.png",
+      "url": "https://form.naver.com/response/JwRc40jOXhC"
+    },
+    {
+      "id": "prize-koddi-awareness-202612",
+      "category": "경품·이벤트",
+      "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+      "organizer": "한국장애인개발원",
+      "reward": "배달의민족 상품권 1만 원권 50명 추첨",
+      "deadline": "2026-12-14",
+      "announce_date": "",
+      "applied_at": "2026-12-10",
+      "status": "신청 완료",
+      "summary": "12-10 제출 완료했으나 현황판에 빠져 있어 뒤늦게 기록했어요. 기관을 처음 들어본 사람용 선택지로 응답했고 개인정보 수집·이용 동의만 했습니다.",
+      "proof": "05_한국장애인개발원_인지도설문_제출완료-2026-12-10-073841.png",
+      "url": "https://form.naver.com/response/32V4aoW4jX8"
     }
   ]
 }
