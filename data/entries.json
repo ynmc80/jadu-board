@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:45:00+09:00",
+  "updated": "2026-12-12T20:36:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -9033,6 +9033,48 @@
       "summary": "12-10 제출 완료했으나 현황판에 빠져 있어 뒤늦게 기록했어요. 기관을 처음 들어본 사람용 선택지로 응답했고 개인정보 수집·이용 동의만 했습니다.",
       "proof": "05_한국장애인개발원_인지도설문_제출완료-2026-12-10-073841.png",
       "url": "https://form.naver.com/response/32V4aoW4jX8"
+    },
+    {
+      "id": "book-unconscious-made-me",
+      "category": "체험단·서평",
+      "title": "《무의식이 나를 만든다》 서평단",
+      "organizer": "김영사",
+      "reward": "도서 1권 (무료 배송) · 모집 10명",
+      "deadline": "2026-12-13",
+      "announce_date": "2026-12-14",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "12-12 20:29 구글폼 접수 완료(로그인 없이). 발표는 12-14 개별 메일이고, 서평은 2027-01-03까지 개인 SNS 1곳과 교보문고에 남기면 돼요.",
+      "proof": "무의식이나를만든다_제출완료-2026-12-12-202955.png",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdjyHE7uhBTZAZ0ueo8xXSBpVV7Hxl8Ti9Y1yoU0kUWv5fy7Q/viewform"
+    },
+    {
+      "id": "book-zorba-special",
+      "category": "체험단·서평",
+      "title": "《그리스인 조르바》 특별판 서평단",
+      "organizer": "열린책들",
+      "reward": "특별판 1권 (붉은 흙빛 표지·금빛 결 장정) · 모집 50명",
+      "deadline": "2026-12-14",
+      "announce_date": "2026-12-15",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "12-12 20:30 구글폼 접수 완료(로그인 없이). 모집 50명이라 확률이 상대적으로 높고, 발표는 12-15 개별 안내, 리뷰는 12-30까지 개인 SNS 1곳과 교보문고 1곳에 남기면 돼요.",
+      "proof": "그리스인조르바_제출완료-2026-12-12-203051.png",
+      "url": "https://docs.google.com/forms/d/1iBfDlzYlqVr7PsOkUAGJWYieceHlaZmLBZroId4qTls/viewform"
+    },
+    {
+      "id": "book-silla-pirate",
+      "category": "체험단·서평",
+      "title": "《신라 미남 해적전》 사전 서평단",
+      "organizer": "그늘",
+      "reward": "특별표지 가제본(정식본의 약 70% 분량·비매품) + 초판 한정 별책부록",
+      "deadline": "2026-12-15",
+      "announce_date": "2026-12-16",
+      "applied_at": "2026-12-12",
+      "status": "신청 완료",
+      "summary": "12-12 20:31 구글폼 접수 완료(인스타 채널). 발표는 12-16 개별 안내이고, 리뷰는 2027-01-05까지 온라인 서점 1곳과 개인 SNS에 남기면 돼요. 우수 서평단은 정식 출간본을 한 부 더 받아요.",
+      "proof": "신라미남해적전_제출완료-2026-12-12-203143.png",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScOL992lx0vao7_RNSKQ3Vn_xYvAGMhQ-ixfc88np0fgp3Ltw/viewform"
     }
   ]
 }
