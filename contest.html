@@ -139,10 +139,8 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .qclear{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--chip);color:var(--muted);display:grid;place-items:center;font-size:14px;line-height:1}
 
 /* ---------- 카테고리 ---------- */
-.chips{display:flex;gap:7px;overflow-x:auto;padding:12px 2px 2px;margin:0 -2px;scrollbar-width:none;min-width:0;
-  -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%);
-  mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent 100%)}
-.chips::-webkit-scrollbar{display:none}
+/* 칩은 5개(전체·공모전·경품·체험단·혜택)라 390px에서 가로로 넘치지 않게 줄바꿈한다 */
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:12px 2px 2px;margin:0 -2px;min-width:0}
 .chip{
   flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;
   border-radius:999px;border:1px solid var(--line);background:var(--surface);
@@ -152,6 +150,10 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
 .chip .cd{width:6px;height:6px;border-radius:50%;flex:0 0 auto;background:var(--muted)}
 .chip[data-cat="공모전·해커톤"] .cd{background:var(--blue)}
 .chip[data-cat="경품·이벤트"] .cd{background:var(--coral)}
+.chip .cn{font-size:14px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip.on .cn{color:#fff}
+.chip[data-cat="체험단·서평"] .cd{background:var(--green, #0B7A5C)}
+.chip[data-cat="혜택·지원금"] .cd{background:var(--gold, #B8860B)}
 .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .chip.on .cd{background:#fff}
 .chip:active{transform:scale(.98)}
@@ -384,12 +386,14 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <div class="sheet-body" id="sheetBody"></div>
 </section>
 
+<script src="counts.js"></script>
 <script>
 (function(){
   'use strict';
 
   var $ = function(sel, root){ return (root || document).querySelector(sel); };
-  var CATS = ['전체', '공모전·해커톤', '경품·이벤트', '체험단·서평'];
+  /* 집계 기준은 counts.js 한 곳에 있다. 화면 숫자는 모두 state.entries에서 다시 계산한다. */
+  var CATS = ['전체'].concat(window.JaduCounts ? JaduCounts.CONTEST : ['공모전·해커톤', '경품·이벤트', '체험단·서평', '혜택·지원금']);
   var TABS = [
     { id: 'upcoming', label: '일정', icon: '📅' },
     { id: 'announce', label: '오늘 발표', icon: '🔔' },
@@ -472,9 +476,10 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   function normCat(value){
     var text = String(value == null ? '' : value).trim();
     var compact = text.replace(/\s+/g, '');
-    if (compact.indexOf('해커톤') >= 0 || compact.indexOf('공모') >= 0) return CATS[1];
-    if (compact.indexOf('경품') >= 0 || compact.indexOf('이벤트') >= 0) return CATS[2];
-    if (compact.indexOf('체험') >= 0 || compact.indexOf('서평') >= 0) return CATS[3];
+    if (compact.indexOf('해커톤') >= 0 || compact.indexOf('공모') >= 0) return '공모전·해커톤';
+    if (compact.indexOf('경품') >= 0 || compact.indexOf('이벤트') >= 0) return '경품·이벤트';
+    if (compact.indexOf('체험') >= 0 || compact.indexOf('서평') >= 0) return '체험단·서평';
+    if (compact.indexOf('혜택') >= 0 || compact.indexOf('지원금') >= 0) return '혜택·지원금';
     return text || '기타';
   }
   /* 공연·전시·맛집·나들이 항목은 각자의 화면(culture.html · places.html)에서 보여준다 (공모전 통계·탭에는 넣지 않는다) */
@@ -547,17 +552,39 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     return true;
   }
   function computeSummary(){
-    var out = { total: state.entries.length, contest: 0, prize: 0, experience: 0, wins: 0, cancelled: 0, lost: 0, today_announce: 0, today_deadline: 0 };
+    var out = { total: state.entries.length, contest: 0, prize: 0, experience: 0, benefit: 0, wins: 0, cancelled: 0, lost: 0, today_announce: 0, today_deadline: 0 };
     state.entries.forEach(function(entry){
-      if (entry.category === CATS[1]) out.contest++;
-      else if (entry.category === CATS[2]) out.prize++;
-      else if (entry.category === CATS[3]) out.experience++;
+      if (entry.category === '공모전·해커톤') out.contest++;
+      else if (entry.category === '경품·이벤트') out.prize++;
+      else if (entry.category === '체험단·서평') out.experience++;
+      else if (entry.category === '혜택·지원금') out.benefit++;
       var st = entryState(entry);
       if (isWinState(st)) out.wins++;
       else if (st === '선정 취소') out.cancelled++;
       else if (st === '미선정') out.lost++;
       if (entry.announce === state.today) out.today_announce++;
       if (entry.deadline === state.today && !isDecided(entry)) out.today_deadline++;
+    });
+    return out;
+  }
+
+  /* 칩에 붙는 건수. 검색어와 무관하게 범위 전체를 센다(칩 = 분류 전체 건수). */
+  function categoryCounts(){
+    var out = { '전체': state.entries.length };
+    categoriesInView().forEach(function(cat){ if (cat !== '전체') out[cat] = 0; });
+    state.entries.forEach(function(entry){
+      if (out[entry.category] == null) out[entry.category] = 0;
+      out[entry.category]++;
+    });
+    return out;
+  }
+
+  /* counts.js 범위에 없는 분류가 데이터에 생겨도 칩으로 보여 주고,
+     칩 합계가 언제나 ‘전체’와 같게 한다. */
+  function categoriesInView(){
+    var out = CATS.slice();
+    state.entries.forEach(function(entry){
+      if (out.indexOf(entry.category) < 0) out.push(entry.category);
     });
     return out;
   }
@@ -575,9 +602,9 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   function renderStats(){
     var s = computeSummary();
     var cells = [
-      { key: 'total', label: '전체 누적', value: s.total, on: state.category === '전체' && !state.query && state.tab === 'upcoming' },
-      { key: 'contest', label: '공모전', value: s.contest, on: state.category === CATS[1] },
-      { key: 'prize', label: '경품', value: s.prize, on: state.category === CATS[2] },
+      { key: 'total', label: '전체 항목', value: s.total, on: state.category === '전체' && !state.query && state.tab === 'upcoming' },
+      { key: 'contest', label: '공모전', value: s.contest, on: state.category === '공모전·해커톤' },
+      { key: 'prize', label: '경품', value: s.prize, on: state.category === '경품·이벤트' },
       { key: 'wins', label: '당첨·선정', value: s.wins, on: state.tab === 'results' }
     ];
     $('#stats').innerHTML = cells.map(function(cell){
@@ -587,9 +614,11 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   }
 
   function renderChips(){
-    $('#chips').innerHTML = CATS.map(function(cat){
+    var counts = categoryCounts();
+    $('#chips').innerHTML = categoriesInView().map(function(cat){
+      var n = counts[cat] || 0;
       return '<button class="chip' + (state.category === cat ? ' on' : '') + '" type="button" data-cat="' + esc(cat) + '" aria-pressed="' + (state.category === cat ? 'true' : 'false') + '">' +
-        (cat === '전체' ? '' : '<span class="cd"></span>') + esc(cat) + '</button>';
+        (cat === '전체' ? '' : '<span class="cd"></span>') + esc(cat) + '<span class="cn mono">' + n + '</span></button>';
     }).join('');
   }
 
@@ -644,7 +673,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
       });
       var groups = [];
       if (open.length) groups.push({ label: '접수·진행 중', items: open });
-      if (waiting.length) groups.push({ label: '발표 대기', items: waiting });
+      if (waiting.length) groups.push({ label: '마감 지남', items: waiting });   /* 쌀먹 탭의 '발표 대기'(상태 기준)와 다른 개념이라 이름을 나눈다 */
       return groups;
     }
     if (tab === 'results') {
@@ -712,7 +741,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     }
     if (entry.announce === state.today) return '<span class="flag today">오늘 발표</span>';
     var dd = dday(entry);
-    if (dd !== null && dd < 0) return '<span class="flag wait">발표 대기</span>';
+    if (dd !== null && dd < 0) return '<span class="flag wait">마감 지남</span>';
     return '';
   }
 
@@ -1057,9 +1086,9 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
         resetFilters();
         state.tab = 'upcoming';
       } else if (key === 'contest') {
-        state.category = CATS[1];
+        state.category = '공모전·해커톤';
       } else if (key === 'prize') {
-        state.category = CATS[2];
+        state.category = '경품·이벤트';
       } else if (key === 'wins') {
         state.category = '전체';
         state.tab = 'results';

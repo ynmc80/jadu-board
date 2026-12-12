@@ -253,7 +253,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <div class="masthead">
     <span class="eyebrow"><span class="dot"></span><span id="todayLine">오늘 기준</span></span>
     <h1>맛집·나들이</h1>
-    <p class="h1sub">구미·대구·경북 148곳 · 맛집 53곳 · 카페 66곳 중 베이커리 카페 49곳</p>
+    <p class="h1sub" id="placeSub"><span>구미·대구·경북 151곳</span><span>맛집 53곳</span><span>카페 69곳 중 베이커리 카페 52곳</span></p>
   </div>
 
   <div class="board">
@@ -289,7 +289,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   </details>
 
   <details class="snsp" id="snsPanel">
-    <summary>📷 인스타·유튜브로 미리 보기<span class="cnt">계정 8 · 채널 13 · 영상 12</span></summary>
+    <summary>📷 인스타·유튜브로 미리 보기<span class="cnt">계정 8 · 채널 23 · 영상 12</span></summary>
     <div class="snsbody">
       <div class="snsgroup">
         <h4>대구·경북 맛집·카페 인스타그램</h4>
@@ -359,7 +359,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
   <p class="foot">
     <b>2026-12-11 조사</b> 기준입니다. 영업시간·휴무·가격은 바뀔 수 있고, 휴무 표기가 플랫폼마다 다른 곳은
     카드의 ‘참고’에 적어 두었습니다. 방문 전에 지도·공식 링크에서 한 번 더 확인하세요.
-    베이커리 카페 49곳은 🥖 태그로 표시했습니다. 겨울방학 무료·할인 관람 혜택은 목록 위 ‘❄️’ 패널에 모았습니다.
+    베이커리 카페 <span id="footBakery">52</span>곳은 🥖 태그로 표시했습니다. 겨울방학 무료·할인 관람 혜택은 목록 위 ‘❄️’ 패널에 모았습니다.
   </p>
   <button class="reloadbtn" id="reload" type="button">↻ 최신 목록으로 새로고침</button>
 </div>
@@ -407,6 +407,20 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
     };
   }
 
+  function renderMasthead(){
+    /* 머리말 건수도 목록과 같은 데이터에서 센다 (표기 = 집계) */
+    var box = $('#placeSub');
+    if (!box) return;
+    var items = state.items;
+    var count = function(type){ return items.filter(function(e){ return e.type === type; }).length; };
+    var bakery = items.filter(function(e){ return e.bakery; }).length;
+    var foot = $('#footBakery');
+    if (foot) foot.textContent = String(bakery);
+    box.innerHTML = '<span>구미·대구·경북 ' + items.length + '곳</span>'
+      + '<span>맛집 ' + count('맛집') + '곳</span>'
+      + '<span>카페 ' + count('카페') + '곳 중 베이커리 카페 ' + bakery + '곳</span>';
+  }
+
   function load(){
     return fetch(DATA_URL + '?v=' + Date.now(), { cache: 'no-store' })
       .then(function(res){ if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
@@ -423,6 +437,7 @@ h1{margin:6px 0 0;font-size:25px;line-height:1.18;font-weight:800;letter-spacing
             return a.title.localeCompare(b.title, 'ko');
           });
         render();
+        renderMasthead();
       })
       .catch(function(){
         $('#list').innerHTML = '<div class="empty"><b>목록을 불러오지 못했습니다</b><p>잠시 후 새로고침해 주세요.</p></div>';

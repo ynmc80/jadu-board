@@ -316,6 +316,15 @@
 
   /* entries */
   .entry-list{display:grid;gap:10px}
+  .filterrow{display:flex;flex-wrap:wrap;gap:6px;margin:0 2px 11px}
+  .fchip{display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 11px;border-radius:999px;
+    border:1px solid var(--line-strong);background:var(--paper-2);font-size:14px;font-weight:700;color:var(--ink-soft);
+    font-variant-numeric:tabular-nums;transition:background .15s,color .15s,border-color .15s}
+  .fchip b{font-weight:800;color:var(--ink)}
+  .fchip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .fchip.on b{color:#fff}
+  .fchip:active{transform:scale(.985)}
+  .badge.planned{color:var(--ink-soft);background:var(--paper-3);border-color:var(--line-strong)}
   .entry{
     background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
     padding:13px 14px;display:grid;gap:5px;box-shadow:var(--shadow);
@@ -502,10 +511,10 @@
       <p class="meta">출금 <b id="withdrawn">0원</b><span class="dotsep">·</span>잔액 <b id="balance">0원</b></p>
     </article>
     <article class="card today">
-      <p class="label">오늘 번 돈 / 경품 응모</p>
+      <p class="label">오늘 번 돈 / 응모</p>
       <p class="money sm"><span id="todayEarned">0</span><span class="unit">원</span></p>
-      <p class="meta"><b id="todayEntries">0건</b> 경품 응모</p>
-      <p class="meta meta-line2">경품 발표대기 <b id="pendingCount">0건</b></p>
+      <p class="meta">오늘 응모 <b id="todayEntries">0건</b></p>
+      <p class="meta meta-line2">발표 대기 <b id="pendingCount">0건</b></p>
     </article>
   </section>
 
@@ -515,7 +524,7 @@
       <span class="v"><b id="panelCount">0</b><small>곳</small></span>
     </div>
     <div>
-      <span class="k">응모·경품</span>
+      <span class="k">전체 항목</span>
       <span class="v"><b id="entryCount">0</b><small>건</small></span>
     </div>
     <div>
@@ -560,6 +569,7 @@
       <h2>응모·당첨</h2>
       <span class="small" id="entryLabel"></span>
     </div>
+    <div class="filterrow" id="entryFilter" role="group" aria-label="상태별로 보기"></div>
     <div class="entry-list" id="entryList"></div>
   </section>
 
@@ -608,6 +618,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="counts.js"></script>
 <script>
 (function () {
   'use strict';
@@ -634,7 +645,8 @@
     });
   }
   function kstToday() {
-    return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    return (window.JaduCounts ? JaduCounts.kstToday() :
+      new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10));
   }
   function iso(date) {
     var month = String(date.getMonth() + 1).padStart(2, '0');
@@ -672,64 +684,46 @@
     return Number(m[2]) + '/' + Number(m[3]);
   }
 
-  function isCandidate(row) {
-    return /미응모|후보/.test(String((row && row.status) || ''));
-  }
-
-  function entryStatus(row) {
-    var status = String((row && row.status) || '');
-    if (/미선정|탈락|낙선/.test(status)) return 'lost';
-    if (/취소/.test(status)) return 'cancelled';
-    if (/당첨|입상|수상|선정/.test(status)) return 'won';
-    return 'pending';
-  }
-  function winLabel(row) {
-    var status = String((row && row.status) || '');
-    if (/수상|입상/.test(status)) return '수상';
-    if (/당첨/.test(status)) return '당첨';
-    if (/선정/.test(status)) return '선정';
-    return '당첨';
-  }
-
   function mergePayload(panelsRaw, entriesRaw) {
     var data = panelsRaw && typeof panelsRaw === 'object' ? panelsRaw : {};
     var list = Array.isArray(entriesRaw) ? entriesRaw : (entriesRaw && Array.isArray(entriesRaw.entries) ? entriesRaw.entries : []);
-    var prizes = list.filter(function (row) {
-      var category = String((row && row.category) || '');
-      var state = entryStatus(row);
-      return category.indexOf('경품') >= 0 || isCandidate(row) || state === 'won' || state === 'cancelled' || state === 'lost';
+    /* 집계 기준은 counts.js 한 곳에 있다. 공모전·이벤트 범위(공모전·해커톤+경품·이벤트+체험단·서평+혜택·지원금)를
+       모두 담고, 건수는 아래 counts에서만 가져온다. */
+    var scope = list.filter(function (row) {
+      return row && JaduCounts.CONTEST.indexOf(String(row.category || '')) >= 0;
     });
-    var mapped = prizes.map(function (row) {
-      var candidate = isCandidate(row);
-      var state = candidate ? 'pending' : entryStatus(row);
-      var statusLabel = candidate ? '미응모'
-        : state === 'won' ? winLabel(row)
-        : state === 'cancelled' ? '선정 취소'
-        : state === 'lost' ? '미선정'
-        : '발표 대기';
+    var counts = JaduCounts.contest(list);
+    var mapped = scope.map(function (row) {
+      var state = JaduCounts.classify(row);
+      var candidate = state === 'candidate';
       return {
         title: row.title || '',
-        category: String((row && row.category) || ''),
-        platform: (row.organizer || '경품·이벤트') + (candidate ? ' · 후보' : ''),
+        category: String(row.category || ''),
+        platform: (row.organizer || row.category || '경품·이벤트') + (candidate ? ' · 후보' : ''),
         applied: row.applied_at || '',
         deadline: row.deadline || '',
         announce: row.announce_date || '',
         status: state,
-        status_label: statusLabel,
+        status_label: JaduCounts.classifyLabel(row),
         candidate: candidate,
         reward: null
       };
     });
     var base = data.summary || {};
     var summary = {};
-    ['total_earned', 'withdrawn', 'available_balance', 'today_earned', 'panel_count', 'routine_count', 'won_count'].forEach(function (key) {
+    ['total_earned', 'withdrawn', 'available_balance', 'today_earned', 'panel_count', 'routine_count'].forEach(function (key) {
       summary[key] = Number(base[key]) || 0;
     });
-    summary.entry_count = mapped.length;
-    summary.today_entries = mapped.filter(function (entry) { return entry.applied === kstToday(); }).length;
-    summary.pending_count = mapped.filter(function (entry) { return entry.status === 'pending' && !entry.candidate; }).length;
-    summary.won_count = mapped.filter(function (entry) { return entry.status === 'won'; }).length;
-    summary.cancelled_count = mapped.filter(function (entry) { return entry.status === 'cancelled'; }).length;
+    summary.entry_count = counts.total;
+    summary.submitted_count = counts.submitted;
+    summary.pending_count = counts.pending;
+    summary.won_count = counts.won;
+    summary.lost_count = counts.lost;
+    summary.cancelled_count = counts.cancelled;
+    summary.candidate_count = counts.candidate;
+    summary.planned_count = counts.planned;
+    summary.today_entries = counts.today;
+    summary.by_category = counts.byCategory;
 
     var daily = Array.isArray(data.daily) && data.daily.length ? data.daily : zeroDaily();
     var counts = {};
@@ -930,6 +924,7 @@
     renderChart(data.daily || [], data.sources || {});
     renderDaily(data.daily || []);
     renderNotes(data.notes || []);
+    renderEntryFilter(data.entries || []);
     renderEntries(data, summary);
     renderPanels(data.panels || []);
     renderRoutines(data);
@@ -997,18 +992,45 @@
       + '</ul></details>';
   }
 
+  var entryFilter = 'all';
+  var FILTERS = [
+    { key: 'all', label: '전체', test: function () { return true; } },
+    { key: 'pending', label: '발표 대기', test: function (e) { return e.status === 'pending'; } },
+    { key: 'won', label: '당첨·선정', test: function (e) { return e.status === 'won'; } },
+    { key: 'lost', label: '미선정·취소', test: function (e) { return e.status === 'lost' || e.status === 'cancelled'; } },
+    { key: 'candidate', label: '미응모 후보', test: function (e) { return e.status === 'candidate'; } },
+    { key: 'planned', label: '접수 예정', test: function (e) { return e.status === 'planned'; } }
+  ];
+
+  function renderEntryFilter(entries) {
+    var box = $('#entryFilter');
+    if (!box) return;
+    var html = FILTERS.map(function (filter) {
+      var n = entries.filter(filter.test).length;
+      if (!n && filter.key !== 'all') return '';
+      var on = entryFilter === filter.key;
+      return '<button class="fchip' + (on ? ' on' : '') + '" type="button" data-filter="' + filter.key + '" aria-pressed="' + on + '">'
+        + esc(filter.label) + ' <b>' + n + '건</b></button>';
+    }).join('');
+    box.innerHTML = html;
+  }
+
   function renderEntries(data, summary) {
-    var entries = (data.entries || []).slice();
-    var order = { won: 0, pending: 1, cancelled: 2, lost: 3 };
+    var all = (data.entries || []).slice();
+    var current = FILTERS.filter(function (filter) { return filter.key === entryFilter; })[0] || FILTERS[0];
+    var entries = all.filter(current.test);
+    var order = { won: 0, pending: 1, planned: 2, cancelled: 3, lost: 4, candidate: 5 };
     entries.sort(function (a, b) {
-      var diff = (order[a.status] == null ? 4 : order[a.status]) - (order[b.status] == null ? 4 : order[b.status]);
+      var diff = (order[a.status] == null ? 6 : order[a.status]) - (order[b.status] == null ? 6 : order[b.status]);
       if (diff) return diff;
       return String(b.announce || b.applied || '').localeCompare(String(a.announce || a.applied || '')) || String(a.title).localeCompare(String(b.title), 'ko');
     });
 
-    var submitted = entries.filter(function (entry) { return !entry.candidate; }).length;
-    var wins = entries.filter(function (entry) { return entry.status === 'won'; }).length;
-    $('#entryLabel').textContent = '응모 ' + fmt(submitted) + '건 · 당첨·선정 ' + fmt(wins) + '건';
+    /* 표기 = 실제 집계: 라벨의 숫자는 counts.js로 다시 센 값이다. */
+    var submitted = Number(summary && summary.submitted_count) || 0;
+    var wins = Number(summary && summary.won_count) || 0;
+    $('#entryLabel').textContent = '전체 ' + fmt(all.length) + '건 · 응모·접수 ' + fmt(submitted)
+      + '건 · 당첨·선정 ' + fmt(wins) + '건';
     var list = $('#entryList');
     if (!entries.length) {
       list.innerHTML = '<p class="empty">응모한 경품과 당첨·선정된 체험단이 여기에 모여요.<br>현황판의 경품·체험단 항목을 함께 읽습니다.</p>';
@@ -1016,16 +1038,17 @@
     }
     list.innerHTML = entries.map(function (entry) {
       var status = entry.status || 'pending';
+      var badgeClass = status === 'planned' || status === 'candidate' ? 'pending' : status;
       var when = entry.candidate
         ? (entry.deadline ? '마감 ' + shortDate(entry.deadline) + ' · 아직 응모 전' : '아직 응모 전')
-        : ((entry.applied ? shortDate(entry.applied) + ' 응모' : '응모 기록')
+        : ((entry.applied ? shortDate(entry.applied) + ' 응모' : (status === 'planned' ? '접수 전' : '응모 기록'))
           + (entry.status === 'won' ? (entry.announce ? ' · ' + shortDate(entry.announce) + ' 발표' : ' · 결과 확정') : '')
           + (entry.deadline ? ' · 마감 ' + shortDate(entry.deadline) : ''));
-      var label = entry.candidate ? '미응모' : (entry.status_label || '발표 대기');
+      var label = entry.status_label || '발표 대기';
       var where = [entry.category, entry.platform].filter(Boolean).join(' · ');
-      return '<article class="entry' + (entry.status === 'won' ? ' won' : entry.status === 'cancelled' ? ' cancelled' : '') + '">'
+      return '<article class="entry' + (status === 'won' ? ' won' : status === 'cancelled' ? ' cancelled' : '') + '">'
         + '<div class="row"><h3>' + esc(entry.title) + '</h3>'
-        + '<span class="badge ' + status + '">' + esc(label) + '</span></div>'
+        + '<span class="badge ' + badgeClass + '">' + esc(label) + '</span></div>'
         + '<p class="plat">' + esc(where || '경품 이벤트') + '</p>'
         + '<p class="when">' + esc(when) + '</p>'
         + '</article>';
@@ -1192,6 +1215,15 @@
   }
 
   document.addEventListener('click', function (event) {
+    var chip = event.target.closest ? event.target.closest('.fchip') : null;
+    if (chip) {
+      entryFilter = chip.getAttribute('data-filter') || 'all';
+      if (current) {
+        renderEntryFilter(current.entries || []);
+        renderEntries(current, current.summary || {});
+      }
+      return;
+    }
     var tab = event.target.closest ? event.target.closest('.tab') : null;
     if (tab) selectTab(tab.getAttribute('data-tab'), { scroll: true });
   });
