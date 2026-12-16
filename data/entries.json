@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:58:00+09:00",
+  "updated": "2026-12-16T15:05:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -10154,6 +10154,62 @@
       "summary": "12-16 확인: 구글폼이 '계속하려면 로그인'을 요구해 로그인 없이 응답 불가. 수칙상 로그인 필수 건 제외.",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform"
+    },
+    {
+      "id": "dq-chondroitin-2",
+      "category": "체험단·서평",
+      "title": "[배송형] 제주 말연골 콘드로이친1200 2차",
+      "organizer": "디너의여왕 (닥터아람몰)",
+      "reward": "제주 말연골 콘드로이친1200 60정 1개 (배송형)",
+      "deadline": "2026-12-22",
+      "announce_date": "2026-12-23",
+      "applied_at": "2026-12-16",
+      "status": "신청 완료",
+      "summary": "무료 배송형 블로그 체험단. 800자 이상·사진 15장·영상 1개·배너 및 구매 링크 첨부. 리뷰 기간 12-24~01-07.",
+      "proof": "work/evidence-2026-12-16/1-chondroitin-success.png",
+      "url": "https://dinnerqueen.net/taste/1705409"
+    },
+    {
+      "id": "dq-chanbbo-galbee-22",
+      "category": "체험단·서평",
+      "title": "[구미 옥계] 참뽀뽀쪽갈비 구미옥계점 22차",
+      "organizer": "디너의여왕",
+      "reward": "40,000원 상당 (2인 기준)",
+      "deadline": "2026-12-22",
+      "announce_date": "2026-12-23",
+      "applied_at": "2026-12-16",
+      "status": "신청 완료",
+      "summary": "구미 옥계동 방문형 블로그 체험단. 수~일 17:00~17:30 또는 20:00~22:00 네이버 예약 필수. 리뷰 기간 12-24~01-07.",
+      "proof": "work/evidence-2026-12-16/2-ppokgalbi22-success.png",
+      "url": "https://dinnerqueen.net/taste/1702384"
+    },
+    {
+      "id": "dq-kyochon-okgye-7",
+      "category": "체험단·서평",
+      "title": "[구미 옥계] 교촌치킨 옥계점 7차",
+      "organizer": "디너의여왕",
+      "reward": "치킨 1마리 + 수제맥주 또는 음료 1개 (2인 기준)",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-16",
+      "status": "신청 완료",
+      "summary": "구미 옥계동 방문형 블로그 체험단. 체험 12:00~21:00, 2~3일 전 매장 전화 예약 필수. 리뷰 기간 12-23~01-06.",
+      "proof": "work/evidence-2026-12-16/3-kyochon7-success.png",
+      "url": "https://dinnerqueen.net/taste/1648682"
+    },
+    {
+      "id": "dq-pastao-47",
+      "category": "체험단·서평",
+      "title": "[구미 옥계] 파스타오 47차",
+      "organizer": "디너의여왕",
+      "reward": "카츠류 1 + 파스타/필라프 1 + 음료 2잔 (2인 기준)",
+      "deadline": "2026-12-22",
+      "announce_date": "2026-12-23",
+      "applied_at": "2026-12-16",
+      "status": "신청 완료",
+      "summary": "구미 옥계동 방문형 블로그 체험단. 체험 14:00~16:00, 2~3일 전 예약 필수. 리뷰 기간 12-24~01-07.",
+      "proof": "work/evidence-2026-12-16/4-pastaoh47-success.png",
+      "url": "https://dinnerqueen.net/taste/1700847"
     }
   ]
 }
