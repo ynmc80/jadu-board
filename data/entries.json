@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:05:00+09:00",
+  "updated": "2026-12-17T11:05:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -680,10 +680,10 @@
       "reward": "실물 도서 1권 (무료배송) · 20명",
       "deadline": "2026-12-17",
       "announce_date": "2026-12-18",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-11~12-17 모집, 20명. 로그인 없이 구글폼 제출. 발표·발송 12-18, 서평 마감 2027-01-03. 미션은 도착 인증+기대평, 서점 1곳 이상 리뷰, 개인 SNS 서평.",
-      "proof": "",
+      "applied_at": "2026-12-17",
+      "status": "신청 완료",
+      "summary": "12-17 현대지성 구글폼으로 신청 완료. 모집 12-11~12-17, 발표·도서 발송 12-18, 서평 마감 2027-01-03이에요. 도착 인증+기대평, 온라인 서점 1곳 이상 리뷰, 개인 블로그 서평이 미션이에요.",
+      "proof": "work/evidence-2026-12-17/01-인풋습관도감-submitted.png",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2xqwjPnwZQSRMFafqEr0GebHa6FzAkp05ELdMSa_nHx_YJA/viewform"
     },
     {
@@ -694,10 +694,10 @@
       "reward": "실물 도서 1권 (2권 중 택1, 무료배송) · 총 40명(도서별 20명)",
       "deadline": "2026-12-17",
       "announce_date": "2026-12-18",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-11~12-17 모집, 발표 12-18 개별 문자. 로그인 없이 구글폼 제출(선택 도서·선택 이유·성함·연락처·주소·SNS·서점 택1). 미션은 개인 SNS 서평 1건.",
-      "proof": "",
+      "applied_at": "2026-12-17",
+      "status": "신청 완료",
+      "summary": "12-17 우리학교 구글폼으로 신청 완료(《작은 순례자들이 두고 온 것》 선택). 모집 12-11~12-17, 발표 12-18 개별 문자예요. 선정 시 개인 SNS 서평 작성이 미션이고, 신청 시 우리학교 인스타 팔로우 동의 항목에 체크했어요.",
+      "proof": "work/evidence-2026-12-17/03-일픽단-작은순례자-submitted.png",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfc2dbWK1VC_QBjiobqO5-JvnBw8Lc4qiMu84JlrtLEH5pjlg/viewform"
     },
     {
@@ -722,10 +722,10 @@
       "reward": "실물 도서 1권 (무료배송) · 10명",
       "deadline": "2026-12-20",
       "announce_date": "2026-12-21",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-14~12-20 23:30 모집, 발표 12-21 개별, 활동은 수령일~2027-01-06. 로그인 없이 네이버폼 제출. 미션은 SNS 서평(필수 해시태그 4개)과 온라인 서점 리뷰, 서평 URL 제출.",
-      "proof": "",
+      "applied_at": "2026-12-17",
+      "status": "신청 완료",
+      "summary": "12-17 사유와공감 네이버폼으로 신청 완료. 모집 ~12-20, 당첨자는 개별 안내예요. 개인 SNS 서평과 온라인 서점(교보문고·알라딘) 리뷰를 약속하고 접수했어요.",
+      "proof": "work/evidence-2026-12-17/02-삶은해석이다-submitted.png",
       "url": "https://form.naver.com/response/EuhzGvfDHnJ"
     },
     {
@@ -11104,6 +11104,20 @@
       "summary": "구미 옥계동 방문형 블로그 체험단. 체험 14:00~16:00, 2~3일 전 예약 필수. 리뷰 기간 12-24~01-07.",
       "proof": "work/evidence-2026-12-16/4-pastaoh47-success.png",
       "url": "https://dinnerqueen.net/taste/1700847"
+    },
+    {
+      "id": "book-soro-wildflower",
+      "category": "체험단·서평",
+      "title": "『소로의 야생화 일기』 위뷰 서평단",
+      "organizer": "위즈덤하우스",
+      "reward": "개정판 도서 1권 · 모집 40명 내외",
+      "deadline": "2026-12-18",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-17",
+      "status": "신청 완료",
+      "summary": "12-17 위즈덤하우스 위뷰 구글폼으로 신청 완료. 모집 12-12~12-18, 발표 12-22 메일 안내예요. 수령 후 2주 안에 개인 SNS와 온라인 서점 1곳 이상 리뷰를 올려야 해요.",
+      "proof": "work/evidence-2026-12-17/04-위뷰-소로의야생화일기-submitted.png",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScwuyv35BqMf_7EHTlMmJqMxr8UouKbpH_Ycxl9jspKvERoZA/viewform"
     }
   ]
 }
