@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:05:00+09:00",
+  "updated": "2026-12-18T07:00:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -109,8 +109,8 @@
       "deadline": "2026-12-17",
       "announce_date": "2026-12-18",
       "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-17 01:44 확인: forms.gle 링크가 accounts.google.com 로그인 화면으로 넘어가 '계속하려면 로그인'을 요구 — 로그인 없이 제출 불가. 수칙상 제외(마감 12-17).",
+      "status": "미응모(마감)",
+      "summary": "12-17 01:44 확인: forms.gle 링크가 accounts.google.com 로그인 화면으로 넘어가 '계속하려면 로그인'을 요구 — 로그인 없이 제출 불가. 수칙상 제외(마감 12-17). 12-17 마감이 지나 12-18에 마감으로 정리했어요.",
       "proof": "",
       "url": "https://www.e-policy.or.kr/web/lay1/bbs/S1T15C17/A/1/view.do?article_seq=6787&cpage=1&rows=10"
     },
@@ -569,8 +569,8 @@
       "deadline": "2026-12-17",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-17 확인: 공고의 설문 주소(surveyVote.es?qsnId=202600006)가 '이용할 수 없는 설문조사입니다' 알림 후 홈으로 이동 — 설문이 열려 있지 않음.",
+      "status": "미응모(마감)",
+      "summary": "12-17 확인: 공고의 설문 주소(surveyVote.es?qsnId=202600006)가 '이용할 수 없는 설문조사입니다' 알림 후 홈으로 이동 — 설문이 열려 있지 않음. 12-17 마감이 지나 12-18에 마감으로 정리했어요.",
       "proof": "",
       "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
     },
@@ -709,8 +709,8 @@
       "deadline": "2026-12-17",
       "announce_date": "2026-12-17",
       "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-11~12-17 모집, 발표 12-17 인스타 스토리, 서평 마감 12-31. 신청은 인스타 팔로우·좋아요·댓글 후 구글폼이며 폼이 구글 로그인을 요구. 미션은 수령 인증, 교보·예스24·알라딘 3사 리뷰, SNS 서평, 링크 DM.",
+      "status": "미응모(마감)",
+      "summary": "12-11~12-17 모집, 발표 12-17 인스타 스토리, 서평 마감 12-31. 신청은 인스타 팔로우·좋아요·댓글 후 구글폼이며 폼이 구글 로그인을 요구. 미션은 수령 인증, 교보·예스24·알라딘 3사 리뷰, SNS 서평, 링크 DM. 12-17 마감이 지나 12-18에 마감으로 정리했어요.",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfToUOAAX0Kj3sVyJWFXz5snoKrzfJp7GQ4KjguZVj2vd4KyQ/viewform"
     },
@@ -10988,8 +10988,8 @@
       "deadline": "2026-12-17",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "12-16 확인: 개인정보 제3자 제공 동의((주)디앤씨컴퍼니, 이름·연락처)가 필수이고 미동의 시 참여 제한. 수칙상 제외.",
+      "status": "미응모(마감)",
+      "summary": "12-16 확인: 개인정보 제3자 제공 동의((주)디앤씨컴퍼니, 이름·연락처)가 필수이고 미동의 시 참여 제한. 수칙상 제외. 12-17 마감이 지나 12-18에 마감으로 정리했어요.",
       "proof": "06_국민연금_초성퀴즈_제외사유_제3자제공필수.png",
       "url": "https://form.naver.com/response/Gnh9pnSDruM"
     },
