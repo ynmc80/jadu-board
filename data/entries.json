@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:00:00+09:00",
+  "updated": "2026-12-18T08:40:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -38,10 +38,10 @@
       "reward": "실물 도서 1권 · 10명",
       "deadline": "2026-12-20",
       "announce_date": "2026-12-21",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "2026년 마지막 신간(그림동화). ~12.20 모집, 10명, 발표 12.21 개별 연락. 서평은 개인 블로그·SNS 1곳 + 온라인서점 4곳(예스24·알라딘·인터파크·교보) 중 2곳 이상, 2027-01-03까지.",
-      "proof": "",
+      "applied_at": "2026-12-18",
+      "status": "신청 완료",
+      "summary": "2026년 마지막 신간(그림동화). ~12.20 모집, 10명, 발표 12.21 개별 연락. 서평은 개인 블로그·SNS 1곳 + 온라인서점 4곳(예스24·알라딘·인터파크·교보) 중 2곳 이상, 2027-01-03까지. 12-18 08시 구글폼 제출 완료(블로그·교보문고·알라딘 3곳 체크).",
+      "proof": "work/evidence-2026-12-18/01-친구가맞을까-접수완료.png",
       "url": "https://linktr.ee/kkdotori"
     },
     {
@@ -52,10 +52,10 @@
       "reward": "실물 도서 1권(무료배송) · 30명",
       "deadline": "2026-12-20",
       "announce_date": "2026-12-21",
-      "applied_at": "",
-      "status": "미응모(후보)",
-      "summary": "최이아 첫 장편, 제6회 한국과학문학상 수상 작가. 12.15~12.20 모집, 30명. 서평 마감 2027-01-12.",
-      "proof": "",
+      "applied_at": "2026-12-18",
+      "status": "신청 완료",
+      "summary": "최이아 첫 장편, 제6회 한국과학문학상 수상 작가. 12.15~12.20 모집, 30명. 서평 마감 2027-01-12. 12-18 08시 네이버폼 제출 완료(네이버 블로그 채널).",
+      "proof": "work/evidence-2026-12-18/02-단하나의사과-접수완료.png",
       "url": "https://naver.me/F7FJbBlB"
     },
     {
@@ -11118,6 +11118,48 @@
       "summary": "12-17 위즈덤하우스 위뷰 구글폼으로 신청 완료. 모집 12-12~12-18, 발표 12-22 메일 안내예요. 수령 후 2주 안에 개인 SNS와 온라인 서점 1곳 이상 리뷰를 올려야 해요.",
       "proof": "work/evidence-2026-12-17/04-위뷰-소로의야생화일기-submitted.png",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScwuyv35BqMf_7EHTlMmJqMxr8UouKbpH_Ycxl9jspKvERoZA/viewform"
+    },
+    {
+      "id": "book-leejeong-reviewers",
+      "category": "체험단·서평",
+      "title": "이정서재 상시 서평단 (신청 도서 선택형)",
+      "organizer": "이정서재",
+      "reward": "실물 도서 1권 무료배송 · 상시 접수",
+      "deadline": "",
+      "announce_date": "",
+      "applied_at": "2026-12-18",
+      "status": "신청 완료",
+      "summary": "상시 접수, 마감 없음. 접수번호 746918. 신청 도서 '시처럼 걷고, 숲처럼 머물다'. 리뷰 채널 네이버 블로그. 선정 시 이메일로 주소 회신, 수령 후 2주 이내 서평 링크를 /reviewers/submit에 제출.",
+      "proof": "work/evidence-2026-12-18/03-이정서재-접수완료-746918.png",
+      "url": "https://leejeongbooks.co.kr/reviewers"
+    },
+    {
+      "id": "dq-phoenix-screen-golf-28",
+      "category": "체험단·서평",
+      "title": "[경북 구미] 피닉스스크린파크골프카페 28차",
+      "organizer": "디너의여왕",
+      "reward": "스크린파크골프 18홀 1회 + 자유음료 체험권(1~2인) · 6명",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-18",
+      "status": "신청 완료",
+      "summary": "옥계동 457-6. 09:00~21:00 연중무휴, 예약 필수·방문 2~3일 전 전화·당일 체험 불가, 추가 인원 본인 부담. 리뷰 12-23~2027-01-06: 블로그 1,000자 이상·사진 15장·영상 1개·네이버 지도·배너. 12-18 신청(4/6).",
+      "proof": "work/evidence-2026-12-18/04-디너의여왕-피닉스스크린파크골프-신청완료.png",
+      "url": "https://dinnerqueen.net/taste/1698728"
+    },
+    {
+      "id": "book-r2-healing-calendar",
+      "category": "체험단·서평",
+      "title": "『이제 네가 빛날 차례야』 힐링 일력 서평단",
+      "organizer": "시원북스",
+      "reward": "만년형 그림 일력 1권(정가 22,800원, 스티커·엽서 포함) · 5명",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-18",
+      "status": "신청 완료",
+      "summary": "12.17~12.21 모집, 총 5명, 발표 12-22 DM 개별 안내. 구글폼을 주최가 '응답자 구글 로그인 필수'로 설정해 두어 ynmc99@gmail.com 로그인(2단계 인증: 폰 알림 승인) 후 제출 완료. 서평 미션: 수령 후 2주 이내 개인 SNS 1곳 + 온라인 서점 1곳 이상(블로그·알라딘 ynmc99).",
+      "proof": "work/evidence-2026-12-18/05-힐링일력-제이나가빛날차례야-접수완료.png",
+      "url": "https://forms.gle/zLz5WtmRdxLJC67m8"
     }
   ]
 }
