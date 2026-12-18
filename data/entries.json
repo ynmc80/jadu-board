@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:40:00+09:00",
+  "updated": "2026-12-18",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -1126,8 +1126,8 @@
       "deadline": "2026-12-10",
       "announce_date": "",
       "applied_at": "2026-12-05",
-      "status": "신청 완료 · 배송 예정",
-      "summary": "12-08 발송 예정, 12-10 10:00 배송 확인. 계정당 연 2회 한도는 이미 소진됐어요.",
+      "status": "당첨 완료",
+      "summary": "12-12 8+8권 수령 확인 완료. 계정당 연 2회 한도는 이미 소진됐어요.",
       "proof": ""
     },
     {
@@ -1786,8 +1786,8 @@
       "deadline": "2026-12-17",
       "announce_date": "2026-12-18",
       "applied_at": "2026-12-12",
-      "status": "신청 완료",
-      "summary": "인스타그램판은 프로페셔널 계정 연결이 필수라, 같은 책·같은 출판사의 네이버 블로그판(신청 18명/모집 10명, 마감 12-17)으로 신청 완료. 발표 12-18~20, 콘텐츠 등록 01-05. 블로그 1,000자·사진 5장 이상, 필수 해시태그 7개 조건이에요.",
+      "status": "미선정",
+      "summary": "12-18 발표 확인 결과 미선정으로 확정됐어요.",
       "proof": "pubstation-08-applied-6-final-2026-12-12-210527.png",
       "url": "https://pubstation.co.kr/campaigns/642eb0eb-e627-410b-959a-b7803bba4d7e"
     },
@@ -9261,8 +9261,8 @@
       "deadline": "2026-12-17",
       "announce_date": "2026-12-18",
       "applied_at": "2026-12-13",
-      "status": "신청 완료",
-      "summary": "네이버 블로그판으로 신청했어요. 마감 12-17, 발표 12-18~20, 콘텐츠 등록은 2027-01-05까지예요.",
+      "status": "미선정",
+      "summary": "12-18 발표 확인 결과 미선정으로 확정됐어요.",
       "proof": "work/evidence-2026-12-13/pubstation-mycampaigns-12-2026-12-13-2026-12-13-102804.png",
       "url": "https://pubstation.co.kr/campaigns/62418d37-7ff5-40ed-96a1-f93b03eb957a"
     },
