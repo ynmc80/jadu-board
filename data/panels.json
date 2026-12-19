@@ -10,9 +10,9 @@
     "today_earned": 0,
     "today_entries": 15,
     "panel_count": 8,
-    "entry_count": 301,
+    "entry_count": 303,
     "routine_count": 2,
-    "pending_count": 130,
+    "pending_count": 131,
     "won_count": 26,
     "culture_count": 130,
     "culture_gumi": 18,
@@ -27,14 +27,14 @@
     "places_food": 55,
     "places_spot": 31,
     "places_bakery": 70,
-    "lost_count": 21,
+    "lost_count": 22,
     "cancelled_count": 2,
     "candidate_count": 121,
     "planned_count": 1,
     "contest_category_count": {
       "공모전·해커톤": 12,
       "경품·이벤트": 144,
-      "체험단·서평": 135,
+      "체험단·서평": 137,
       "혜택·지원금": 10
     },
     "count_rule": "counts.js·tools/counts.py와 같은 규칙. entries.json 하나에서 계산하며 공모전·이벤트 범위=공모전·해커톤+경품·이벤트+체험단·서평+혜택·지원금, 공연·전시·맛집·나들이는 각 범위. status: 미응모·후보는 후보, 미선정/취소/당첨·수상·선정, 접수 예정은 접수 전, 나머지는 발표 대기."

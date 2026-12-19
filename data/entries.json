@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:00:00+09:00",
+  "updated": "2026-12-19T21:50:00+09:00",
   "note": "공모전·이벤트와 공연·전시, 맛집·나들이를 함께 담습니다. category가 '공연·전시'인 항목은 culture.html, '맛집·나들이'인 항목은 places.html이 region/genre/address/price/hours/parking/links를 사용합니다. 맛집·나들이는 카페(베이커리 카페 포함)·맛집·가볼만한곳 3유형이며 bakery=true는 베이커리 카페입니다. 개인정보(실명·연락처·주소·계정) 없이 일정·장소만 담습니다.",
   "entries": [
     {
@@ -81,7 +81,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-18",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12.15~12.18, 20명, 당첨 개별 DM. 서평 마감 12.27.",
       "proof": "",
       "url": "https://www.instagram.com/p/Dg8_JRVkupY/"
@@ -193,7 +193,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-21",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12.11~12.18. 경품 발송은 발표 후 1주 이내. 유튜브 계정만 있으면 되고 로그인 폼은 네이버폼.",
       "proof": "",
       "url": "https://naver.me/x3crCMGO"
@@ -207,7 +207,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-22",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12.10~12.18. 경품 발송 12.23. 유튜브 댓글만 인정(인스타 댓글 제외).",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform"
@@ -471,7 +471,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-17 확인: 첫 문항 '최근 1년 이용 경험'에서 '없다'를 고르면 '설문 조사 종료'로 넘어감 — 대상이 최근 1년 이용자.",
       "proof": "00_산업부무역위원회_제외사유_최근1년이용자대상.png",
       "url": "https://survey.panel.co.kr/156658"
@@ -527,7 +527,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2027-01-08",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-17 확인: 개인정보 제3자 제공 동의((주)이은콘텐츠)가 필수 — 수칙상 제외.",
       "proof": "",
       "url": "https://form.naver.com/response/A6zFJ0uUTg3"
@@ -597,7 +597,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-17 확인: 구글폼에 '당첨 시 뉴스레터 구독 여부 확인' 조건 — 구독이 필수라 수칙상 제외.",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform"
@@ -653,7 +653,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-17 확인: 대상 누리집의 실제 오류 화면 캡처와 증빙을 내야 유효 제보로 인정 — 확인된 오류가 없어 제출하지 않음(마감 12-18 18시).",
       "proof": "",
       "url": "https://www.gg.go.kr/contents/contents.do?ciIdx=987470&menuId=1534370"
@@ -7778,10 +7778,10 @@
       "organizer": "리뷰노트 · 방문형",
       "reward": "방문형 체험",
       "deadline": "2026-12-18",
-      "announce_date": "2026-12-19",
+      "announce_date": "2026-12-18",
       "applied_at": "2026-12-09",
-      "status": "신청 완료",
-      "summary": "12-09 리뷰노트 신청 완료 (캠페인 #1590953). 마감 12-18, 발표 12-19예요.",
+      "status": "미선정",
+      "summary": "12-09 리뷰노트 신청 완료(캠페인 #1590953). 12-18 알림 확인 결과 미선정으로 확정됐어요(공고 표기 발표 12-19).",
       "proof": "",
       "url": "https://www.reviewnote.co.kr/campaigns/1590953"
     },
@@ -8604,7 +8604,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-22",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-18 마감. 경북교육청 페이스북을 팔로우하고 올 한 해 고마웠던 사람에게 보내는 감사 메시지를 댓글로 남긴 뒤 구글폼에 응답하면 돼요. 12-22 발표.",
       "proof": "",
       "url": "https://www.instagram.com/p/DgoWXUsvvNP/"
@@ -9485,7 +9485,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-14 확인: 네이버폼 1페이지에 개인정보 제3자 제공 동의((주)라온팩토리, 경품 발송)가 있고 거부하면 이벤트 참여가 불가능하다고 안내돼 수칙상 제외.",
       "proof": "03_한국원자력환경공단_누리집만족도_제외사유_제3자제공필수.png",
       "url": "https://naver.me/58qKhGaL"
@@ -9513,7 +9513,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-14 확인: 누리집 설문 참여대상이 \"창원시민\"으로 한정돼 있어 제외.",
       "proof": "",
       "url": "http://www.changwon.go.kr/cwportal/10311/13851/13865.web?amode=view&idx=505"
@@ -9527,7 +9527,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-22",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-14 확인: 조사 대상인 디지털도서관(arlib.or.kr)이 접속 오류(502)로 열리지 않아 개편 서비스 이용 경험 없이 만족도를 답할 수 없어 제외.",
       "proof": "",
       "url": "https://form.naver.com/response/GBYgnFB5Gql"
@@ -9583,7 +9583,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-24",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-14 확인: AI내편중구 설문 페이지가 소셜 로그인 또는 본인인증(첫 이용 시 회원가입)을 요구해 제외.",
       "proof": "",
       "url": ""
@@ -10829,7 +10829,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-16 확인: 뉴스레터 '가장 자주 이용하는 코너' 문항에 이용한 적 없음·해당 없음 선택지가 없어 실제 구독·이용 경험이 필요. 수칙상 제외.",
       "proof": "",
       "url": "https://form.naver.com/response/8K10AYdT4q"
@@ -10843,7 +10843,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-23",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-16 확인: 안내된 네이버폼 제목이 '[사본] [사본] …'으로 표시되는 복사 폼이어서 공식 폼 여부를 확인하지 못해 제외.",
       "proof": "",
       "url": "https://form.naver.com/response/AXwqcHBrOdW"
@@ -10857,7 +10857,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-21",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-16 확인: 구글폼이 '계속하려면 로그인'을 요구해 로그인 없이 응답 불가. 수칙상 로그인 필수 건 제외.",
       "proof": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform"
@@ -11081,7 +11081,7 @@
       "deadline": "2026-12-18",
       "announce_date": "2026-12-28",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-18 확인: 인스타그램 @daeguwater 팔로우와 이벤트 게시물 댓글(정답 X)이 참여 조건이고 폼에 인스타그램 아이디를 적어야 함 — SNS 인증 필수라 수칙상 제외.",
       "proof": "",
       "url": "https://moapick24.com/e/ev820/"
@@ -11095,7 +11095,7 @@
       "deadline": "2026-12-18",
       "announce_date": "",
       "applied_at": "",
-      "status": "미응모(후보)",
+      "status": "미응모(마감)",
       "summary": "12-18 확인: 응모 창구가 소통24(modu.go.kr) 설문으로, 보기를 고르면 \"로그인 후 참여 하실 수 있습니다. 로그인 페이지로 이동하시겠습니까?\" 확인창이 뜸 — 회원 로그인 필수라 수칙상 제외.",
       "proof": "",
       "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=d7325c6e6cda4843963e67d368285fda"
@@ -12168,6 +12168,34 @@
       "summary": "~12-22 모집, 20명, 발표 12-23 개별 문자. 리단 첫 장편소설. SNS 서평 1회 + 온라인 서점 리뷰 1회 이상, 수령 후 2주 이내. 12-19 구글폼 제출 완료(embedded 사전입력, 블로그).",
       "proof": "work/evidence-2026-12-19/10-freebook-도둑들-제출완료.png",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8YYw3BcmMeq6y3X6uP5a6QdmiPcJiZDj9frE8r2x5E9-0jQ/viewform"
+    },
+    {
+      "id": "rn-nalintara-ssuk-patch",
+      "category": "체험단·서평",
+      "title": "[재택] 나린타라 나린-7 쑥패치",
+      "organizer": "리뷰노트 · 배송형",
+      "reward": "나린타라 나린-7 쑥패치 제공 · 모집 5명",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-02",
+      "status": "신청 완료",
+      "summary": "12-02 리뷰노트 신청 완료(캠페인 #1575457). 신청기간 11/30~12/21, 발표일이 12/19에서 12-22(화)로 다시 연기됐어요. 체험 12-22~1-4, 리뷰 마감 1-4. 지원 1049/5. 블로그 미션(키워드·사진 15장 이상·1,000자·동영상/GIF·공정위 표기).",
+      "proof": "",
+      "url": "https://www.reviewnote.co.kr/campaigns/1575457"
+    },
+    {
+      "id": "rn-nalintara-patch",
+      "category": "체험단·서평",
+      "title": "[재택] 나린타라 나린-7 패치",
+      "organizer": "리뷰노트 · 배송형",
+      "reward": "나린타라 나린-7 패치 제공 · 모집 5명",
+      "deadline": "2026-12-21",
+      "announce_date": "2026-12-22",
+      "applied_at": "2026-12-02",
+      "status": "신청 완료",
+      "summary": "12-02 리뷰노트 신청 완료(캠페인 #1575430). 신청기간 11/30~12/21, 발표일이 12/19에서 12-22(화)로 다시 연기됐어요. 체험 12-22~1-4, 리뷰 마감 1-4. 지원 1269/5. 블로그 미션(키워드·사진 15장 이상·1,000자·동영상/GIF·공정위 표기).",
+      "proof": "",
+      "url": "https://www.reviewnote.co.kr/campaigns/1575430"
     }
   ]
 }
