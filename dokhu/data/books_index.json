@@ -15009,7 +15009,7 @@
     "note": "출판사가 권번호를 붙이지 않은 신간 (권번호 미표기)"
   },
   {
-    "id": "book-nuri-wc-01",
+    "id": "nuri-wc-01",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15028,10 +15028,12 @@
       "다른 나라의 문화를 배울 때 어떤 태도로 받아들이면 좋을까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-01"
+    "guide_id": "nuri-wc-01",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-02",
+    "id": "nuri-wc-02",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15050,10 +15052,12 @@
       "다른 나라의 생활 모습을 배우면 왜 서로를 더 잘 이해하게 될까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-02"
+    "guide_id": "nuri-wc-02",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-03",
+    "id": "nuri-wc-03",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15072,10 +15076,12 @@
       "다른 나라의 종교와 풍습을 배울 때 지켜야 할 예절은 무엇일까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-03"
+    "guide_id": "nuri-wc-03",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-04",
+    "id": "nuri-wc-04",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15094,10 +15100,12 @@
       "다른 나라의 시장이나 음식을 접했을 때 어떤 점을 새롭게 알게 되었는지 이야기해 봅시다."
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-04"
+    "guide_id": "nuri-wc-04",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-05",
+    "id": "nuri-wc-05",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15116,10 +15124,12 @@
       "독일의 동화와 우리나라의 전래 동화에는 어떤 공통점과 다른 점이 있을까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-05"
+    "guide_id": "nuri-wc-05",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-06",
+    "id": "nuri-wc-06",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15138,10 +15148,12 @@
       "다른 사람의 개성을 존중하면 우리 반이나 가족 안에서 어떤 일이 달라질까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-06"
+    "guide_id": "nuri-wc-06",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-07",
+    "id": "nuri-wc-07",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15160,10 +15172,12 @@
       "노벨상처럼 세계를 놀라게 한 발명이나 발견을 하려면 어떤 태도가 필요할까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-07"
+    "guide_id": "nuri-wc-07",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-08",
+    "id": "nuri-wc-08",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15182,10 +15196,12 @@
       "다른 나라의 옛 문명을 배우면 오늘날의 우리 생활에 어떤 도움이 될까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-08"
+    "guide_id": "nuri-wc-08",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-09",
+    "id": "nuri-wc-09",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15204,10 +15220,12 @@
       "오래된 유적을 보호하려면 우리가 지켜야 할 일은 무엇일까요?"
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-09"
+    "guide_id": "nuri-wc-09",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-nuri-wc-10",
+    "id": "nuri-wc-10",
     "area": "세계사",
     "btos_area": "세계사",
     "btos_level": "BL2",
@@ -15226,10 +15244,12 @@
       "지구를 지키기 위해 내가 오늘부터 실천할 수 있는 일은 무엇인지 적어 봅시다."
     ],
     "has_full": true,
-    "guide_id": "nuri-wc-10"
+    "guide_id": "nuri-wc-10",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_01_rain_snow",
+    "id": "science_01_rain_snow",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15248,10 +15268,12 @@
       "날씨를 정확하게 예측할 수 있다면 우리 생활에 어떤 도움이 될까요? 오늘날의 일기예보는 무엇을 관측해 만드는지도 함께 생각해 보세요."
     ],
     "has_full": true,
-    "guide_id": "science_01_rain_snow"
+    "guide_id": "science_01_rain_snow",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_02_earth_history",
+    "id": "science_02_earth_history",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15270,10 +15292,12 @@
       "오늘날 사람의 활동이 지구의 기후와 환경을 빠르게 바꾸고 있습니다. 지구의 역사를 배운 사람으로서 앞으로 우리가 어떤 자세를 가져야 할까요?"
     ],
     "has_full": true,
-    "guide_id": "science_02_earth_history"
+    "guide_id": "science_02_earth_history",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_03_solar_system",
+    "id": "science_03_solar_system",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15292,10 +15316,12 @@
       "인류는 우주 정거장과 우주선을 띄우며 태양계와 우주를 탐사해 왔습니다. 앞으로 우주 탐사가 더 활발해진다면 무엇을 알게 되고 무엇을 준비해야 할까요?"
     ],
     "has_full": true,
-    "guide_id": "science_03_solar_system"
+    "guide_id": "science_03_solar_system",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_04_states_matter",
+    "id": "science_04_states_matter",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15314,10 +15340,12 @@
       "물질의 상태를 자유롭게 바꾸는 기술이 발달하면 우리 생활이 어떻게 달라질까요? 물질의 상태 변화와 관련된 환경 문제도 함께 생각해 보세요."
     ],
     "has_full": true,
-    "guide_id": "science_04_states_matter"
+    "guide_id": "science_04_states_matter",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_05_mirror_lens",
+    "id": "science_05_mirror_lens",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15336,10 +15364,12 @@
       "빛의 성질을 더 정교하게 다룰 수 있게 되면 안경, 카메라, 의료 기기, 통신 기술은 어떻게 바뀔까요? 빛을 이용할 때 주의할 점도 함께 생각해 보세요."
     ],
     "has_full": true,
-    "guide_id": "science_05_mirror_lens"
+    "guide_id": "science_05_mirror_lens",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_06_electricity",
+    "id": "science_06_electricity",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15358,10 +15388,12 @@
       "전기는 대부분 발전소에서 만들어지며, 발전소마다 환경에 미치는 영향이 다릅니다. 앞으로 우리가 전기를 더 책임 있게 쓰려면 무엇이 필요할까요?"
     ],
     "has_full": true,
-    "guide_id": "science_06_electricity"
+    "guide_id": "science_06_electricity",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_07_brain",
+    "id": "science_07_brain",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15380,10 +15412,12 @@
       "뇌의 활동을 더 잘 이해할 수 있게 되면 병을 고치고 학습을 돕는 기술이 발전할 수 있습니다. 뇌를 연구할 때 함께 지켜야 할 점은 무엇일까요?"
     ],
     "has_full": true,
-    "guide_id": "science_07_brain"
+    "guide_id": "science_07_brain",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_08_dinosaur",
+    "id": "science_08_dinosaur",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15402,10 +15436,12 @@
       "공룡 화석을 연구하는 일은 먼 옛날의 지구를 이해하는 데 그치지 않고 오늘날의 생태계와 환경을 생각하게 합니다. 앞으로 공룡 연구가 더 발전하면 무엇을 알게 될까요?"
     ],
     "has_full": true,
-    "guide_id": "science_08_dinosaur"
+    "guide_id": "science_08_dinosaur",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_09_photosynthesis",
+    "id": "science_09_photosynthesis",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15424,10 +15460,12 @@
       "식물의 광합성을 더 잘 이해하고 이용하면 식량과 환경 문제를 푸는 데 도움이 될 수 있습니다. 광합성을 연구해 미래에 어떤 일을 할 수 있을지 생각해 보세요."
     ],
     "has_full": true,
-    "guide_id": "science_09_photosynthesis"
+    "guide_id": "science_09_photosynthesis",
+    "level": "BL2",
+    "group": "BL2"
   },
   {
-    "id": "book-science_10_future_transport",
+    "id": "science_10_future_transport",
     "area": "원리과학",
     "btos_area": "원리과학",
     "btos_level": "BL2",
@@ -15446,6 +15484,8 @@
       "미래에는 자율주행차와 드론, 우주선이 사람들의 이동을 더 많이 맡게 될 것입니다. 미래 교통수단이 안전하고 모두에게 이롭게 쓰이려면 어떤 점을 생각해야 할까요?"
     ],
     "has_full": true,
-    "guide_id": "science_10_future_transport"
+    "guide_id": "science_10_future_transport",
+    "level": "BL2",
+    "group": "BL2"
   }
 ]
