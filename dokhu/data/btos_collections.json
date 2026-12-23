@@ -1,0 +1,1249 @@
+{
+ "title": "책나무 BToS 전집 목록",
+ "source": {
+  "file": "BTOS목록(261124).xlsx",
+  "sheet_title": "BToS 수록 전집 리스트(260518)",
+  "note": "절판 등으로 없는 전집도 있으므로 확인 바람 · 문학의 경우 문학 리스트에 수록된 작품은 <문학> BToS가 있음",
+  "received": "2026-12-24"
+ },
+ "areas": [
+  {
+   "name": "명작",
+   "desc": "세계 명작",
+   "order": 1
+  },
+  {
+   "name": "전래고전",
+   "desc": "전래·고전문학",
+   "order": 2
+  },
+  {
+   "name": "위인",
+   "desc": "인물·위인",
+   "order": 3
+  },
+  {
+   "name": "창작",
+   "desc": "창작동화",
+   "order": 4
+  },
+  {
+   "name": "사회탐구",
+   "desc": "사회·경제·지리",
+   "order": 5
+  },
+  {
+   "name": "세계사",
+   "desc": "세계 역사·문화",
+   "order": 6
+  },
+  {
+   "name": "원리과학",
+   "desc": "과학 원리",
+   "order": 7
+  },
+  {
+   "name": "자연관찰",
+   "desc": "자연·생명",
+   "order": 8
+  },
+  {
+   "name": "한국사",
+   "desc": "우리 역사",
+   "order": 9
+  }
+ ],
+ "levels": [
+  "BL1",
+  "BL2",
+  "BL3",
+  "BL4",
+  "BL5"
+ ],
+ "collection_count": 85,
+ "collections": [
+  {
+   "area": "명작",
+   "level": "BL1",
+   "name": "재치있는 이솝우화&탈무드",
+   "id": "btos-001",
+   "order": 1,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL1",
+   "name": "보물상자 통통",
+   "id": "btos-002",
+   "order": 2,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL1",
+   "name": "누리과정 세계명작",
+   "id": "btos-003",
+   "order": 3,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL1",
+   "name": "이야기 마법사",
+   "id": "btos-004",
+   "order": 4,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL2",
+   "name": "애플세계명작",
+   "id": "btos-005",
+   "order": 5,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL2",
+   "name": "교원 애니메이션",
+   "id": "btos-006",
+   "order": 6,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL2",
+   "name": "교과융합 세계명작",
+   "id": "btos-007",
+   "order": 7,
+   "catalog_series": "한국톨스토이 쏙닥쏙닥 세계명작",
+   "status": "ready",
+   "book_count": 80,
+   "full_count": 1
+  },
+  {
+   "area": "명작",
+   "level": "BL2",
+   "name": "싱글벙글 세계명작",
+   "id": "btos-008",
+   "order": 8,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL3",
+   "name": "비주얼세계문학갤러리",
+   "id": "btos-009",
+   "order": 9,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL3",
+   "name": "아람 명작",
+   "id": "btos-010",
+   "order": 10,
+   "catalog_series": "아람 명작문학",
+   "status": "ready",
+   "book_count": 48,
+   "full_count": 1
+  },
+  {
+   "area": "명작",
+   "level": "BL4",
+   "name": "책시루 세계문학",
+   "id": "btos-011",
+   "order": 11,
+   "catalog_series": "그레이트북스 세계문학 책시루",
+   "status": "ready",
+   "book_count": 50,
+   "full_count": 3
+  },
+  {
+   "area": "명작",
+   "level": "BL4",
+   "name": "HOW SO 인문고전",
+   "id": "btos-012",
+   "order": 12,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL5",
+   "name": "비룡소 클래식",
+   "id": "btos-013",
+   "order": 13,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "명작",
+   "level": "BL5",
+   "name": "서울대세계대표문학",
+   "id": "btos-014",
+   "order": 14,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL1",
+   "name": "누리과정 우리전래동화",
+   "id": "btos-015",
+   "order": 15,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL1",
+   "name": "호호랜드",
+   "id": "btos-016",
+   "order": 16,
+   "catalog_series": "아람북스 호호랜드",
+   "status": "ready",
+   "book_count": 45,
+   "full_count": 1
+  },
+  {
+   "area": "전래고전",
+   "level": "BL2",
+   "name": "옛이야기 요술항아리, 교과융합 요술항아리",
+   "id": "btos-017",
+   "order": 17,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL2",
+   "name": "호야토야의 옛날 이야기 두 번째",
+   "id": "btos-018",
+   "order": 18,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL2",
+   "name": "인의예지 전래고전",
+   "id": "btos-019",
+   "order": 19,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL2",
+   "name": "싱글벙글 전래고전",
+   "id": "btos-020",
+   "order": 20,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL3",
+   "name": "눈으로 보는 한국 고전",
+   "id": "btos-021",
+   "order": 21,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL3",
+   "name": "모야모와 아누의 세계 옛이야기",
+   "id": "btos-022",
+   "order": 22,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL3",
+   "name": "호야토야 세계 옛이야기",
+   "id": "btos-023",
+   "order": 23,
+   "catalog_series": "교원 호야토야 세계 옛이야기",
+   "status": "ready",
+   "book_count": 50,
+   "full_count": 1
+  },
+  {
+   "area": "전래고전",
+   "level": "BL4",
+   "name": "온고지신",
+   "id": "btos-024",
+   "order": 24,
+   "catalog_series": "한국톨스토이 온고지신 우리고전문학",
+   "status": "ready",
+   "book_count": 60,
+   "full_count": 1
+  },
+  {
+   "area": "전래고전",
+   "level": "BL4",
+   "name": "책시루 우리문학",
+   "id": "btos-025",
+   "order": 25,
+   "catalog_series": "그레이트북스 우리문학 책시루",
+   "status": "ready",
+   "book_count": 63,
+   "full_count": 4
+  },
+  {
+   "area": "전래고전",
+   "level": "BL4",
+   "name": "김영사고전읽기",
+   "id": "btos-026",
+   "order": 26,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "전래고전",
+   "level": "BL5",
+   "name": "서울대한국대표문학",
+   "id": "btos-027",
+   "order": 27,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "위인",
+   "level": "BL1",
+   "name": "통큰인물이야기",
+   "id": "btos-028",
+   "order": 28,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "위인",
+   "level": "BL1",
+   "name": "아람 인물세미나",
+   "id": "btos-029",
+   "order": 29,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "위인",
+   "level": "BL2",
+   "name": "아이멘토, 큰바위얼굴",
+   "id": "btos-030",
+   "order": 30,
+   "catalog_series": "스마일북스 큰바위얼굴 인물이야기",
+   "status": "ready",
+   "book_count": 71,
+   "full_count": 5
+  },
+  {
+   "area": "위인",
+   "level": "BL2",
+   "name": "쫑알이 위인",
+   "id": "btos-031",
+   "order": 31,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "위인",
+   "level": "BL3",
+   "name": "새싹인물전",
+   "id": "btos-032",
+   "order": 32,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "위인",
+   "level": "BL4",
+   "name": "HOW SO 필독도서 세계큰인물",
+   "id": "btos-033",
+   "order": 33,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL1",
+   "name": "EQ의 천재들 1,2",
+   "id": "btos-034",
+   "order": 34,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL1",
+   "name": "칸트키즈 철학동화 구판, 신판(NEW)",
+   "id": "btos-035",
+   "order": 35,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL1",
+   "name": "안녕 마음아",
+   "id": "btos-036",
+   "order": 36,
+   "catalog_series": "그레이트북스 안녕 마음아",
+   "status": "ready",
+   "book_count": 45,
+   "full_count": 2
+  },
+  {
+   "area": "창작",
+   "level": "BL1",
+   "name": "달달책방",
+   "id": "btos-037",
+   "order": 37,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL1",
+   "name": "천개의바람 베스트",
+   "id": "btos-038",
+   "order": 38,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL2",
+   "name": "교과서 월드수상창작",
+   "id": "btos-039",
+   "order": 39,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL2",
+   "name": "한국 대표 순수창작동화",
+   "id": "btos-040",
+   "order": 40,
+   "catalog_series": "통큰세상 한국대표 순수창작동화",
+   "status": "ready",
+   "book_count": 64,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL2",
+   "name": "후루룩 뚝딱",
+   "id": "btos-041",
+   "order": 41,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL2",
+   "name": "하늘천 한자동화",
+   "id": "btos-042",
+   "order": 42,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL2",
+   "name": "술술이책방",
+   "id": "btos-043",
+   "order": 43,
+   "catalog_series": "그레이트북스 술술이 책방",
+   "status": "ready",
+   "book_count": 42,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL3",
+   "name": "네버랜드 꾸러기문고",
+   "id": "btos-044",
+   "order": 44,
+   "catalog_series": "시공주니어 네버랜드 꾸러기 문고",
+   "status": "ready",
+   "book_count": 65,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL3",
+   "name": "좋은책어린이 저학년문고",
+   "id": "btos-045",
+   "order": 45,
+   "catalog_series": "좋은책어린이 저학년 문고",
+   "status": "ready",
+   "book_count": 47,
+   "full_count": 1
+  },
+  {
+   "area": "창작",
+   "level": "BL3",
+   "name": "사계절문고",
+   "id": "btos-046",
+   "order": 46,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL4",
+   "name": "시공주니어 3레벨",
+   "id": "btos-047",
+   "order": 47,
+   "catalog_series": "시공주니어 문고 레벨3",
+   "status": "ready",
+   "book_count": 85,
+   "full_count": 0
+  },
+  {
+   "area": "창작",
+   "level": "BL5",
+   "name": "창비 청소년 문학",
+   "id": "btos-048",
+   "order": 48,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL1",
+   "name": "통큰경제동화",
+   "id": "btos-049",
+   "order": 49,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL2",
+   "name": "전통문화대장간",
+   "id": "btos-050",
+   "order": 50,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL2",
+   "name": "알파짱 사회동화",
+   "id": "btos-051",
+   "order": 51,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL2",
+   "name": "꼬마사회뒤집기",
+   "id": "btos-052",
+   "order": 52,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL3",
+   "name": "솔루토이 정치경제",
+   "id": "btos-053",
+   "order": 53,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL3",
+   "name": "생활속 사회탐구(구판, 신판)",
+   "id": "btos-054",
+   "order": 54,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL4",
+   "name": "통합교과 세계지리탐구",
+   "id": "btos-055",
+   "order": 55,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL4",
+   "name": "퍼펙트 교과서 세계지리",
+   "id": "btos-056",
+   "order": 56,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL4",
+   "name": "사회뒤집기 기본편",
+   "id": "btos-057",
+   "order": 57,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "사회탐구",
+   "level": "BL5",
+   "name": "눈으로 보는 정치경제",
+   "id": "btos-058",
+   "order": 58,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL2",
+   "name": "그리스로마신화&세계의 신화",
+   "id": "btos-059",
+   "order": 59,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL2",
+   "name": "누리 세계문화",
+   "id": "btos-060",
+   "order": 60,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL3",
+   "name": "호시탐탐 세계사",
+   "id": "btos-061",
+   "order": 61,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL3",
+   "name": "솔루토이 세계사",
+   "id": "btos-062",
+   "order": 62,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL4",
+   "name": "나폴레옹 이야기 세계사",
+   "id": "btos-063",
+   "order": 63,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL4",
+   "name": "역지사지 세계문화",
+   "id": "btos-064",
+   "order": 64,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL4",
+   "name": "용선생 교과서 세계사(NEW기본세계사)",
+   "id": "btos-065",
+   "order": 65,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "세계사",
+   "level": "BL5",
+   "name": "심화세계사(용선생 세계사)",
+   "id": "btos-066",
+   "order": 66,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL1",
+   "name": "에디슨 과학, Q박스",
+   "id": "btos-067",
+   "order": 67,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL2",
+   "name": "교과서 으뜸 사이언스",
+   "id": "btos-068",
+   "order": 68,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL2",
+   "name": "알파짱 과학동화",
+   "id": "btos-069",
+   "order": 69,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL2",
+   "name": "꼬마과학뒤집기",
+   "id": "btos-070",
+   "order": 70,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL3",
+   "name": "생활속 원리과학 구판, 신판",
+   "id": "btos-071",
+   "order": 71,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL4",
+   "name": "과학뒤집기 기본편",
+   "id": "btos-072",
+   "order": 72,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL4",
+   "name": "눈으로 보는 과학",
+   "id": "btos-073",
+   "order": 73,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "원리과학",
+   "level": "BL5",
+   "name": "과학뒤집기 완성편",
+   "id": "btos-074",
+   "order": 74,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "자연관찰",
+   "level": "BL1",
+   "name": "자연이 통통",
+   "id": "btos-075",
+   "order": 75,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "자연관찰",
+   "level": "BL2",
+   "name": "꿈틀꿈틀 자연관찰",
+   "id": "btos-076",
+   "order": 76,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "자연관찰",
+   "level": "BL2",
+   "name": "플러스업 자연속으로",
+   "id": "btos-077",
+   "order": 77,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "자연관찰",
+   "level": "BL3",
+   "name": "수풀 떠들썩",
+   "id": "btos-078",
+   "order": 78,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "자연관찰",
+   "level": "BL3",
+   "name": "교과서가 보이는 자연의 신비",
+   "id": "btos-079",
+   "order": 79,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL2",
+   "name": "아우라 한국사",
+   "id": "btos-080",
+   "order": 80,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL3",
+   "name": "교과융합 삼국유사, 삼국사기",
+   "id": "btos-081",
+   "order": 81,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL3",
+   "name": "그림으로 보는 삼국유사, 삼국사기",
+   "id": "btos-082",
+   "order": 82,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL3",
+   "name": "박영규의 조선왕조실록",
+   "id": "btos-083",
+   "order": 83,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL4",
+   "name": "으라차차 이야기 한국사",
+   "id": "btos-084",
+   "order": 84,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  },
+  {
+   "area": "한국사",
+   "level": "BL5",
+   "name": "심화 한국사(용선생 한국사)",
+   "id": "btos-085",
+   "order": 85,
+   "catalog_series": null,
+   "status": "pending",
+   "book_count": 0,
+   "full_count": 0
+  }
+ ],
+ "series_map": {
+  "한국톨스토이 쏙닥쏙닥 세계명작": {
+   "area": "명작",
+   "level": "BL2",
+   "collection_id": "btos-007",
+   "collection_name": "교과융합 세계명작"
+  },
+  "아람 명작문학": {
+   "area": "명작",
+   "level": "BL3",
+   "collection_id": "btos-010",
+   "collection_name": "아람 명작"
+  },
+  "그레이트북스 세계문학 책시루": {
+   "area": "명작",
+   "level": "BL4",
+   "collection_id": "btos-011",
+   "collection_name": "책시루 세계문학"
+  },
+  "아람북스 호호랜드": {
+   "area": "전래고전",
+   "level": "BL1",
+   "collection_id": "btos-016",
+   "collection_name": "호호랜드"
+  },
+  "교원 호야토야 세계 옛이야기": {
+   "area": "전래고전",
+   "level": "BL3",
+   "collection_id": "btos-023",
+   "collection_name": "호야토야 세계 옛이야기"
+  },
+  "한국톨스토이 온고지신 우리고전문학": {
+   "area": "전래고전",
+   "level": "BL4",
+   "collection_id": "btos-024",
+   "collection_name": "온고지신"
+  },
+  "그레이트북스 우리문학 책시루": {
+   "area": "전래고전",
+   "level": "BL4",
+   "collection_id": "btos-025",
+   "collection_name": "책시루 우리문학"
+  },
+  "스마일북스 큰바위얼굴 인물이야기": {
+   "area": "위인",
+   "level": "BL2",
+   "collection_id": "btos-030",
+   "collection_name": "아이멘토, 큰바위얼굴"
+  },
+  "그레이트북스 안녕 마음아": {
+   "area": "창작",
+   "level": "BL1",
+   "collection_id": "btos-036",
+   "collection_name": "안녕 마음아"
+  },
+  "통큰세상 한국대표 순수창작동화": {
+   "area": "창작",
+   "level": "BL2",
+   "collection_id": "btos-040",
+   "collection_name": "한국 대표 순수창작동화"
+  },
+  "그레이트북스 술술이 책방": {
+   "area": "창작",
+   "level": "BL2",
+   "collection_id": "btos-043",
+   "collection_name": "술술이책방"
+  },
+  "시공주니어 네버랜드 꾸러기 문고": {
+   "area": "창작",
+   "level": "BL3",
+   "collection_id": "btos-044",
+   "collection_name": "네버랜드 꾸러기문고"
+  },
+  "좋은책어린이 저학년 문고": {
+   "area": "창작",
+   "level": "BL3",
+   "collection_id": "btos-045",
+   "collection_name": "좋은책어린이 저학년문고"
+  },
+  "시공주니어 문고 레벨3": {
+   "area": "창작",
+   "level": "BL4",
+   "collection_id": "btos-047",
+   "collection_name": "시공주니어 3레벨"
+  }
+ },
+ "literature_portfolio": [
+  {
+   "title": "문학 정리",
+   "stages": [
+    {
+     "stage": "문학1(입문)",
+     "rows": [
+      {
+       "category": "고전문학",
+       "collection": "책시루 우리문학",
+       "catalog_series": "그레이트북스 우리문학 책시루"
+      },
+      {
+       "category": "현대문학",
+       "collection": "책시루 우리문학",
+       "catalog_series": "그레이트북스 우리문학 책시루"
+      },
+      {
+       "category": "세계문학",
+       "collection": "책시루 세계문학",
+       "catalog_series": "그레이트북스 세계문학 책시루"
+      },
+      {
+       "category": "철학(선택)",
+       "collection": "HOW SO 인문고전",
+       "catalog_series": null
+      }
+     ]
+    },
+    {
+     "stage": "문학2(기본)",
+     "rows": [
+      {
+       "category": "교과문학",
+       "collection": "창비 국어교과서 읽기 중1소설 + 중2소설",
+       "catalog_series": null
+      },
+      {
+       "category": "현대문학",
+       "collection": "책시루 우리문학",
+       "catalog_series": "그레이트북스 우리문학 책시루"
+      },
+      {
+       "category": "고전소설",
+       "collection": "온고지신",
+       "catalog_series": "한국톨스토이 온고지신 우리고전문학"
+      },
+      {
+       "category": "세계명작",
+       "collection": "책시루 세계문학",
+       "catalog_series": "그레이트북스 세계문학 책시루"
+      }
+     ]
+    },
+    {
+     "stage": "문학3(심화)",
+     "rows": [
+      {
+       "category": "교과문학",
+       "collection": "창비 국어교과서 읽기 중3소설 + 고등소설",
+       "catalog_series": null
+      },
+      {
+       "category": "현대문학",
+       "collection": "서울대선정한국문학",
+       "catalog_series": null
+      },
+      {
+       "category": "고전소설",
+       "collection": "온고지신",
+       "catalog_series": "한국톨스토이 온고지신 우리고전문학"
+      },
+      {
+       "category": "세계명작",
+       "collection": "서울대선정세계문학",
+       "catalog_series": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "NEW문학 정리",
+   "stages": [
+    {
+     "stage": "문학1(입문)",
+     "rows": [
+      {
+       "category": "교과문학",
+       "collection": "창비 국어교과서 읽기 중1소설 + 중1수필",
+       "catalog_series": null
+      },
+      {
+       "category": "현대문학",
+       "collection": "책시루 우리문학",
+       "catalog_series": "그레이트북스 우리문학 책시루"
+      },
+      {
+       "category": "고전문학",
+       "collection": "책시루 우리문학",
+       "catalog_series": "그레이트북스 우리문학 책시루"
+      },
+      {
+       "category": "세계문학",
+       "collection": "책시루 세계문학",
+       "catalog_series": "그레이트북스 세계문학 책시루"
+      }
+     ]
+    },
+    {
+     "stage": "문학2(기본)",
+     "rows": [
+      {
+       "category": "교과문학",
+       "collection": "창비 국어교과서 읽기 중2소설 + 중3소설",
+       "catalog_series": null
+      },
+      {
+       "category": "현대문학",
+       "collection": "서울대선정한국문학",
+       "catalog_series": null
+      },
+      {
+       "category": "고전문학",
+       "collection": "국어과 선생님이 뽑은 한국고전소설",
+       "catalog_series": null
+      },
+      {
+       "category": "세계문학",
+       "collection": "비룡소 문학클래식",
+       "catalog_series": null
+      }
+     ]
+    },
+    {
+     "stage": "문학3(심화)",
+     "rows": [
+      {
+       "category": "교과문학",
+       "collection": "창비 국어교과서 읽기 고등 소설+고등 수필",
+       "catalog_series": null
+      },
+      {
+       "category": "현대문학",
+       "collection": "서울대선정한국문학",
+       "catalog_series": null
+      },
+      {
+       "category": "고전문학",
+       "collection": "국어과 선생님이 뽑은 한국고전소설",
+       "catalog_series": null
+      },
+      {
+       "category": "인문고전",
+       "collection": "탐소설철학",
+       "catalog_series": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
