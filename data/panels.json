@@ -1,18 +1,18 @@
 {
   "ok": true,
   "mode": "static",
-  "updated": "2026-12-23T21:55:00+09:00",
-  "counts_asof": "2026-12-23",
+  "updated": "2026-12-24T21:45:00+09:00",
+  "counts_asof": "2026-12-24",
   "summary": {
     "total_earned": 0,
     "withdrawn": 0,
     "available_balance": 0,
     "today_earned": 0,
-    "today_entries": 72,
+    "today_entries": 44,
     "panel_count": 10,
-    "entry_count": 412,
+    "entry_count": 456,
     "routine_count": 2,
-    "pending_count": 224,
+    "pending_count": 268,
     "won_count": 29,
     "culture_count": 130,
     "culture_gumi": 18,
@@ -33,8 +33,8 @@
     "planned_count": 1,
     "contest_category_count": {
       "공모전·해커톤": 19,
-      "경품·이벤트": 169,
-      "체험단·서평": 213,
+      "경품·이벤트": 183,
+      "체험단·서평": 243,
       "혜택·지원금": 11
     },
     "count_rule": "counts.js·tools/counts.py와 같은 규칙. entries.json 하나에서 계산하며 공모전·이벤트 범위=공모전·해커톤+경품·이벤트+체험단·서평+혜택·지원금, 공연·전시·맛집·나들이는 각 범위. status: 미응모·후보는 후보, 미선정/취소/당첨·수상·선정, 접수 예정은 접수 전, 나머지는 발표 대기."
