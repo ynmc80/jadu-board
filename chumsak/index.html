@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F0">
+<title>책나무 산동점 활동지 첨삭</title>
+<meta name="description" content="활동지 사진 위에 빨간 교정부호와 파란 선생님 코멘트를 바로 얹는 첨삭 도구">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 20V9"/>
+        <path d="M12 12c0-4 2.6-7 7-7 0 4.4-2.6 7-7 7z"/>
+        <path d="M12 15c0-3.2-2.1-5.6-5.6-5.6 0 3.5 2.1 5.6 5.6 5.6z"/>
+      </svg>
+      <span class="brand-org">책나무 산동점</span>
+      <span class="brand-name">활동지 첨삭</span>
+    </div>
+    <button type="button" class="icon-btn" id="btnSettings" aria-label="AI 설정" title="AI 설정">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2"/>
+        <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1.11 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.56 1.03z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- 1) 사진 올리기 -->
+  <section class="card upload-card" id="uploadCard">
+    <div class="dropzone" id="dropzone">
+      <div class="up-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+          <circle cx="8.5" cy="9.5" r="1.6"/>
+          <path d="M21 15l-4.5-4.5L7 20"/>
+        </svg>
+      </div>
+      <p class="up-title">학생 활동지 사진을 올려 주세요</p>
+      <p class="up-desc">사진을 찍거나 앨범에서 고르면 바로 시작돼요.<br>컴퓨터에서는 사진을 끌어다 놓아도 돼요.</p>
+      <div class="up-actions">
+        <button type="button" class="btn btn-green" id="btnCamera">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2.5h7L17 8h3a1.5 1.5 0 0 1 1.5 1.5V18A1.5 1.5 0 0 1 20 19.5H4A1.5 1.5 0 0 1 2.5 18V9.5A1.5 1.5 0 0 1 4 8z"/><circle cx="12" cy="13.5" r="3.4"/></svg>
+          사진 찍기
+        </button>
+        <button type="button" class="btn btn-outline" id="btnAlbum">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 15l-4.5-4.5L7 20"/></svg>
+          앨범에서 고르기
+        </button>
+      </div>
+    </div>
+    <input type="file" id="fileCamera" accept="image/*" capture="environment" hidden>
+    <input type="file" id="fileAlbum" accept="image/*" hidden>
+  </section>
+
+  <!-- 활동지 사진 + 교정부호 캔버스 -->
+  <section class="card stage-card" id="stageCard" hidden>
+    <div class="card-head">
+      <h2 class="card-title">활동지 사진</h2>
+      <button type="button" class="link-btn" id="btnChangePhoto">사진 바꾸기</button>
+    </div>
+    <div class="canvas-wrap" id="canvasWrap">
+      <canvas id="canvas" aria-label="활동지 사진 편집 영역"></canvas>
+    </div>
+  </section>
+
+  <!-- 2) 파란 선생님 코멘트 -->
+  <section class="card comment-card" id="commentCard" hidden>
+    <div class="comment-head">
+      <div class="comment-title"><span class="dot" aria-hidden="true"></span>선생님 코멘트</div>
+      <select id="genreSelect" class="genre-select" aria-label="글 유형 선택">
+        <option value="독후감상문">독후감상문</option>
+        <option value="설명문">설명문</option>
+        <option value="논설문·주장하는 글">논설문·주장하는 글</option>
+        <option value="중등 서술형·비평문">중등 서술형·비평문</option>
+      </select>
+    </div>
+
+    <div class="clines">
+      <div class="cline">
+        <div class="cline-top">
+          <span class="clabel">① 칭찬</span>
+          <button type="button" class="shuffle-btn" data-key="praise">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 5v6h-6"/></svg>
+            다른 문장
+          </button>
+        </div>
+        <textarea id="cPraise" rows="1" placeholder="칭찬 한 줄을 적어 주세요" spellcheck="false"></textarea>
+      </div>
+      <div class="cline">
+        <div class="cline-top">
+          <span class="clabel">② 구조·내용</span>
+          <button type="button" class="shuffle-btn" data-key="structure">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 5v6h-6"/></svg>
+            다른 문장
+          </button>
+        </div>
+        <textarea id="cStructure" rows="1" placeholder="구조·내용 조언을 적어 주세요" spellcheck="false"></textarea>
+      </div>
+      <div class="cline">
+        <div class="cline-top">
+          <span class="clabel">③ 표현·맞춤법</span>
+          <button type="button" class="shuffle-btn" data-key="expression">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 5v6h-6"/></svg>
+            다른 문장
+          </button>
+        </div>
+        <textarea id="cExpression" rows="1" placeholder="표현·맞춤법 조언을 적어 주세요" spellcheck="false"></textarea>
+      </div>
+    </div>
+
+    <div class="comment-foot">
+      <button type="button" class="btn btn-blue-soft btn-sm" id="btnCopy">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+        코멘트 복사
+      </button>
+      <label class="switch">
+        <input type="checkbox" id="overlayToggle">
+        <span class="slider" aria-hidden="true"></span>
+        사진에 합쳐 보기
+      </label>
+    </div>
+  </section>
+
+  <!-- 3) 액션 -->
+  <section class="action-row" id="actionRow" hidden>
+    <button type="button" class="btn btn-green btn-ai" id="btnAI">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>
+      <span class="btn-label">AI 자동 첨삭</span>
+    </button>
+    <button type="button" class="btn btn-gold" id="btnDownload">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11.5L12 16l4.5-4.5"/><path d="M5 19.5h14"/></svg>
+      이미지 내려받기
+    </button>
+  </section>
+
+  <div class="ai-notice" id="aiNotice" hidden>
+    <div class="ai-notice-title">AI 자동 첨삭은 API 키를 연결하면 쓸 수 있어요</div>
+    <p>오른쪽 위 설정(톱니)에서 <b>Gemini</b> 또는 <b>OpenAI</b> 키를 넣으면, 손글씨를 읽어 빨간 교정부호와 파란 코멘트 3줄을 자동으로 채워 드려요.</p>
+    <p>키가 없어도 지금 바로 <b>교정부호 찍기</b>와 <b>코멘트 추천</b>으로 첨삭할 수 있어요.</p>
+    <button type="button" class="btn btn-outline btn-sm" id="btnNoticeSettings">AI 설정 열기</button>
+  </div>
+
+  <p class="privacy-line" id="privacyLine">API 키와 사진은 브라우저에서 선택한 AI 서비스로만 직접 전송되며, 별도 서버에 저장되지 않아요.</p>
+</main>
+
+<!-- 한 손 툴바 (사진이 있으면 하단 고정) -->
+<div class="toolbar" id="toolbar" hidden>
+  <div class="toolbar-inner">
+    <div class="tools" id="tools" role="toolbar" aria-label="교정부호">
+      <!-- 버튼은 app.js에서 생성 -->
+    </div>
+    <div class="controls">
+      <span class="hint" id="statusHint">부호를 고른 뒤 사진을 탭해 찍어 보세요</span>
+      <div class="seg" role="group" aria-label="선 굵기">
+        <button type="button" data-lw="thin" class="active">얇게</button>
+        <button type="button" data-lw="thick">굵게</button>
+      </div>
+      <button type="button" class="icon-btn undo-btn" id="btnUndo" aria-label="실행취소" title="실행취소" disabled>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+      </button>
+    </div>
+    <div class="text-row" id="textRow" hidden>
+      <span class="text-label" id="textLabel">교체 문구</span>
+      <input type="text" id="toolText" maxlength="40" autocomplete="off" spellcheck="false">
+    </div>
+  </div>
+</div>
+
+<!-- 설정 모달 -->
+<div class="modal-backdrop" id="settingsModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-head">
+      <h2 id="settingsTitle">AI 연결 설정</h2>
+      <button type="button" class="icon-btn" id="btnModalClose" aria-label="닫기">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="modal-desc">AI 자동 첨삭에 쓸 키를 이 브라우저에만 저장합니다.</p>
+
+    <span class="field-label">AI 서비스</span>
+    <div class="provider-seg" role="group" aria-label="AI 서비스 선택">
+      <button type="button" class="provider-btn active" data-provider="gemini">Gemini <span class="chip">권장</span></button>
+      <button type="button" class="provider-btn" data-provider="openai">OpenAI</button>
+    </div>
+
+    <label class="field-label" for="apiKeyInput">API 키</label>
+    <div class="key-row">
+      <input type="password" id="apiKeyInput" autocomplete="off" spellcheck="false" placeholder="API 키를 붙여넣으세요">
+      <button type="button" id="btnToggleKey" class="key-toggle">보기</button>
+    </div>
+    <div class="key-status" id="keyStatus"><span class="status-dot"></span><span id="keyStatusText">아직 연결된 키가 없어요</span></div>
+
+    <div class="guide" id="providerGuide"></div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn btn-green" id="btnSaveKey">저장</button>
+      <button type="button" class="btn btn-ghost" id="btnDeleteKey" hidden>키 삭제</button>
+    </div>
+
+    <p class="modal-privacy">키와 사진은 브라우저에서 선택한 AI API로만 직접 전송되며, 별도 서버에 저장되지 않습니다.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="drop-hint" aria-hidden="true">
+  <div class="drop-hint-box">사진을 여기에 놓아 주세요</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
